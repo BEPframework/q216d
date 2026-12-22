@@ -1,8 +1,12 @@
 # Q216D: honesty rules, and the formal core
 
-Research record by Nicolas B. Quiroz, MD (Itoshiro Zuna LLC). It includes the results that went against the design. Not peer reviewed.
+Research record by Nicolas Brian Quiroz, Independent Researcher. It includes the results that went against the design. Not peer reviewed.
 
 This is the first release (v0.1.0). It covers tests of three training rules for faithful reasoning in language models, the simulated environment those rules came from, the definition of Q216D, and machine-checked proofs about it. Later releases will add the other studies.
+
+**Preprint:** Quiroz, N. B. (2026). *Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines.* [doi.org/10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591)
+
+**Archived code, v0.1.0:** [doi.org/10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341)
 
 ## Main findings
 
@@ -29,9 +33,9 @@ Q216D is a layered state model. One *density* holds 9 *dimensions*, each with tw
 
 ## Who did what
 
-- **Nicolas B. Quiroz, MD** designed Q216D, set the questions, ran the GPU experiments (Google Colab and Kaggle) and made the decisions.
+- **Nicolas Brian Quiroz** designed Q216D, set the questions, ran the GPU experiments (Google Colab and Kaggle) and made the decisions.
 - **Claude (Anthropic)** wrote most of the test code and the results notes under his direction, and ran the CPU experiments.
-- **ChatGPT (OpenAI)**, called "Oren" or "Astra" in the notes, acted as an independent reviewer. It audited scoring, proposed controls, and wrote several of the proofs. Files it wrote are marked.
+- **ChatGPT (OpenAI)**, called "Oren" or "Astra" in the notes, proposed the 2×2 design of the honesty-rules study and acted as a reviewer. It audited scoring, proposed controls, and wrote several of the proofs. Files it wrote are marked.
 
 ## Data
 
@@ -43,8 +47,8 @@ Code: MIT ([`LICENSE`](LICENSE)). Text, notes and figures: CC BY 4.0 ([`LICENSE-
 
 ## Cite
 
-See [`CITATION.cff`](CITATION.cff).
+For the results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the code, cite the archived release: [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 
-Nicolas B. Quiroz, MD · ORCID [0009-0003-8431-0048](https://orcid.org/0009-0003-8431-0048) · bepframework@nicolasquirozmd.com
+Nicolas Brian Quiroz · ORCID [0009-0003-8431-0048](https://orcid.org/0009-0003-8431-0048) · bepframework@nicolasquirozmd.com

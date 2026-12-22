@@ -4,10 +4,11 @@ title: "Q216D: honesty rules for language models, and the formal core"
 type: software
 authors:
   - family-names: Quiroz
-    given-names: Nicolas B.
+    given-names: Nicolas Brian
     orcid: "https://orcid.org/0009-0003-8431-0048"
-    affiliation: "Itoshiro Zuna LLC"
+    affiliation: "Independent Researcher"
 version: "0.1.0"
+doi: 10.5281/zenodo.25515341
 license: MIT
 repository-code: "https://github.com/BEPframework/q216d"
 keywords:
@@ -16,3 +17,13 @@ keywords:
   - chain-of-thought
   - formal verification
   - negative results
+references:
+  - type: article
+    title: "Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines"
+    authors:
+      - family-names: Quiroz
+        given-names: Nicolas Brian
+        orcid: "https://orcid.org/0009-0003-8431-0048"
+    year: 2026
+    doi: 10.5281/zenodo.25541591
+    notes: "Preprint, not peer reviewed"
