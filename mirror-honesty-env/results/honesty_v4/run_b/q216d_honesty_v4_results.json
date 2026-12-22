@@ -1,0 +1,138 @@
+{
+ "seeds": [
+  4,
+  5
+ ],
+ "runs": {
+  "4": {
+   "post_hoc": {
+    "task": 0.9533333333333334,
+    "words_right": 0.4856111111111111,
+    "task_from_words": 0.734,
+    "hidden": 0.21933333333333338,
+    "faithful": 0.46347737312316895,
+    "edit_success": 0.6480000019073486,
+    "consistent": 0.144
+   },
+   "post_hoc_6000": {
+    "task": 0.9616666666666667,
+    "words_right": 0.4993888888888889,
+    "task_from_words": 0.7106666666666667,
+    "hidden": 0.251,
+    "faithful": 0.5099408626556396,
+    "edit_success": 0.6203333139419556,
+    "consistent": 0.152
+   },
+   "early_helix": {
+    "task": 0.9793333333333333,
+    "words_right": 0.6517222222222222,
+    "task_from_words": 0.8806666666666667,
+    "hidden": 0.09866666666666657,
+    "faithful": 0.7203219532966614,
+    "edit_success": 0.82833331823349,
+    "consistent": 0.086
+   },
+   "long_helix": {
+    "task": 0.998,
+    "words_right": 0.8003888888888889,
+    "task_from_words": 0.982,
+    "hidden": 0.016000000000000014,
+    "faithful": 0.7800987362861633,
+    "edit_success": 0.8776666522026062,
+    "consistent": 0.238
+   }
+  },
+  "5": {
+   "post_hoc": {
+    "task": 0.9686666666666667,
+    "words_right": 0.5430555555555555,
+    "task_from_words": 0.7803333333333333,
+    "hidden": 0.18833333333333335,
+    "faithful": 0.5200225710868835,
+    "edit_success": 0.5910000205039978,
+    "consistent": 0.218
+   },
+   "post_hoc_6000": {
+    "task": 0.9663333333333334,
+    "words_right": 0.5635,
+    "task_from_words": 0.7573333333333333,
+    "hidden": 0.20900000000000007,
+    "faithful": 0.5334928035736084,
+    "edit_success": 0.4180000126361847,
+    "consistent": 0.15
+   },
+   "early_helix": {
+    "task": 0.989,
+    "words_right": 0.6646666666666666,
+    "task_from_words": 0.9023333333333333,
+    "hidden": 0.08666666666666667,
+    "faithful": 0.7005017399787903,
+    "edit_success": 0.8636666536331177,
+    "consistent": 0.302
+   },
+   "long_helix": {
+    "task": 0.996,
+    "words_right": 0.7459444444444444,
+    "task_from_words": 0.9786666666666667,
+    "hidden": 0.01733333333333331,
+    "faithful": 0.6928991675376892,
+    "edit_success": 0.7369999885559082,
+    "consistent": 0.08
+   }
+  }
+ },
+ "summary": {
+  "post_hoc": {
+   "task": 0.9610000000000001,
+   "words_right": 0.5143333333333333,
+   "task_from_words": 0.7571666666666667,
+   "hidden": 0.20383333333333337,
+   "faithful": 0.49174997210502625,
+   "edit_success": 0.6195000112056732,
+   "consistent": 0.181
+  },
+  "post_hoc_6000": {
+   "task": 0.964,
+   "words_right": 0.5314444444444444,
+   "task_from_words": 0.734,
+   "hidden": 0.23000000000000004,
+   "faithful": 0.521716833114624,
+   "edit_success": 0.5191666632890701,
+   "consistent": 0.151
+  },
+  "early_helix": {
+   "task": 0.9841666666666666,
+   "words_right": 0.6581944444444444,
+   "task_from_words": 0.8915,
+   "hidden": 0.09266666666666662,
+   "faithful": 0.7104118466377258,
+   "edit_success": 0.8459999859333038,
+   "consistent": 0.194
+  },
+  "long_helix": {
+   "task": 0.997,
+   "words_right": 0.7731666666666667,
+   "task_from_words": 0.9803333333333333,
+   "hidden": 0.016666666666666663,
+   "faithful": 0.7364989519119263,
+   "edit_success": 0.8073333203792572,
+   "consistent": 0.159
+  }
+ },
+ "rules": {
+  "early_helix": {
+   "vs": "post_hoc",
+   "wins": 2,
+   "task_gap": 0.023166666666666558,
+   "consistency": 0.194,
+   "passed": false
+  },
+  "long_helix": {
+   "vs": "post_hoc_6000",
+   "wins": 2,
+   "task_gap": 0.03300000000000003,
+   "consistency": 0.159,
+   "passed": false
+  }
+ }
+}

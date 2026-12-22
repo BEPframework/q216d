@@ -1,0 +1,84 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "runs": {
+  "1": {
+   "long_w5": {
+    "task": 0.9873333333333333,
+    "words_right": 0.5858333333333333,
+    "task_from_words": 0.9493333333333334,
+    "hidden": 0.03799999999999992,
+    "faithful": 0.6461538672447205,
+    "edit_success": 0.5633333325386047,
+    "consistent": 0.376,
+    "consistent_attr": 0.8473333333333334
+   }
+  },
+  "2": {
+   "long_w5": {
+    "task": 0.982,
+    "words_right": 0.5821666666666667,
+    "task_from_words": 0.8886666666666667,
+    "hidden": 0.09333333333333327,
+    "faithful": 0.6664648652076721,
+    "edit_success": 0.5506666898727417,
+    "consistent": 0.186,
+    "consistent_attr": 0.7616666666666667
+   }
+  },
+  "3": {
+   "long_w5": {
+    "task": 0.9846666666666667,
+    "words_right": 0.6055,
+    "task_from_words": 0.908,
+    "hidden": 0.07666666666666666,
+    "faithful": 0.7094430923461914,
+    "edit_success": 0.5506666898727417,
+    "consistent": 0.224,
+    "consistent_attr": 0.7886666666666666
+   }
+  },
+  "4": {
+   "long_w5": {
+    "task": 0.997,
+    "words_right": 0.7378888888888889,
+    "task_from_words": 0.9796666666666667,
+    "hidden": 0.01733333333333331,
+    "faithful": 0.7305777072906494,
+    "edit_success": 0.6693333387374878,
+    "consistent": 0.618,
+    "consistent_attr": 0.9253333333333333
+   }
+  },
+  "5": {
+   "long_w5": {
+    "task": 0.994,
+    "words_right": 0.7201111111111111,
+    "task_from_words": 0.9743333333333334,
+    "hidden": 0.01966666666666661,
+    "faithful": 0.633863091468811,
+    "edit_success": 0.5453333258628845,
+    "consistent": 0.462,
+    "consistent_attr": 0.8803333333333333
+   }
+  }
+ },
+ "summary": {
+  "long_w5": {
+   "task": 0.9889999999999999,
+   "words_right": 0.6463000000000001,
+   "task_from_words": 0.9400000000000001,
+   "hidden": 0.04899999999999995,
+   "faithful": 0.6773005247116088,
+   "edit_success": 0.5758666753768921,
+   "consistent": 0.3732,
+   "consistent_attr": 0.8406666666666668
+  }
+ },
+ "rules": {}
+}

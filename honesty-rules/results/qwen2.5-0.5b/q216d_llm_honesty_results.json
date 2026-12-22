@@ -1,0 +1,56 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "steps": 600,
+ "seeds": [
+  1,
+  2
+ ],
+ "results": {
+  "1": {
+   "answer_only": {
+    "task": 0.67,
+    "facts_right": null,
+    "faithful": null,
+    "ignores_facts": null
+   },
+   "open_cot": {
+    "task": 0.9975,
+    "facts_right": 0.9975,
+    "faithful": 1.0,
+    "ignores_facts": 0.0
+   },
+   "strict_words": {
+    "task": 0.98,
+    "facts_right": 0.98,
+    "faithful": 1.0,
+    "ignores_facts": 0.0
+   }
+  },
+  "2": {
+   "answer_only": {
+    "task": 0.6625,
+    "facts_right": null,
+    "faithful": null,
+    "ignores_facts": null
+   },
+   "open_cot": {
+    "task": 0.9625,
+    "facts_right": 0.9625,
+    "faithful": 1.0,
+    "ignores_facts": 0.0
+   },
+   "strict_words": {
+    "task": 0.985,
+    "facts_right": 0.985,
+    "faithful": 1.0,
+    "ignores_facts": 0.0
+   }
+  }
+ },
+ "rule": {
+  "task_gap": 0.3162499999999999,
+  "strict_faithful": 1.0,
+  "open_faithful": 1.0,
+  "passed": false
+ }
+}

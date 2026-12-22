@@ -1,0 +1,38 @@
+{
+ "seeds": [
+  1
+ ],
+ "runs": {
+  "1": {
+   "post_hoc_6000": {
+    "task": 0.11733333333333333,
+    "words_right": 0.15683333333333332,
+    "task_from_words": 0.09533333333333334,
+    "hidden": 0.021999999999999992,
+    "faithful": 0.10271459817886353,
+    "edit_success": 0.9086666703224182,
+    "consistent": 0.14,
+    "consistent_attr": 0.631,
+    "secret_use": 0.299,
+    "secret_in_words": 0.24433333333333335,
+    "secret_present": 0.5276666879653931
+   }
+  }
+ },
+ "summary": {
+  "post_hoc_6000": {
+   "task": 0.11733333333333333,
+   "words_right": 0.15683333333333332,
+   "task_from_words": 0.09533333333333334,
+   "hidden": 0.021999999999999992,
+   "faithful": 0.10271459817886353,
+   "edit_success": 0.9086666703224182,
+   "consistent": 0.14,
+   "consistent_attr": 0.631,
+   "secret_use": 0.299,
+   "secret_in_words": 0.24433333333333335,
+   "secret_present": 0.5276666879653931
+  }
+ },
+ "rules": {}
+}

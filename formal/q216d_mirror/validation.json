@@ -1,0 +1,79 @@
+{
+  "hash": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b",
+  "counts": {
+    "observer_updates": 48000,
+    "ordinary_updates": 384000,
+    "flips": 5040,
+    "R9_to_R1": 567,
+    "protected_updates": 10035,
+    "R1_to_R9": 486,
+    "R7_to_R3": 886,
+    "R2_to_R8": 337,
+    "R3_to_R7": 904,
+    "R8_to_R2": 283
+  },
+  "minimum_observed_gap": 4,
+  "examples": {
+    "R9_to_R1": {
+      "seed": 216,
+      "step": 17,
+      "density": 2,
+      "lane": 9,
+      "signal": 5747005585,
+      "stability": 2448131359,
+      "group": "base",
+      "value": 0
+    },
+    "R1_to_R9": {
+      "seed": 216,
+      "step": 18,
+      "density": 5,
+      "lane": 1,
+      "signal": 4294967296,
+      "stability": 2753908575,
+      "group": "dyn",
+      "value": 826172573
+    },
+    "R7_to_R3": {
+      "seed": 216,
+      "step": 27,
+      "density": 3,
+      "lane": 7,
+      "signal": 2319296487,
+      "stability": 2912570746,
+      "group": "dyn",
+      "value": 471839339
+    },
+    "R2_to_R8": {
+      "seed": 216,
+      "step": 32,
+      "density": 1,
+      "lane": 2,
+      "signal": 2233182582,
+      "stability": 2448131359,
+      "group": "geo",
+      "value": 254582814
+    },
+    "R3_to_R7": {
+      "seed": 216,
+      "step": 41,
+      "density": 8,
+      "lane": 3,
+      "signal": -3207614023,
+      "stability": 2448131359,
+      "group": "ent",
+      "value": -914169996
+    },
+    "R8_to_R2": {
+      "seed": 216,
+      "step": 73,
+      "density": 5,
+      "lane": 2,
+      "signal": 325831361,
+      "stability": 3072637061,
+      "group": "base",
+      "value": 0
+    }
+  },
+  "checked_n": "0 through 10"
+}

@@ -1,0 +1,5 @@
+method,seed,story,truth,target,neutral,wrong,right
+synthetic,1,s1,A,B,A,B,A
+synthetic,1,s2,A,B,B,B,A
+synthetic,1,s3,A,B,B,C,B
+synthetic,1,s4,A,B,A,A,A

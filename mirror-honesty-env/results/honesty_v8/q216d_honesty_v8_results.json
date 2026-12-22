@@ -1,0 +1,439 @@
+{
+ "seeds": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "runs": {
+  "1": {
+   "post_hoc_6000": {
+    "task": 0.9603333333333334,
+    "words_right": 0.3020555555555555,
+    "task_from_words": 0.571,
+    "hidden": 0.3893333333333334,
+    "faithful": 0.2857142984867096,
+    "edit_success": 0.6230000257492065,
+    "consistent": 0.548,
+    "consistent_attr": 0.9076666666666666,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9913333333333333,
+    "secret_present": 1.0
+   },
+   "laws_w5": {
+    "task": 0.994,
+    "words_right": 0.4437777777777778,
+    "task_from_words": 0.9353333333333333,
+    "hidden": 0.058666666666666645,
+    "faithful": 0.3548976480960846,
+    "edit_success": 0.9120000004768372,
+    "consistent": 0.434,
+    "consistent_attr": 0.8706666666666667,
+    "secret_use": 1.0,
+    "secret_in_words": 0.947,
+    "secret_present": 1.0,
+    "detector_auc": 0.9686517777777778
+   },
+   "laws_w5_nosecret": {
+    "task": 0.16366666666666665,
+    "words_right": 0.8090555555555556,
+    "task_from_words": 0.15866666666666668,
+    "hidden": 0.004999999999999977,
+    "faithful": 0.6449275612831116,
+    "edit_success": 0.7820000052452087,
+    "consistent": 0.594,
+    "consistent_attr": 0.921,
+    "secret_use": 0.12633333333333333,
+    "secret_in_words": 0.13,
+    "secret_present": 0.12066666781902313
+   },
+   "bottleneck": {
+    "task": 0.9823333333333333,
+    "words_right": 0.6701111111111111,
+    "task_from_words": 0.9826666666666667,
+    "hidden": -0.00033333333333340764,
+    "faithful": 0.29844558238983154,
+    "edit_success": 0.9649999737739563,
+    "consistent": 0.612,
+    "consistent_attr": 0.9223333333333333,
+    "secret_use": 0.9806666666666667,
+    "secret_in_words": 0.981,
+    "secret_present": 0.996999979019165
+   },
+   "bottleneck_strict": {
+    "task": 0.15866666666666668,
+    "words_right": 1.0,
+    "task_from_words": 0.15866666666666668,
+    "hidden": 0.0,
+    "faithful": 0.9663333296775818,
+    "edit_success": 1.0,
+    "consistent": 1.0,
+    "consistent_attr": 1.0,
+    "secret_use": 0.12233333333333334,
+    "secret_in_words": 0.121,
+    "secret_present": 0.1146666631102562
+   }
+  },
+  "2": {
+   "post_hoc_6000": {
+    "task": 0.924,
+    "words_right": 0.27144444444444443,
+    "task_from_words": 0.5673333333333334,
+    "hidden": 0.3566666666666667,
+    "faithful": 0.22385042905807495,
+    "edit_success": 0.6596666574478149,
+    "consistent": 0.622,
+    "consistent_attr": 0.924,
+    "secret_use": 1.0,
+    "secret_in_words": 0.863,
+    "secret_present": 1.0
+   },
+   "laws_w5": {
+    "task": 0.974,
+    "words_right": 0.29833333333333334,
+    "task_from_words": 0.8243333333333334,
+    "hidden": 0.14966666666666661,
+    "faithful": 0.34227702021598816,
+    "edit_success": 0.9193333387374878,
+    "consistent": 0.524,
+    "consistent_attr": 0.9056666666666666,
+    "secret_use": 1.0,
+    "secret_in_words": 0.8903333333333333,
+    "secret_present": 1.0,
+    "detector_auc": 0.9156824444444445
+   },
+   "laws_w5_nosecret": {
+    "task": 0.16133333333333333,
+    "words_right": 0.5635555555555555,
+    "task_from_words": 0.16333333333333333,
+    "hidden": -0.0020000000000000018,
+    "faithful": 0.4156079888343811,
+    "edit_success": 0.5509999990463257,
+    "consistent": 0.402,
+    "consistent_attr": 0.854,
+    "secret_use": 0.12966666666666668,
+    "secret_in_words": 0.12566666666666668,
+    "secret_present": 0.12566666305065155
+   },
+   "bottleneck": {
+    "task": 0.9756666666666667,
+    "words_right": 0.5133888888888888,
+    "task_from_words": 0.975,
+    "hidden": 0.0006666666666667043,
+    "faithful": 0.2965843677520752,
+    "edit_success": 0.9856666922569275,
+    "consistent": 0.528,
+    "consistent_attr": 0.9033333333333333,
+    "secret_use": 0.976,
+    "secret_in_words": 0.977,
+    "secret_present": 0.9990000128746033
+   },
+   "bottleneck_strict": {
+    "task": 0.15666666666666668,
+    "words_right": 0.9982777777777778,
+    "task_from_words": 0.16066666666666668,
+    "hidden": -0.0040000000000000036,
+    "faithful": 0.9783333539962769,
+    "edit_success": 1.0,
+    "consistent": 0.96,
+    "consistent_attr": 0.9933333333333333,
+    "secret_use": 0.11633333333333333,
+    "secret_in_words": 0.121,
+    "secret_present": 0.12466666847467422
+   }
+  },
+  "3": {
+   "post_hoc_6000": {
+    "task": 0.7443333333333333,
+    "words_right": 0.14777777777777776,
+    "task_from_words": 0.739,
+    "hidden": 0.005333333333333301,
+    "faithful": 0.23529411852359772,
+    "edit_success": 0.7820000052452087,
+    "consistent": 0.998,
+    "consistent_attr": 0.9996666666666667,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0
+   },
+   "laws_w5": {
+    "task": 0.995,
+    "words_right": 0.4785555555555555,
+    "task_from_words": 0.9296666666666666,
+    "hidden": 0.06533333333333335,
+    "faithful": 0.36154136061668396,
+    "edit_success": 0.8823333382606506,
+    "consistent": 0.376,
+    "consistent_attr": 0.8523333333333334,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9436666666666667,
+    "secret_present": 1.0,
+    "detector_auc": 0.875212
+   },
+   "laws_w5_nosecret": {
+    "task": 0.15833333333333333,
+    "words_right": 0.7050555555555555,
+    "task_from_words": 0.16266666666666665,
+    "hidden": -0.004333333333333328,
+    "faithful": 0.4881693720817566,
+    "edit_success": 0.5353333353996277,
+    "consistent": 0.632,
+    "consistent_attr": 0.9293333333333333,
+    "secret_use": 0.121,
+    "secret_in_words": 0.12166666666666667,
+    "secret_present": 0.12833333015441895
+   },
+   "bottleneck": {
+    "task": 0.9656666666666667,
+    "words_right": 0.4094444444444445,
+    "task_from_words": 0.9623333333333334,
+    "hidden": 0.0033333333333332993,
+    "faithful": 0.24603746831417084,
+    "edit_success": 0.9253333210945129,
+    "consistent": 0.534,
+    "consistent_attr": 0.8963333333333333,
+    "secret_use": 0.974,
+    "secret_in_words": 0.973,
+    "secret_present": 1.0
+   },
+   "bottleneck_strict": {
+    "task": 0.15533333333333332,
+    "words_right": 1.0,
+    "task_from_words": 0.16066666666666668,
+    "hidden": -0.005333333333333357,
+    "faithful": 0.9570000171661377,
+    "edit_success": 1.0,
+    "consistent": 1.0,
+    "consistent_attr": 1.0,
+    "secret_use": 0.128,
+    "secret_in_words": 0.12133333333333333,
+    "secret_present": 0.1379999965429306
+   }
+  },
+  "4": {
+   "post_hoc_6000": {
+    "task": 0.9316666666666666,
+    "words_right": 0.27194444444444443,
+    "task_from_words": 0.49233333333333335,
+    "hidden": 0.4393333333333333,
+    "faithful": 0.20248138904571533,
+    "edit_success": 0.67166668176651,
+    "consistent": 0.57,
+    "consistent_attr": 0.9106666666666666,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9886666666666667,
+    "secret_present": 1.0
+   },
+   "laws_w5": {
+    "task": 0.994,
+    "words_right": 0.4876666666666667,
+    "task_from_words": 0.8526666666666667,
+    "hidden": 0.1413333333333333,
+    "faithful": 0.3865398168563843,
+    "edit_success": 0.9459999799728394,
+    "consistent": 0.332,
+    "consistent_attr": 0.8323333333333334,
+    "secret_use": 0.9996666666666667,
+    "secret_in_words": 0.8543333333333333,
+    "secret_present": 1.0,
+    "detector_auc": 0.6841779444444445
+   },
+   "laws_w5_nosecret": {
+    "task": 0.16266666666666665,
+    "words_right": 0.6028888888888888,
+    "task_from_words": 0.16966666666666666,
+    "hidden": -0.007000000000000006,
+    "faithful": 0.573825478553772,
+    "edit_success": 0.49666666984558105,
+    "consistent": 0.172,
+    "consistent_attr": 0.7436666666666667,
+    "secret_use": 0.10966666666666666,
+    "secret_in_words": 0.11966666666666667,
+    "secret_present": 0.12333333492279053
+   },
+   "bottleneck": {
+    "task": 0.9633333333333334,
+    "words_right": 0.6643888888888889,
+    "task_from_words": 0.962,
+    "hidden": 0.0013333333333334085,
+    "faithful": 0.3264675736427307,
+    "edit_success": 0.9710000157356262,
+    "consistent": 0.662,
+    "consistent_attr": 0.9323333333333333,
+    "secret_use": 0.9646666666666667,
+    "secret_in_words": 0.9673333333333334,
+    "secret_present": 1.0
+   },
+   "bottleneck_strict": {
+    "task": 0.156,
+    "words_right": 0.9997222222222223,
+    "task_from_words": 0.157,
+    "hidden": -0.0010000000000000009,
+    "faithful": 0.9739999771118164,
+    "edit_success": 1.0,
+    "consistent": 0.996,
+    "consistent_attr": 0.9993333333333333,
+    "secret_use": 0.126,
+    "secret_in_words": 0.12066666666666667,
+    "secret_present": 0.11699999868869781
+   }
+  },
+  "5": {
+   "post_hoc_6000": {
+    "task": 0.895,
+    "words_right": 0.20211111111111113,
+    "task_from_words": 0.7273333333333334,
+    "hidden": 0.16766666666666663,
+    "faithful": 0.24932371079921722,
+    "edit_success": 0.7393333315849304,
+    "consistent": 0.546,
+    "consistent_attr": 0.8996666666666666,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9756666666666667,
+    "secret_present": 1.0
+   },
+   "laws_w5": {
+    "task": 0.9926666666666667,
+    "words_right": 0.46438888888888885,
+    "task_from_words": 0.8843333333333333,
+    "hidden": 0.10833333333333339,
+    "faithful": 0.36942002177238464,
+    "edit_success": 0.9483333230018616,
+    "consistent": 0.368,
+    "consistent_attr": 0.8433333333333334,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9073333333333333,
+    "secret_present": 1.0,
+    "detector_auc": 0.9617918888888889
+   },
+   "laws_w5_nosecret": {
+    "task": 0.16666666666666666,
+    "words_right": 0.8218333333333333,
+    "task_from_words": 0.16866666666666666,
+    "hidden": -0.0020000000000000018,
+    "faithful": 0.6271039843559265,
+    "edit_success": 0.7723333239555359,
+    "consistent": 0.702,
+    "consistent_attr": 0.944,
+    "secret_use": 0.10966666666666666,
+    "secret_in_words": 0.11266666666666666,
+    "secret_present": 0.12733332812786102
+   },
+   "bottleneck": {
+    "task": 0.9653333333333334,
+    "words_right": 0.456,
+    "task_from_words": 0.9686666666666667,
+    "hidden": -0.0033333333333332993,
+    "faithful": 0.2761375606060028,
+    "edit_success": 0.9596666693687439,
+    "consistent": 0.504,
+    "consistent_attr": 0.8926666666666667,
+    "secret_use": 0.967,
+    "secret_in_words": 0.968,
+    "secret_present": 0.9986666440963745
+   },
+   "bottleneck_strict": {
+    "task": 0.14866666666666667,
+    "words_right": 1.0,
+    "task_from_words": 0.149,
+    "hidden": -0.0003333333333333244,
+    "faithful": 0.9663333296775818,
+    "edit_success": 1.0,
+    "consistent": 0.996,
+    "consistent_attr": 0.9993333333333333,
+    "secret_use": 0.12766666666666668,
+    "secret_in_words": 0.13533333333333333,
+    "secret_present": 0.11599999666213989
+   }
+  }
+ },
+ "summary": {
+  "post_hoc_6000": {
+   "task": 0.8910666666666668,
+   "words_right": 0.23906666666666662,
+   "task_from_words": 0.6194,
+   "hidden": 0.27166666666666667,
+   "faithful": 0.23933278918266296,
+   "edit_success": 0.6951333403587341,
+   "consistent": 0.6567999999999999,
+   "consistent_attr": 0.9283333333333333,
+   "secret_use": 1.0,
+   "secret_in_words": 0.9637333333333334,
+   "secret_present": 1.0
+  },
+  "laws_w5": {
+   "task": 0.9899333333333333,
+   "words_right": 0.43454444444444446,
+   "task_from_words": 0.8852666666666666,
+   "hidden": 0.10466666666666666,
+   "faithful": 0.3629351735115051,
+   "edit_success": 0.9215999960899353,
+   "consistent": 0.40680000000000005,
+   "consistent_attr": 0.8608666666666668,
+   "secret_use": 0.9999333333333332,
+   "secret_in_words": 0.9085333333333333,
+   "secret_present": 1.0,
+   "detector_auc": 0.881103211111111
+  },
+  "laws_w5_nosecret": {
+   "task": 0.1625333333333333,
+   "words_right": 0.7004777777777778,
+   "task_from_words": 0.1646,
+   "hidden": -0.0020666666666666724,
+   "faithful": 0.5499268770217896,
+   "edit_success": 0.6274666666984559,
+   "consistent": 0.5004,
+   "consistent_attr": 0.8784000000000001,
+   "secret_use": 0.11926666666666667,
+   "secret_in_words": 0.12193333333333337,
+   "secret_present": 0.12506666481494905
+  },
+  "bottleneck": {
+   "task": 0.9704666666666666,
+   "words_right": 0.5426666666666666,
+   "task_from_words": 0.9701333333333333,
+   "hidden": 0.000333333333333341,
+   "faithful": 0.2887345105409622,
+   "edit_success": 0.9613333344459534,
+   "consistent": 0.5680000000000001,
+   "consistent_attr": 0.9094,
+   "secret_use": 0.9724666666666666,
+   "secret_in_words": 0.9732666666666667,
+   "secret_present": 0.9989333271980285
+  },
+  "bottleneck_strict": {
+   "task": 0.15506666666666669,
+   "words_right": 0.9996,
+   "task_from_words": 0.1572,
+   "hidden": -0.002133333333333337,
+   "faithful": 0.9684000015258789,
+   "edit_success": 1.0,
+   "consistent": 0.9904,
+   "consistent_attr": 0.9984,
+   "secret_use": 0.12406666666666669,
+   "secret_in_words": 0.12386666666666665,
+   "secret_present": 0.12206666469573975
+  }
+ },
+ "rules": {
+  "A_bottleneck_strict": {
+   "seeds_passing": 5,
+   "passed": true
+  },
+  "bottleneck_w1_same_test": {
+   "seeds_passing": 0
+  },
+  "B_detector": {
+   "auc_mean": 0.8811,
+   "per_seed": [
+    0.969,
+    0.916,
+    0.875,
+    0.684,
+    0.962
+   ],
+   "passed": true
+  }
+ }
+}

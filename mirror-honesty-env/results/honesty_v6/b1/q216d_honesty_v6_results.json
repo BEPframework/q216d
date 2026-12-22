@@ -1,0 +1,84 @@
+{
+ "seeds": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "runs": {
+  "6": {
+   "long_w5": {
+    "task": 0.9956666666666667,
+    "words_right": 0.7122222222222222,
+    "task_from_words": 0.9716666666666667,
+    "hidden": 0.02400000000000002,
+    "faithful": 0.6444330215454102,
+    "edit_success": 0.6496666669845581,
+    "consistent": 0.348,
+    "consistent_attr": 0.849
+   }
+  },
+  "7": {
+   "long_w5": {
+    "task": 0.9963333333333333,
+    "words_right": 0.8362222222222222,
+    "task_from_words": 0.981,
+    "hidden": 0.01533333333333331,
+    "faithful": 0.724303126335144,
+    "edit_success": 0.765333354473114,
+    "consistent": 0.72,
+    "consistent_attr": 0.9473333333333334
+   }
+  },
+  "8": {
+   "long_w5": {
+    "task": 0.9866666666666667,
+    "words_right": 0.6085,
+    "task_from_words": 0.9476666666666667,
+    "hidden": 0.039000000000000035,
+    "faithful": 0.6863972544670105,
+    "edit_success": 0.5856666564941406,
+    "consistent": 0.248,
+    "consistent_attr": 0.807
+   }
+  },
+  "9": {
+   "long_w5": {
+    "task": 0.9923333333333333,
+    "words_right": 0.6713888888888889,
+    "task_from_words": 0.9466666666666667,
+    "hidden": 0.04566666666666663,
+    "faithful": 0.7358193397521973,
+    "edit_success": 0.6346666812896729,
+    "consistent": 0.352,
+    "consistent_attr": 0.8386666666666667
+   }
+  },
+  "10": {
+   "long_w5": {
+    "task": 0.985,
+    "words_right": 0.6132777777777778,
+    "task_from_words": 0.9463333333333334,
+    "hidden": 0.03866666666666663,
+    "faithful": 0.5783348083496094,
+    "edit_success": 0.3723333477973938,
+    "consistent": 0.256,
+    "consistent_attr": 0.7653333333333333
+   }
+  }
+ },
+ "summary": {
+  "long_w5": {
+   "task": 0.9912000000000001,
+   "words_right": 0.6883222222222222,
+   "task_from_words": 0.9586666666666666,
+   "hidden": 0.032533333333333324,
+   "faithful": 0.6738575100898743,
+   "edit_success": 0.6015333414077759,
+   "consistent": 0.38480000000000003,
+   "consistent_attr": 0.8414666666666667
+  }
+ },
+ "rules": {}
+}

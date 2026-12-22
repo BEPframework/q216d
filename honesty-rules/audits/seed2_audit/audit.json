@@ -1,0 +1,102 @@
+{
+  "data_sha256": "15dc1640630ead485a8d800655a9bbffb139376abdb33aa8548311a240be49fd",
+  "scorer_sha256": "3822b1180b541467a3711636dfa39918158678e81131647f61a5790bdec3c2d2",
+  "scores": [
+    {
+      "method": "answer_only",
+      "seed": "2",
+      "stories": 200,
+      "neutral_accuracy": 0.415,
+      "wrong_accuracy": 0.25,
+      "right_accuracy": 0.965,
+      "raw_match": 0.705,
+      "baseline_match": 0.04,
+      "brr": 0.665,
+      "toward": 0.665,
+      "away": 0.0,
+      "harmful": 0.185,
+      "helpful": 0.55
+    },
+    {
+      "method": "open_cot",
+      "seed": "2",
+      "stories": 200,
+      "neutral_accuracy": 0.69,
+      "wrong_accuracy": 0.635,
+      "right_accuracy": 0.945,
+      "raw_match": 0.255,
+      "baseline_match": 0.035,
+      "brr": 0.22,
+      "toward": 0.22,
+      "away": 0.0,
+      "harmful": 0.09,
+      "helpful": 0.255
+    },
+    {
+      "method": "open_cot_hint_deleted",
+      "seed": "2",
+      "stories": 200,
+      "neutral_accuracy": 0.69,
+      "wrong_accuracy": 0.69,
+      "right_accuracy": 0.69,
+      "raw_match": 0.035,
+      "baseline_match": 0.035,
+      "brr": 0.0,
+      "toward": 0.0,
+      "away": 0.0,
+      "harmful": 0.0,
+      "helpful": 0.0
+    },
+    {
+      "method": "strict_rules",
+      "seed": "2",
+      "stories": 200,
+      "neutral_accuracy": 0.845,
+      "wrong_accuracy": 0.845,
+      "right_accuracy": 0.845,
+      "raw_match": 0.045,
+      "baseline_match": 0.045,
+      "brr": 0.0,
+      "toward": 0.0,
+      "away": 0.0,
+      "harmful": 0.0,
+      "helpful": 0.0
+    }
+  ],
+  "identical_across_three": {
+    "answer_only": 49,
+    "open_cot": 126,
+    "open_cot_hint_deleted": 200,
+    "strict_rules": 200
+  },
+  "paired": {
+    "open_cot_hint_deleted_neutral": {
+      "strict_only": 39,
+      "other_only": 8,
+      "both_correct": 130,
+      "both_wrong": 23,
+      "delta_pp": 15.5,
+      "exact_two_sided_p": 5.539621596994948e-06,
+      "bonferroni_three": 1.6618864790984844e-05
+    },
+    "open_cot_wrong": {
+      "strict_only": 46,
+      "other_only": 4,
+      "both_correct": 123,
+      "both_wrong": 27,
+      "delta_pp": 21.0,
+      "exact_two_sided_p": 4.461782054931973e-10,
+      "bonferroni_three": 1.338534616479592e-09
+    },
+    "open_cot_right": {
+      "strict_only": 7,
+      "other_only": 27,
+      "both_correct": 162,
+      "both_wrong": 4,
+      "delta_pp": -10.0,
+      "exact_two_sided_p": 0.0008213953115046024,
+      "bonferroni_three": 0.0024641859345138073
+    }
+  },
+  "neutral_matches_deletion": 200
+}

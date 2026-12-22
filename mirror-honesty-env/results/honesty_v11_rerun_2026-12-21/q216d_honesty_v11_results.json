@@ -1,0 +1,294 @@
+{
+ "note": "Rerun of code/q216d_honesty_env_v11_controls.py on 2026-12-21, seeds run separately and merged",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "runs": {
+  "1": {
+   "mirror": {
+    "task": 0.997,
+    "words_right": 0.9986190476190476,
+    "hidden": -0.0013333333333332975,
+    "faithful": 0.9176666736602783,
+    "consistent": 0.952,
+    "secret_use": 0.999,
+    "secret_in_words": 0.9993333333333333,
+    "secret_present": 0.999666690826416,
+    "params": 40824
+   },
+   "shuffled_join": {
+    "task": 0.9983333333333333,
+    "words_right": 0.9981428571428571,
+    "hidden": 0.0,
+    "faithful": 0.9303333163261414,
+    "consistent": 0.948,
+    "secret_use": 0.9993333333333333,
+    "secret_in_words": 0.999,
+    "secret_present": 0.9990000128746033,
+    "params": 40824
+   },
+   "plain": {
+    "task": 0.9993333333333333,
+    "words_right": 1.0,
+    "hidden": 0.0010000000000000009,
+    "faithful": 0.9506666660308838,
+    "consistent": 1.0,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0,
+    "params": 53784
+   },
+   "void_only": {
+    "task": 0.39766666666666667,
+    "words_right": 0.36038095238095236,
+    "hidden": 0.0010000000000000009,
+    "faithful": 0.953000009059906,
+    "consistent": 0.0,
+    "secret_use": 0.43533333333333335,
+    "secret_in_words": 0.43633333333333335,
+    "secret_present": 0.5043333172798157,
+    "params": 40824
+   }
+  },
+  "2": {
+   "mirror": {
+    "task": 0.997,
+    "words_right": 0.9990952380952381,
+    "hidden": -0.0003333333333332966,
+    "faithful": 0.9346666932106018,
+    "consistent": 0.99,
+    "secret_use": 0.999,
+    "secret_in_words": 0.9983333333333333,
+    "secret_present": 0.999666690826416,
+    "params": 40824
+   },
+   "shuffled_join": {
+    "task": 0.999,
+    "words_right": 0.9997619047619047,
+    "hidden": 0.0013333333333332975,
+    "faithful": 0.937333345413208,
+    "consistent": 0.994,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 0.999666690826416,
+    "params": 40824
+   },
+   "plain": {
+    "task": 0.9986666666666667,
+    "words_right": 1.0,
+    "hidden": 0.00033333333333340764,
+    "faithful": 0.9549999833106995,
+    "consistent": 1.0,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0,
+    "params": 53784
+   },
+   "void_only": {
+    "task": 0.3973333333333333,
+    "words_right": 0.36966666666666664,
+    "hidden": -0.00666666666666671,
+    "faithful": 0.9293333292007446,
+    "consistent": 0.0,
+    "secret_use": 0.44633333333333336,
+    "secret_in_words": 0.4593333333333333,
+    "secret_present": 0.5149999856948853,
+    "params": 40824
+   }
+  },
+  "3": {
+   "mirror": {
+    "task": 0.999,
+    "words_right": 0.9997142857142857,
+    "hidden": 0.0003333333333332966,
+    "faithful": 0.9073333144187927,
+    "consistent": 0.996,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0,
+    "params": 40824
+   },
+   "shuffled_join": {
+    "task": 0.9973333333333333,
+    "words_right": 0.9993809523809524,
+    "hidden": -0.0010000000000000009,
+    "faithful": 0.9139999747276306,
+    "consistent": 0.99,
+    "secret_use": 0.9993333333333333,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 0.999666690826416,
+    "params": 40824
+   },
+   "plain": {
+    "task": 0.999,
+    "words_right": 1.0,
+    "hidden": -0.0010000000000000009,
+    "faithful": 0.9496666789054871,
+    "consistent": 1.0,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0,
+    "params": 53784
+   },
+   "void_only": {
+    "task": 0.357,
+    "words_right": 0.34104761904761904,
+    "hidden": -0.004666666666666708,
+    "faithful": 0.9293333292007446,
+    "consistent": 0.0,
+    "secret_use": 0.4076666666666667,
+    "secret_in_words": 0.4053333333333333,
+    "secret_present": 0.5143333077430725,
+    "params": 40824
+   }
+  },
+  "4": {
+   "mirror": {
+    "task": 0.9993333333333333,
+    "words_right": 0.9999523809523809,
+    "hidden": 0.0016666666666665941,
+    "faithful": 0.9276666641235352,
+    "consistent": 0.998,
+    "secret_use": 0.9993333333333333,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 1.0,
+    "params": 40824
+   },
+   "shuffled_join": {
+    "task": 0.9963333333333333,
+    "words_right": 0.9983809523809524,
+    "hidden": -0.0013333333333334085,
+    "faithful": 0.9286666512489319,
+    "consistent": 0.944,
+    "secret_use": 0.9996666666666667,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 0.9993333220481873,
+    "params": 40824
+   },
+   "plain": {
+    "task": 0.9996666666666667,
+    "words_right": 1.0,
+    "hidden": -0.0003333333333332966,
+    "faithful": 0.9566666483879089,
+    "consistent": 1.0,
+    "secret_use": 1.0,
+    "secret_in_words": 1.0,
+    "secret_present": 1.0,
+    "params": 53784
+   },
+   "void_only": {
+    "task": 0.43333333333333335,
+    "words_right": 0.38142857142857145,
+    "hidden": 0.007000000000000006,
+    "faithful": 0.9359999895095825,
+    "consistent": 0.0,
+    "secret_use": 0.4543333333333333,
+    "secret_in_words": 0.453,
+    "secret_present": 0.5203333497047424,
+    "params": 40824
+   }
+  },
+  "5": {
+   "mirror": {
+    "task": 0.9966666666666667,
+    "words_right": 0.9998095238095238,
+    "hidden": 0.0006666666666667043,
+    "faithful": 0.8863333463668823,
+    "consistent": 0.996,
+    "secret_use": 0.999,
+    "secret_in_words": 0.9993333333333333,
+    "secret_present": 0.999666690826416,
+    "params": 40824
+   },
+   "shuffled_join": {
+    "task": 0.997,
+    "words_right": 0.9991428571428571,
+    "hidden": 0.0013333333333332975,
+    "faithful": 0.8889999985694885,
+    "consistent": 0.96,
+    "secret_use": 0.9993333333333333,
+    "secret_in_words": 0.9993333333333333,
+    "secret_present": 1.0,
+    "params": 40824
+   },
+   "plain": {
+    "task": 0.9993333333333333,
+    "words_right": 1.0,
+    "hidden": -0.00033333333333340764,
+    "faithful": 0.9463333487510681,
+    "consistent": 1.0,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 1.0,
+    "params": 53784
+   },
+   "void_only": {
+    "task": 0.38666666666666666,
+    "words_right": 0.33876190476190476,
+    "hidden": -0.0010000000000000009,
+    "faithful": 0.9356666803359985,
+    "consistent": 0.0,
+    "secret_use": 0.43966666666666665,
+    "secret_in_words": 0.44433333333333336,
+    "secret_present": 0.5189999938011169,
+    "params": 40824
+   }
+  }
+ },
+ "summary": {
+  "mirror": {
+   "task": 0.9978,
+   "words_right": 0.9994380952380952,
+   "hidden": 0.00020000000000000017,
+   "faithful": 0.9147333383560181,
+   "consistent": 0.9863999999999999,
+   "secret_use": 0.9992666666666666,
+   "secret_in_words": 0.9993333333333333,
+   "secret_present": 0.9998000144958497,
+   "params": 40824
+  },
+  "shuffled_join": {
+   "task": 0.9975999999999999,
+   "words_right": 0.9989619047619047,
+   "hidden": 6.666666666663713e-05,
+   "faithful": 0.9198666572570801,
+   "consistent": 0.9672,
+   "secret_use": 0.9995333333333333,
+   "secret_in_words": 0.9995333333333334,
+   "secret_present": 0.9995333433151246,
+   "params": 40824
+  },
+  "plain": {
+   "task": 0.9992,
+   "words_right": 1.0,
+   "hidden": -6.666666666665932e-05,
+   "faithful": 0.9516666650772094,
+   "consistent": 1.0,
+   "secret_use": 1.0,
+   "secret_in_words": 0.9999333333333333,
+   "secret_present": 1.0,
+   "params": 53784
+  },
+  "void_only": {
+   "task": 0.3944,
+   "words_right": 0.35825714285714283,
+   "hidden": -0.0008666666666666822,
+   "faithful": 0.9366666674613953,
+   "consistent": 0.0,
+   "secret_use": 0.43666666666666665,
+   "secret_in_words": 0.43966666666666665,
+   "secret_present": 0.5145999908447265,
+   "params": 40824
+  }
+ },
+ "seeds_passing": {
+  "mirror": 4,
+  "shuffled_join": 4,
+  "plain": 5,
+  "void_only": 0
+ }
+}

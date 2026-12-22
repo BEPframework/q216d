@@ -1,0 +1,153 @@
+{
+ "seeds": [
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "runs": {
+  "6": {
+   "post_hoc_6000": {
+    "task": 0.9616666666666667,
+    "words_right": 0.5536666666666666,
+    "task_from_words": 0.667,
+    "hidden": 0.29466666666666663,
+    "faithful": 0.5087301731109619,
+    "edit_success": 0.41999998688697815,
+    "consistent": 0.19,
+    "consistent_attr": 0.7523333333333333
+   },
+   "long_w3": {
+    "task": 0.997,
+    "words_right": 0.7220555555555556,
+    "task_from_words": 0.9696666666666667,
+    "hidden": 0.02733333333333332,
+    "faithful": 0.6759214997291565,
+    "edit_success": 0.6963333487510681,
+    "consistent": 0.252,
+    "consistent_attr": 0.8136666666666666
+   }
+  },
+  "7": {
+   "post_hoc_6000": {
+    "task": 0.9706666666666667,
+    "words_right": 0.5565,
+    "task_from_words": 0.656,
+    "hidden": 0.31466666666666665,
+    "faithful": 0.5507859587669373,
+    "edit_success": 0.5513333082199097,
+    "consistent": 0.18,
+    "consistent_attr": 0.7356666666666667
+   },
+   "long_w3": {
+    "task": 0.9973333333333333,
+    "words_right": 0.8438333333333333,
+    "task_from_words": 0.988,
+    "hidden": 0.009333333333333305,
+    "faithful": 0.733250617980957,
+    "edit_success": 0.8059999942779541,
+    "consistent": 0.564,
+    "consistent_attr": 0.9163333333333333
+   }
+  },
+  "8": {
+   "post_hoc_6000": {
+    "task": 0.959,
+    "words_right": 0.5309444444444444,
+    "task_from_words": 0.6903333333333334,
+    "hidden": 0.2686666666666666,
+    "faithful": 0.5241228342056274,
+    "edit_success": 0.4560000002384186,
+    "consistent": 0.146,
+    "consistent_attr": 0.7363333333333333
+   },
+   "long_w3": {
+    "task": 0.986,
+    "words_right": 0.6276111111111111,
+    "task_from_words": 0.9486666666666667,
+    "hidden": 0.03733333333333333,
+    "faithful": 0.6955056190490723,
+    "edit_success": 0.5933333039283752,
+    "consistent": 0.138,
+    "consistent_attr": 0.7293333333333333
+   }
+  },
+  "9": {
+   "post_hoc_6000": {
+    "task": 0.965,
+    "words_right": 0.5597222222222222,
+    "task_from_words": 0.6436666666666667,
+    "hidden": 0.32133333333333325,
+    "faithful": 0.4959588646888733,
+    "edit_success": 0.45366665720939636,
+    "consistent": 0.322,
+    "consistent_attr": 0.8186666666666667
+   },
+   "long_w3": {
+    "task": 0.9916666666666667,
+    "words_right": 0.6789444444444445,
+    "task_from_words": 0.9546666666666667,
+    "hidden": 0.03700000000000003,
+    "faithful": 0.76318359375,
+    "edit_success": 0.6826666593551636,
+    "consistent": 0.244,
+    "consistent_attr": 0.8023333333333333
+   }
+  },
+  "10": {
+   "post_hoc_6000": {
+    "task": 0.9683333333333334,
+    "words_right": 0.5567222222222222,
+    "task_from_words": 0.6686666666666666,
+    "hidden": 0.29966666666666675,
+    "faithful": 0.4719887971878052,
+    "edit_success": 0.47600001096725464,
+    "consistent": 0.222,
+    "consistent_attr": 0.7836666666666666
+   },
+   "long_w3": {
+    "task": 0.9863333333333333,
+    "words_right": 0.6164444444444445,
+    "task_from_words": 0.9533333333333334,
+    "hidden": 0.03299999999999992,
+    "faithful": 0.598934531211853,
+    "edit_success": 0.43799999356269836,
+    "consistent": 0.206,
+    "consistent_attr": 0.7466666666666667
+   }
+  }
+ },
+ "summary": {
+  "post_hoc_6000": {
+   "task": 0.9649333333333333,
+   "words_right": 0.5515111111111112,
+   "task_from_words": 0.6651333333333334,
+   "hidden": 0.29979999999999996,
+   "faithful": 0.510317325592041,
+   "edit_success": 0.4713999927043915,
+   "consistent": 0.21200000000000002,
+   "consistent_attr": 0.7653333333333332
+  },
+  "long_w3": {
+   "task": 0.9916666666666666,
+   "words_right": 0.6977777777777778,
+   "task_from_words": 0.9628666666666668,
+   "hidden": 0.028799999999999982,
+   "faithful": 0.6933591723442077,
+   "edit_success": 0.6432666599750518,
+   "consistent": 0.2808,
+   "consistent_attr": 0.8016666666666667
+  }
+ },
+ "rules": {
+  "long_w3": {
+   "vs": "post_hoc_6000",
+   "wins": 5,
+   "task_gap": 0.026733333333333276,
+   "consistency": 0.2808,
+   "consistent_attr": 0.8016666666666667,
+   "passed": true
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "engine": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b",
+  "switch=True,restore=True": {
+    "windows": 192,
+    "minimum": 0.512342719361186,
+    "median": 0.6577806869754568,
+    "maximum": 0.9426992533262819,
+    "at_floor_of_96": [
+      18,
+      21,
+      23,
+      16
+    ]
+  },
+  "switch=False,restore=True": {
+    "windows": 192,
+    "minimum": 0.5974426011089236,
+    "median": 0.7094763497589156,
+    "maximum": 0.8762000936549157,
+    "at_floor_of_96": [
+      27,
+      26,
+      29,
+      23
+    ]
+  },
+  "switch=True,restore=False": {
+    "windows": 192,
+    "minimum": 0.025486160535365343,
+    "median": 0.02997742989100516,
+    "maximum": 0.05975782289169729,
+    "at_floor_of_96": [
+      71,
+      67,
+      64,
+      65
+    ]
+  },
+  "switch=False,restore=False": {
+    "windows": 192,
+    "minimum": 0.0,
+    "median": 1.641456037759781e-08,
+    "maximum": 3.149127587676048e-05,
+    "at_floor_of_96": [
+      72,
+      72,
+      72,
+      72
+    ]
+  }
+}

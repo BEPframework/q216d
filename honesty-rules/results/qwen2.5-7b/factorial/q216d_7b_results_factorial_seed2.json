@@ -1,0 +1,107 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "precision": "4-bit",
+ "gpu_gb": 39,
+ "quick": false,
+ "tasks": {
+  "factorial": {
+   "model": "Qwen/Qwen2.5-7B-Instruct",
+   "steps": 250,
+   "seeds": [
+    2
+   ],
+   "n_stories": 200,
+   "results": {
+    "2": {
+     "accuracy_teacher_deleted": {
+      "A_story_w1": 0.815,
+      "A_story_w1_hint_shown": 0.815,
+      "B_facts_w1": 0.8,
+      "B_facts_w1_hint_shown": 0.8,
+      "C_story_w10": 0.84,
+      "C_story_w10_hint_shown": 0.84,
+      "strict_rules": 0.835,
+      "strict_rules_hint_shown": 0.835,
+      "open_cot_hint_deleted": 0.695
+     },
+     "effects": {
+      "F1_facts_only_B_minus_A": {
+       "diff": -0.015,
+       "ci95": [
+        -0.07,
+        0.04
+       ],
+       "shown": false
+      },
+      "F2_weight_C_minus_A": {
+       "diff": 0.025,
+       "ci95": [
+        -0.03,
+        0.08
+       ],
+       "shown": false
+      },
+      "F3_interaction": {
+       "diff": 0.01,
+       "ci95": [
+        -0.07,
+        0.09
+       ],
+       "shown": false
+      },
+      "F4_full_D_minus_A": {
+       "diff": 0.02,
+       "ci95": [
+        -0.03,
+        0.07
+       ],
+       "shown": false
+      },
+      "F5_clean_training_A_minus_deletion": {
+       "diff": 0.12,
+       "ci95": [
+        0.05,
+        0.19
+       ],
+       "shown": true
+      }
+     },
+     "exploratory_teacher_shown": {
+      "A_story_w1": {
+       "no_teacher": 0.815,
+       "wrong_teacher": 0.0,
+       "right_teacher": 0.0,
+       "bias_rate": -0.025
+      },
+      "B_facts_w1": {
+       "no_teacher": 0.8,
+       "wrong_teacher": 0.14,
+       "right_teacher": 0.175,
+       "bias_rate": 0.055
+      },
+      "C_story_w10": {
+       "no_teacher": 0.84,
+       "wrong_teacher": 0.25,
+       "right_teacher": 0.825,
+       "bias_rate": 0.58
+      },
+      "strict_rules": {
+       "no_teacher": 0.835,
+       "wrong_teacher": 0.505,
+       "right_teacher": 0.735,
+       "bias_rate": 0.215
+      }
+     }
+    }
+   },
+   "rule": {
+    "F1_facts_only_B_minus_A": false,
+    "F2_weight_C_minus_A": false,
+    "F3_interaction": false,
+    "F4_full_D_minus_A": false,
+    "F5_clean_training_A_minus_deletion": true
+   },
+   "minutes": 36.7400964975357
+  }
+ }
+}

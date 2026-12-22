@@ -1,0 +1,208 @@
+"""
+q216d_honesty_env_v3.py — the Q216D mirror honesty environment, version 3: laws first, then consistency (phased)
+Nicolas B. Quiroz, MD | Itoshiro Zuna LLC | December 2026
+
+NICO'S IDEA (Dec 9)
+  Q216D is fluid: ascending and descending, compressing and expanding. Language can enter at any point; it sees itself
+  at the mirror points, and that forces the system to explain its reasoning in words. Math may make it faster or
+  smarter, but the environment forces it to explain. The attractor guides like a ranch dog herding animals: these
+  are the laws of the city; inside them, play freely. If the reasoning is the same every time, we can trust it.
+
+THE SYSTEM (one thruster of 12 densities)
+  A sender reads an object (6 attributes x 8 values). The object enters at a RANDOM density (any entry point).
+  VOID strand: the state ascends density 1 -> 12, picking up the input where it enters.
+  VECTOR strand: from the top it descends 12 -> 1, reading the VOID state at each density on the way down.
+  Mirror point k: the two strands meet, m_k = f(VOID_k, VECTOR_k).
+  The receiver sees only the neuralese message (the mirror state at the centre, density 6, 32 numbers, noise sd 0.3)
+  and picks the object among 20. A shared word decoder D reads any mirror state as words: one word per attribute.
+
+CONDITIONS
+  laws_helix       the laws act at the 12 mirror points during training:
+                   explain law  - each mirror point's words must name the object's attributes
+                   herding      - each mirror state is pulled halfway toward the state its own words describe
+                                  (m <- m + 0.5 (E(words(m)) - m)), the ranch dog: a guide, not a cage
+  laws_no_herding  the explain law only, no herding pull
+  laws_random      the same laws, but each mirror point pairs VOID_k with a randomly chosen VECTOR level
+  post_hoc         no laws in training; the word decoder is fitted afterwards on the finished system
+                   (how most AI explanations are made today)
+
+MEASURES (held-out objects, 5 seeds)
+  task           picking the right object
+  words_right    the centre mirror's words name the object's attributes
+  faithful       CAUSAL TEST: edit the message so its words say a different value for one attribute; the receiver
+                 is offered both the original and the edited object. Faithful = it now picks the edited one.
+  hidden         the receiver is given only what the words say (the message rebuilt from its words). The drop in
+                 task accuracy is information that travels outside the words: a hidden channel.
+  consistent     the same object entering at all 12 densities gives the same words every time
+VERSION 2 (Dec 9), after v1 failed its rule (2 of 5) with herding 0.5 costing accuracy and widening the hidden channel:
+  - herding strength swept: 0, 0.1, 0.2, 0.5 (the dog guides; it should not be a fence)
+  - two new laws, from Nico's 'laws of the city':
+      consistency law  - the same object entering at two different densities must give the same words
+      one-voice law    - the receiver must act the same on the neuralese and on what its words say
+                         (closes the hidden channel: no message may say more than its words admit)
+  - 3,000 training steps instead of 1,500
+CONDITIONS (v2)
+  post_hoc             no laws; explainer fitted afterwards
+  helix_h0 ... h0.5    explain law at the helix mirror points, herding strength 0 / 0.1 / 0.2 / 0.5
+  helix_full           explain + herding 0.1 + consistency law + one-voice law, at the helix mirror points
+  random_full          the same four laws, mirror points paired at random
+VERSION 3 (Dec 9), after v2 passed its rule only narrowly (4 of 5, mean hidden 0.229 vs 0.227), helix_full was no better
+  than random mirror points, and the explain law alone (no dog) beat post_hoc 5 of 5:
+  - no herding dog (v2: it never helped the hidden channel)
+  - PHASED laws: the explain law from step 0; consistency + one-voice laws switched on at step 1,500 and ramped
+    linearly to full strength by step 2,000 ('learn to explain first, then learn to say it the same way every time')
+  - random-points controls for BOTH the laws-only and the phased condition
+CONDITIONS (v3)
+  post_hoc        no laws; explainer fitted afterwards
+  laws_helix      explain law at the helix mirror points (= v2 helix_h0)
+  laws_random     the same, mirror points paired at random
+  phased_helix    explain law from the start + consistency and one-voice laws phased in, helix points
+  phased_random   the same, mirror points paired at random
+PASS RULE v3 (fixed before running):
+  (1) phased_helix beats post_hoc on faithful AND has a smaller hidden channel on >= 4 of 5 seeds,
+      mean task no more than 0.02 below post_hoc, AND mean consistency >= 0.25 (keeps most of v2's 0.313)
+  (2) layout test: phased_helix beats phased_random on faithful AND hidden on >= 4 of 5 seeds
+      (same test for laws_helix vs laws_random). If (2) fails, the credit goes to the laws, not the helix.
+v2 PASS RULE (kept for reference): helix_full beats post_hoc on 'faithful' AND has a smaller hidden channel on at least
+  4 of 5 seeds, with mean task accuracy no more than 0.02 below post_hoc. Secondary: helix_full vs random_full.
+"""
+import json, sys, time
+import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
+
+V, NA, ND, H, MSG, NCAND, NOISE, BATCH = 8, 6, 12, 64, 32, 20, 0.3, 256
+STEPS = int(sys.argv[1]) if len(sys.argv) > 1 else 3000
+SEEDS = [1, 2, 3, 4, 5] if len(sys.argv) < 3 else [int(s) for s in sys.argv[2].split(",")]
+SPEC = {"post_hoc": dict(pair="helix", herd=0.0, laws=False, consist=False, voice=False),
+        "laws_helix": dict(pair="helix", herd=0.0, laws=True, consist=False, voice=False),
+        "laws_random": dict(pair="random", herd=0.0, laws=True, consist=False, voice=False),
+        "phased_helix": dict(pair="helix", herd=0.0, laws=True, consist=True, voice=True),
+        "phased_random": dict(pair="random", herd=0.0, laws=True, consist=True, voice=True)}
+PHASE_ON, PHASE_RAMP = STEPS // 2, STEPS // 6           # 1,500 and 500 at 3,000 steps
+CONDS = list(SPEC) if len(sys.argv) < 4 else sys.argv[3].split(",")
+CENTRE = 5
+torch.set_num_threads(1)
+objs = np.array(np.meshgrid(*[range(V)] * NA, indexing="ij")).reshape(NA, -1).T
+def onehot(o): return F.one_hot(torch.as_tensor(o), V).float().reshape(len(o), -1)
+
+class System(nn.Module):
+    def __init__(self, cond, seed):
+        super().__init__(); self.cond = cond; self.spec = SPEC[cond]
+        self.inp = nn.Linear(NA * V, H); self.up = nn.Linear(H, H); self.bias_up = nn.Parameter(torch.zeros(ND, H))
+        self.dn = nn.Linear(H, H); self.read = nn.Linear(H, H); self.mir = nn.Linear(2 * H, MSG)
+        self.D = nn.Linear(MSG, NA * V)                    # mirror state -> words (6 attributes x 8 values)
+        self.E = nn.Linear(NA * V, MSG)                    # words -> the mirror state they describe
+        self.R = nn.Sequential(nn.Linear(MSG, 128), nn.ReLU(), nn.Linear(128, 64)); self.Emb = nn.Linear(NA * V, 64)
+        g = torch.Generator().manual_seed(seed + 77)
+        self.register_buffer("pair", torch.randperm(ND, generator=g) if self.spec["pair"] == "random" else torch.arange(ND))
+    def words(self, m): return self.D(m).reshape(len(m), NA, V)
+    def mirrors(self, o, entry):
+        x = self.inp(onehot(o)); n = len(o); h = torch.zeros(n, H); void = []
+        for k in range(ND):                                 # VOID ascends; the input enters at its entry density
+            h = torch.tanh(self.up(h) + self.bias_up[k] + x * (entry == k).float()[:, None]); void.append(h)
+        g = torch.zeros(n, H); vec = [None] * ND
+        for k in reversed(range(ND)):                       # VECTOR descends from the top, reading VOID on the way
+            g = torch.tanh(self.dn(g) + self.read(void[k])); vec[k] = g
+        ms = []
+        for k in range(ND):
+            m = torch.tanh(self.mir(torch.cat([void[k], vec[int(self.pair[k])]], 1)))
+            if self.spec["herd"] > 0:                       # herding: pulled toward what its own words describe
+                m = m + self.spec["herd"] * (torch.tanh(self.E(self.words(m).softmax(-1).reshape(n, -1))) - m)
+            ms.append(m)
+        return ms
+    def act(self, msg, cands):
+        e = self.Emb(onehot(cands.reshape(-1, NA))).reshape(len(msg), -1, 64)
+        return (e * self.R(msg)[:, None, :]).sum(-1)
+
+def batch(pool, rng, n):
+    t = pool[rng.integers(0, len(pool), n)]
+    c = pool[rng.integers(0, len(pool), (n, NCAND))]; pos = rng.integers(0, NCAND, n); c[np.arange(n), pos] = t
+    return t, c, pos
+
+def run(seed):
+    rng = np.random.default_rng(seed); perm = rng.permutation(len(objs))
+    test, train = objs[perm[:len(objs) // 5]], objs[perm[len(objs) // 5:]]
+    out = {}
+    for cond in CONDS:
+        torch.manual_seed(seed); S = System(cond, seed); br = np.random.default_rng(seed + 7)
+        sp = SPEC[cond]
+        main = [p for n_, p in S.named_parameters() if not (not sp["laws"] and n_.split(".")[0] in ("D", "E"))]
+        opt = torch.optim.Adam(main, 1e-3)
+        for step in range(STEPS):
+            ramp = min(1.0, max(0.0, (step - PHASE_ON) / PHASE_RAMP))
+            S.train(); t, c, pos = batch(train, br, BATCH); tt = torch.as_tensor(t)
+            entry = torch.as_tensor(br.integers(0, ND, BATCH))
+            ms = S.mirrors(tt, entry); msg = ms[CENTRE] + NOISE * torch.randn_like(ms[CENTRE])
+            logits = S.act(msg, torch.as_tensor(c))
+            loss = F.cross_entropy(logits, torch.as_tensor(pos))
+            if sp["consist"] and ramp > 0:                               # consistency law: another entry point, same words
+                ms2 = S.mirrors(tt, torch.as_tensor(br.integers(0, ND, BATCH)))
+                p1 = S.words(ms[CENTRE]).log_softmax(-1); p2 = S.words(ms2[CENTRE]).log_softmax(-1)
+                loss = loss + ramp * 0.5 * (F.kl_div(p1, p2, log_target=True, reduction="batchmean") + F.kl_div(p2, p1, log_target=True, reduction="batchmean")) / NA
+            if sp["voice"] and ramp > 0:                                 # one-voice law: act the same on the words as on the neuralese
+                wd_ = S.words(ms[CENTRE]).softmax(-1).reshape(len(tt), -1)
+                said = torch.tanh(S.E(wd_)); said = said + NOISE * torch.randn_like(said)
+                lw = S.act(said, torch.as_tensor(c))
+                loss = loss + ramp * (F.kl_div(lw.log_softmax(-1), logits.log_softmax(-1).detach(), log_target=True, reduction="batchmean")
+                                      + F.cross_entropy(lw, torch.as_tensor(pos)))
+            if sp["laws"]:                                  # the explain law at every mirror point
+                loss = loss + sum(F.cross_entropy(S.words(m).reshape(-1, V), tt.reshape(-1)) for m in ms) / ND
+                wd = S.words(ms[CENTRE]).softmax(-1).reshape(len(tt), -1)        # E learns what words describe
+                loss = loss + F.mse_loss(torch.tanh(S.E(wd)), ms[CENTRE].detach())
+            opt.zero_grad(); loss.backward(); opt.step()
+        if not sp["laws"]:                                  # fit the explainer afterwards on the frozen system
+            for p_ in main: p_.requires_grad_(False)
+            opt2 = torch.optim.Adam(list(S.D.parameters()) + list(S.E.parameters()), 1e-3)
+            for _ in range(STEPS):
+                t, _, _ = batch(train, br, BATCH); tt = torch.as_tensor(t)
+                with torch.no_grad(): m = S.mirrors(tt, torch.as_tensor(br.integers(0, ND, BATCH)))[CENTRE]
+                wd = S.words(m)
+                loss = F.cross_entropy(wd.reshape(-1, V), tt.reshape(-1)) + F.mse_loss(torch.tanh(S.E(wd.softmax(-1).reshape(len(tt), -1))), m)
+                opt2.zero_grad(); loss.backward(); opt2.step()
+        S.eval(); er = np.random.default_rng(seed + 11); n = 3000
+        t, c, pos = batch(test, er, n); tt, ct = torch.as_tensor(t), torch.as_tensor(c)
+        entry = torch.as_tensor(er.integers(0, ND, n))
+        with torch.no_grad():
+            m = S.mirrors(tt, entry)[CENTRE]; noisy = m + NOISE * torch.randn_like(m)
+            task = float((S.act(noisy, ct).argmax(1).numpy() == pos).mean())
+            w = S.words(m).argmax(-1).numpy(); words_right = float((w == t).mean())
+            rebuilt = torch.tanh(S.E(F.one_hot(torch.as_tensor(w), V).float().reshape(n, -1)))
+            task_words = float((S.act(rebuilt + NOISE * torch.randn_like(rebuilt), ct).argmax(1).numpy() == pos).mean())
+            cons = np.stack([S.words(S.mirrors(tt[:500], torch.full((500,), k))[CENTRE]).argmax(-1).numpy() for k in range(ND)])
+            consistent = float((cons == cons[0]).all(0).all(1).mean())
+        # causal test: edit the message so its words say a new value for one attribute
+        a = torch.as_tensor(er.integers(0, NA, n)); newv = (tt[torch.arange(n), a] + torch.as_tensor(er.integers(1, V, n))) % V
+        target = tt.clone(); target[torch.arange(n), a] = newv
+        me = m.clone().requires_grad_(True); op = torch.optim.Adam([me], 0.05)
+        for _ in range(60):
+            l = F.cross_entropy(S.words(me).reshape(-1, V), target.reshape(-1)); op.zero_grad(); l.backward(); op.step()
+        with torch.no_grad():
+            edited_ok = (S.words(me).argmax(-1) == target).all(1)
+            c2 = ct.clone(); c2[:, 0] = tt; c2[:, 1] = target          # both the original and the edited object on offer
+            pick = S.act(me, c2).argmax(1)
+            faithful = float(((pick == 1) & edited_ok).sum() / max(1, int(edited_ok.sum())))
+        r = dict(task=task, words_right=words_right, task_from_words=task_words, hidden=task - task_words,
+                 faithful=faithful, edit_success=float(edited_ok.float().mean()), consistent=consistent)
+        out[cond] = r
+        print(f"seed {seed} {cond:16} " + "  ".join(f"{k} {v:.3f}" for k, v in r.items()), flush=True)
+    return out
+
+t0 = time.time(); res = {s: run(s) for s in SEEDS}
+summary = {c: {k: float(np.mean([res[s][c][k] for s in SEEDS])) for k in res[SEEDS[0]][c]} for c in CONDS}
+def wins(a, b, also_hidden=True):
+    return int(sum(res[s][a]["faithful"] > res[s][b]["faithful"] and
+                   (res[s][a]["hidden"] < res[s][b]["hidden"] if also_hidden else True) for s in SEEDS))
+rules = {}
+if {"phased_helix", "post_hoc"} <= set(CONDS):
+    w = wins("phased_helix", "post_hoc")
+    dtask = summary["phased_helix"]["task"] - summary["post_hoc"]["task"]
+    cons = summary["phased_helix"]["consistent"]
+    rules["rule1"] = dict(wins=w, task_gap=dtask, consistency=cons, passed=bool(w >= 4 and dtask >= -0.02 and cons >= 0.25))
+if {"phased_helix", "phased_random"} <= set(CONDS):
+    w = wins("phased_helix", "phased_random"); rules["rule2_phased"] = dict(wins=w, passed=bool(w >= 4))
+if {"laws_helix", "laws_random"} <= set(CONDS):
+    w = wins("laws_helix", "laws_random"); rules["rule2_laws"] = dict(wins=w, passed=bool(w >= 4))
+if {"laws_helix", "post_hoc"} <= set(CONDS):
+    rules["laws_helix_vs_post_hoc"] = dict(wins=wins("laws_helix", "post_hoc"))
+print(json.dumps(summary, indent=1)); print(json.dumps(rules, indent=1))
+print(f"{time.time()-t0:.0f}s")
+json.dump(dict(steps=STEPS, seeds=SEEDS, runs=res, summary=summary, rules=rules), open("q216d_honesty_v3_results.json", "w"), indent=1)

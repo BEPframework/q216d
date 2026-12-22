@@ -1,0 +1,31 @@
+{
+  "title": "Q216D: honesty rules for language models, and the formal core",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "description": "<p>First release of the Q216D research record. Contents: three training rules for faithful reasoning under misleading hints, tested on Qwen2.5-7B and OLMo-2 7B against published baselines; the simulated environment the rules came from, with a control showing that the effect comes from the rules and not from the Q216D mirror structure; the definition of Q216D; and Lean 4 proofs. Results against the design are included: the untuned Qwen2.5-7B was about 14 points more accurate than the trained method.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
+  "creators": [
+    {
+      "name": "Quiroz, Nicolas B.",
+      "affiliation": "Itoshiro Zuna LLC",
+      "orcid": "0009-0003-8431-0048"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "language models",
+    "faithful reasoning",
+    "chain-of-thought",
+    "authority bias",
+    "formal verification",
+    "negative results",
+    "Q216D"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24408700",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

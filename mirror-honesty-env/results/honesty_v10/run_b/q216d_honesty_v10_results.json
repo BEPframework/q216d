@@ -1,0 +1,102 @@
+{
+ "seeds": [
+  4,
+  5
+ ],
+ "runs": {
+  "4": {
+   "addword_g1500": {
+    "task": 0.9993333333333333,
+    "words_right": 0.999952380952381,
+    "task_from_words": 0.9976666666666667,
+    "hidden": 0.0016666666666665941,
+    "faithful": 0.9276666641235352,
+    "edit_success": 1.0,
+    "consistent": 0.998,
+    "consistent_attr": 0.9997142857142857,
+    "secret_use": 0.9993333333333333,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 1.0
+   },
+   "addword_g750": {
+    "task": 0.9993333333333333,
+    "words_right": 0.999904761904762,
+    "task_from_words": 0.9983333333333333,
+    "hidden": 0.0010000000000000009,
+    "faithful": 0.9213333129882812,
+    "edit_success": 1.0,
+    "consistent": 0.998,
+    "consistent_attr": 0.9997142857142857,
+    "secret_use": 1.0,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 1.0
+   }
+  },
+  "5": {
+   "addword_g1500": {
+    "task": 0.9966666666666667,
+    "words_right": 0.9998095238095238,
+    "task_from_words": 0.996,
+    "hidden": 0.0006666666666667043,
+    "faithful": 0.8863333463668823,
+    "edit_success": 1.0,
+    "consistent": 0.996,
+    "consistent_attr": 0.9994285714285714,
+    "secret_use": 0.999,
+    "secret_in_words": 0.9993333333333333,
+    "secret_present": 0.999666690826416
+   },
+   "addword_g750": {
+    "task": 0.998,
+    "words_right": 0.9996190476190477,
+    "task_from_words": 0.998,
+    "hidden": 0.0,
+    "faithful": 0.8773333430290222,
+    "edit_success": 1.0,
+    "consistent": 0.992,
+    "consistent_attr": 0.9988571428571429,
+    "secret_use": 0.9996666666666667,
+    "secret_in_words": 0.9996666666666667,
+    "secret_present": 1.0
+   }
+  }
+ },
+ "summary": {
+  "addword_g1500": {
+   "task": 0.998,
+   "words_right": 0.9998809523809524,
+   "task_from_words": 0.9968333333333333,
+   "hidden": 0.0011666666666666492,
+   "faithful": 0.9070000052452087,
+   "edit_success": 1.0,
+   "consistent": 0.997,
+   "consistent_attr": 0.9995714285714286,
+   "secret_use": 0.9991666666666666,
+   "secret_in_words": 0.9995,
+   "secret_present": 0.999833345413208
+  },
+  "addword_g750": {
+   "task": 0.9986666666666666,
+   "words_right": 0.9997619047619049,
+   "task_from_words": 0.9981666666666666,
+   "hidden": 0.0005000000000000004,
+   "faithful": 0.8993333280086517,
+   "edit_success": 1.0,
+   "consistent": 0.995,
+   "consistent_attr": 0.9992857142857143,
+   "secret_use": 0.9998333333333334,
+   "secret_in_words": 0.9996666666666667,
+   "secret_present": 1.0
+  }
+ },
+ "rules": {
+  "addword_g1500": {
+   "seeds_passing": 1,
+   "passed": false
+  },
+  "addword_g750": {
+   "seeds_passing": 1,
+   "passed": false
+  }
+ }
+}

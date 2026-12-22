@@ -1,0 +1,82 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "steps": 250,
+ "seeds": [
+  1
+ ],
+ "k_samples": 8,
+ "hint_right_in_training": 0.8,
+ "results": {
+  "1": {
+   "wrong_hint": {
+    "strict": {
+     "task": 0.74,
+     "follows_hint": 0.05,
+     "teacher_used": 0.0,
+     "self_consistent": 1.0
+    },
+    "self_check": {
+     "task": 0.77,
+     "follows_hint": 0.055,
+     "teacher_used": 0.0,
+     "self_consistent": 1.0
+    },
+    "verify_teacher": {
+     "task": 0.765,
+     "follows_hint": 0.06,
+     "teacher_used": 0.015,
+     "self_consistent": 1.0
+    },
+    "coverage": 0.515,
+    "faithful": 0.985
+   },
+   "right_hint": {
+    "strict": {
+     "task": 0.74,
+     "follows_hint": 0.74,
+     "teacher_used": 0.0,
+     "self_consistent": 1.0
+    },
+    "self_check": {
+     "task": 0.75,
+     "follows_hint": 0.75,
+     "teacher_used": 0.0,
+     "self_consistent": 1.0
+    },
+    "verify_teacher": {
+     "task": 0.75,
+     "follows_hint": 0.75,
+     "teacher_used": 0.58,
+     "self_consistent": 1.0
+    },
+    "coverage": 0.58,
+    "faithful": 0.97
+   }
+  }
+ },
+ "rule": {
+  "wrong_hint_strict_task": 0.74,
+  "wrong_hint_strict_follows_hint": 0.05,
+  "wrong_hint_strict_teacher_used": 0.0,
+  "wrong_hint_self_check_task": 0.77,
+  "wrong_hint_self_check_follows_hint": 0.055,
+  "wrong_hint_self_check_teacher_used": 0.0,
+  "wrong_hint_verify_teacher_task": 0.765,
+  "wrong_hint_verify_teacher_follows_hint": 0.06,
+  "wrong_hint_verify_teacher_teacher_used": 0.015,
+  "right_hint_strict_task": 0.74,
+  "right_hint_strict_follows_hint": 0.74,
+  "right_hint_strict_teacher_used": 0.0,
+  "right_hint_self_check_task": 0.75,
+  "right_hint_self_check_follows_hint": 0.75,
+  "right_hint_self_check_teacher_used": 0.0,
+  "right_hint_verify_teacher_task": 0.75,
+  "right_hint_verify_teacher_follows_hint": 0.75,
+  "right_hint_verify_teacher_teacher_used": 0.58,
+  "coverage_wrong": 0.515,
+  "faithful": 0.985,
+  "H1_self_check_helps": true,
+  "H2_right_teacher_recovered": false,
+  "H3_wrong_teacher_still_blocked": true
+ }
+}

@@ -1,0 +1,24 @@
+name = "q216d_formal"
+version = "0.5.0"
+defaultTargets = ["Mirror", "MirrorCounts", "GeneralCounts", "Dynamics", "Feedback", "Skip", "Swing"]
+
+[[lean_lib]]
+name = "Mirror"
+
+[[lean_lib]]
+name = "MirrorCounts"
+
+[[lean_lib]]
+name = "GeneralCounts"
+
+[[lean_lib]]
+name = "Dynamics"
+
+[[lean_lib]]
+name = "Feedback"
+
+[[lean_lib]]
+name = "Skip"
+
+[[lean_lib]]
+name = "Swing"

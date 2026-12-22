@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# trained adapters and model weights are never committed
+*.safetensors
+*.bin
+*.pt
+*_adapter/
+# local secrets
+.env
+kaggle.json
