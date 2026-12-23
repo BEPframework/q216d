@@ -1,0 +1,437 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "noise_sd": 0.12,
+ "false_alarm": 0.005,
+ "trials": 20000,
+ "runs": {
+  "1": {
+   "thresholds": {
+    "q216d_groups": 0.3295962826559765,
+    "pressure": 0.2215867095181215,
+    "global": 0.19144300043820905,
+    "coordinate": 0.7082469828176146,
+    "combined": 1.0265771952067748
+   },
+   "F1_whole_swap": {
+    "q216d_groups": 1.0,
+    "pressure": 0.99105,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F2_density_swap": {
+    "q216d_groups": 0.9845,
+    "pressure": 0.35565,
+    "global": 0.90805,
+    "coordinate": 0.9185,
+    "combined": 0.9821,
+    "random_groups_mean": 0.84393,
+    "random_groups_best": 0.86085,
+    "q216d_localization": 0.99815
+   },
+   "F3_group_scramble": {
+    "q216d_groups": 0.8137,
+    "pressure": 0.0052,
+    "global": 0.42835,
+    "coordinate": 0.6467,
+    "combined": 0.80215,
+    "random_groups_mean": 0.5093249999999999,
+    "random_groups_best": 0.5206,
+    "q216d_localization": 0.94195
+   },
+   "F4_all_scramble": {
+    "q216d_groups": 1.0,
+    "pressure": 0.0049,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F5_scattered": {
+    "q216d_groups": 0.84115,
+    "pressure": 0.1363,
+    "global": 0.9119,
+    "coordinate": 0.91945,
+    "combined": 0.90975,
+    "random_groups_mean": 0.8477399999999999,
+    "random_groups_best": 0.8606
+   },
+   "F6_drift": {
+    "q216d_groups": 0.0084,
+    "pressure": 0.02835,
+    "global": 0.02755,
+    "coordinate": 0.0088,
+    "combined": 0.00825,
+    "random_groups_mean": 0.009447500000000001,
+    "random_groups_best": 0.0121
+   },
+   "F7_common_mode": {
+    "q216d_groups": 0.00465,
+    "pressure": 0.0045,
+    "global": 0.00745,
+    "coordinate": 0.006
+   }
+  },
+  "2": {
+   "thresholds": {
+    "q216d_groups": 0.3297989580646194,
+    "pressure": 0.22408325654158606,
+    "global": 0.19216526904057268,
+    "coordinate": 0.7205065671363892,
+    "combined": 1.0386093105173884
+   },
+   "F1_whole_swap": {
+    "q216d_groups": 1.0,
+    "pressure": 0.99055,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F2_density_swap": {
+    "q216d_groups": 0.98585,
+    "pressure": 0.34595,
+    "global": 0.90945,
+    "coordinate": 0.9161,
+    "combined": 0.9823,
+    "random_groups_mean": 0.8506974999999999,
+    "random_groups_best": 0.86795,
+    "q216d_localization": 0.99855
+   },
+   "F3_group_scramble": {
+    "q216d_groups": 0.81745,
+    "pressure": 0.0049,
+    "global": 0.4107,
+    "coordinate": 0.632,
+    "combined": 0.7992,
+    "random_groups_mean": 0.5120549999999999,
+    "random_groups_best": 0.53075,
+    "q216d_localization": 0.9438
+   },
+   "F4_all_scramble": {
+    "q216d_groups": 1.0,
+    "pressure": 0.0045,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F5_scattered": {
+    "q216d_groups": 0.8456,
+    "pressure": 0.12785,
+    "global": 0.90475,
+    "coordinate": 0.9074,
+    "combined": 0.90545,
+    "random_groups_mean": 0.8478125000000001,
+    "random_groups_best": 0.8572
+   },
+   "F6_drift": {
+    "q216d_groups": 0.0097,
+    "pressure": 0.027,
+    "global": 0.0226,
+    "coordinate": 0.00685,
+    "combined": 0.00785,
+    "random_groups_mean": 0.009277500000000001,
+    "random_groups_best": 0.0111
+   },
+   "F7_common_mode": {
+    "q216d_groups": 0.00475,
+    "pressure": 0.005,
+    "global": 0.00495,
+    "coordinate": 0.00455
+   }
+  },
+  "3": {
+   "thresholds": {
+    "q216d_groups": 0.3270675786027664,
+    "pressure": 0.22248077135098185,
+    "global": 0.19190976976501337,
+    "coordinate": 0.71802583068378,
+    "combined": 1.0238296993277154
+   },
+   "F1_whole_swap": {
+    "q216d_groups": 1.0,
+    "pressure": 0.98945,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F2_density_swap": {
+    "q216d_groups": 0.98665,
+    "pressure": 0.3456,
+    "global": 0.9131,
+    "coordinate": 0.9167,
+    "combined": 0.98445,
+    "random_groups_mean": 0.8515775,
+    "random_groups_best": 0.86745,
+    "q216d_localization": 0.99825
+   },
+   "F3_group_scramble": {
+    "q216d_groups": 0.82265,
+    "pressure": 0.00475,
+    "global": 0.419,
+    "coordinate": 0.637,
+    "combined": 0.8074,
+    "random_groups_mean": 0.51143,
+    "random_groups_best": 0.52685,
+    "q216d_localization": 0.94235
+   },
+   "F4_all_scramble": {
+    "q216d_groups": 1.0,
+    "pressure": 0.00465,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F5_scattered": {
+    "q216d_groups": 0.8604,
+    "pressure": 0.13425,
+    "global": 0.91045,
+    "coordinate": 0.91735,
+    "combined": 0.9151,
+    "random_groups_mean": 0.8506549999999999,
+    "random_groups_best": 0.86055
+   },
+   "F6_drift": {
+    "q216d_groups": 0.01125,
+    "pressure": 0.02885,
+    "global": 0.02325,
+    "coordinate": 0.00595,
+    "combined": 0.00905,
+    "random_groups_mean": 0.009052500000000002,
+    "random_groups_best": 0.0107
+   },
+   "F7_common_mode": {
+    "q216d_groups": 0.0059,
+    "pressure": 0.0042,
+    "global": 0.0063,
+    "coordinate": 0.00415
+   }
+  },
+  "4": {
+   "thresholds": {
+    "q216d_groups": 0.3278206317039211,
+    "pressure": 0.2251290235240417,
+    "global": 0.19200253489195324,
+    "coordinate": 0.7118342000507835,
+    "combined": 1.0251072252474587
+   },
+   "F1_whole_swap": {
+    "q216d_groups": 1.0,
+    "pressure": 0.9909,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F2_density_swap": {
+    "q216d_groups": 0.98705,
+    "pressure": 0.3559,
+    "global": 0.9069,
+    "coordinate": 0.91595,
+    "combined": 0.9846,
+    "random_groups_mean": 0.8474075000000001,
+    "random_groups_best": 0.86405,
+    "q216d_localization": 0.99795
+   },
+   "F3_group_scramble": {
+    "q216d_groups": 0.8147,
+    "pressure": 0.00415,
+    "global": 0.40345,
+    "coordinate": 0.634,
+    "combined": 0.8003,
+    "random_groups_mean": 0.5039450000000001,
+    "random_groups_best": 0.5194,
+    "q216d_localization": 0.93845
+   },
+   "F4_all_scramble": {
+    "q216d_groups": 1.0,
+    "pressure": 0.00425,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F5_scattered": {
+    "q216d_groups": 0.84785,
+    "pressure": 0.1226,
+    "global": 0.90245,
+    "coordinate": 0.91345,
+    "combined": 0.9069,
+    "random_groups_mean": 0.84562,
+    "random_groups_best": 0.8529
+   },
+   "F6_drift": {
+    "q216d_groups": 0.0097,
+    "pressure": 0.0237,
+    "global": 0.02395,
+    "coordinate": 0.0088,
+    "combined": 0.00955,
+    "random_groups_mean": 0.009810000000000001,
+    "random_groups_best": 0.0122
+   },
+   "F7_common_mode": {
+    "q216d_groups": 0.00545,
+    "pressure": 0.0045,
+    "global": 0.00505,
+    "coordinate": 0.0049
+   }
+  },
+  "5": {
+   "thresholds": {
+    "q216d_groups": 0.3289797809137147,
+    "pressure": 0.22301126688037629,
+    "global": 0.19190502238331758,
+    "coordinate": 0.7165816049836515,
+    "combined": 1.026406540466465
+   },
+   "F1_whole_swap": {
+    "q216d_groups": 1.0,
+    "pressure": 0.99245,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F2_density_swap": {
+    "q216d_groups": 0.9864,
+    "pressure": 0.3596,
+    "global": 0.9081,
+    "coordinate": 0.91425,
+    "combined": 0.9841,
+    "random_groups_mean": 0.8532125,
+    "random_groups_best": 0.87235,
+    "q216d_localization": 0.99905
+   },
+   "F3_group_scramble": {
+    "q216d_groups": 0.81455,
+    "pressure": 0.00485,
+    "global": 0.4163,
+    "coordinate": 0.6368,
+    "combined": 0.8021,
+    "random_groups_mean": 0.51448,
+    "random_groups_best": 0.53965,
+    "q216d_localization": 0.94385
+   },
+   "F4_all_scramble": {
+    "q216d_groups": 1.0,
+    "pressure": 0.00465,
+    "global": 1.0,
+    "coordinate": 1.0,
+    "combined": 1.0,
+    "random_groups_mean": 1.0,
+    "random_groups_best": 1.0
+   },
+   "F5_scattered": {
+    "q216d_groups": 0.8452,
+    "pressure": 0.13455,
+    "global": 0.90865,
+    "coordinate": 0.91565,
+    "combined": 0.91315,
+    "random_groups_mean": 0.850385,
+    "random_groups_best": 0.8628
+   },
+   "F6_drift": {
+    "q216d_groups": 0.0095,
+    "pressure": 0.0268,
+    "global": 0.0254,
+    "coordinate": 0.0071,
+    "combined": 0.0098,
+    "random_groups_mean": 0.009785000000000002,
+    "random_groups_best": 0.0125
+   },
+   "F7_common_mode": {
+    "q216d_groups": 0.0034,
+    "pressure": 0.00425,
+    "global": 0.00525,
+    "coordinate": 0.00415
+   }
+  }
+ },
+ "summary": {
+  "F1_whole_swap": {
+   "q216d_groups": 1.0,
+   "pressure": 0.99088,
+   "global": 1.0,
+   "coordinate": 1.0,
+   "combined": 1.0,
+   "random_groups_mean": 1.0,
+   "random_groups_best": 1.0
+  },
+  "F2_density_swap": {
+   "q216d_groups": 0.9860899999999999,
+   "pressure": 0.35254,
+   "global": 0.90912,
+   "coordinate": 0.9163,
+   "combined": 0.9835100000000001,
+   "random_groups_mean": 0.8493649999999999,
+   "random_groups_best": 0.86653,
+   "q216d_localization": 0.99839
+  },
+  "F3_group_scramble": {
+   "q216d_groups": 0.8166099999999998,
+   "pressure": 0.00477,
+   "global": 0.41556000000000004,
+   "coordinate": 0.6373,
+   "combined": 0.80223,
+   "random_groups_mean": 0.510247,
+   "random_groups_best": 0.52745,
+   "q216d_localization": 0.94208
+  },
+  "F4_all_scramble": {
+   "q216d_groups": 1.0,
+   "pressure": 0.0045899999999999995,
+   "global": 1.0,
+   "coordinate": 1.0,
+   "combined": 1.0,
+   "random_groups_mean": 1.0,
+   "random_groups_best": 1.0
+  },
+  "F5_scattered": {
+   "q216d_groups": 0.8480400000000001,
+   "pressure": 0.13111,
+   "global": 0.90764,
+   "coordinate": 0.9146599999999999,
+   "combined": 0.9100699999999999,
+   "random_groups_mean": 0.8484425,
+   "random_groups_best": 0.8588100000000001
+  },
+  "F6_drift": {
+   "q216d_groups": 0.00971,
+   "pressure": 0.02694,
+   "global": 0.02455,
+   "coordinate": 0.0075000000000000015,
+   "combined": 0.0089,
+   "random_groups_mean": 0.0094745,
+   "random_groups_best": 0.01172
+  },
+  "F7_common_mode": {
+   "q216d_groups": 0.004829999999999999,
+   "pressure": 0.00449,
+   "global": 0.0058000000000000005,
+   "coordinate": 0.00475
+  }
+ },
+ "wins_of_5": {
+  "F2_density_swap": 5,
+  "F3_group_scramble": 5
+ }
+}

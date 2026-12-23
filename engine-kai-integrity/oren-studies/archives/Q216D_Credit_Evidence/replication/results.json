@@ -1,0 +1,79 @@
+{
+  "sha256": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b",
+  "counts": {
+    "labeled_patterns": 256,
+    "unordered_signal_multisets": 81,
+    "distinct_signal_calls_including_R5": {
+      "4": 4,
+      "5": 36,
+      "6": 92,
+      "7": 92,
+      "8": 32
+    },
+    "mean_if_uniform": 6.4375,
+    "twelve_density_pattern_tuples": 79766443076872509863361
+  },
+  "compared": 2560,
+  "measured": 2400,
+  "baseline_calls": 259200,
+  "reuse_calls": 180491,
+  "median_percent_saved": 15.081125061359575,
+  "rows": [
+    {
+      "seed": 71600,
+      "offset": "0",
+      "reference_us": 1912.1999999999998,
+      "reuse_us": 1626.15,
+      "calls": 22910
+    },
+    {
+      "seed": 71601,
+      "offset": "1",
+      "reference_us": 1653.25,
+      "reuse_us": 1413.25,
+      "calls": 22539
+    },
+    {
+      "seed": 71602,
+      "offset": "2",
+      "reference_us": 1432.4499999999998,
+      "reuse_us": 1215.5,
+      "calls": 22632
+    },
+    {
+      "seed": 71603,
+      "offset": "10",
+      "reference_us": 1348.75,
+      "reuse_us": 1141.15,
+      "calls": 22449
+    },
+    {
+      "seed": 71604,
+      "offset": "23",
+      "reference_us": 1615.4499999999998,
+      "reuse_us": 1387.7,
+      "calls": 22683
+    },
+    {
+      "seed": 71605,
+      "offset": "51",
+      "reference_us": 1837.6,
+      "reuse_us": 1561.65,
+      "calls": 22610
+    },
+    {
+      "seed": 71606,
+      "offset": "1000",
+      "reference_us": 1870.1,
+      "reuse_us": 1573.2,
+      "calls": 22329
+    },
+    {
+      "seed": 71607,
+      "offset": "10000",
+      "reference_us": 1760.15,
+      "reuse_us": 1450.9,
+      "calls": 22339
+    }
+  ]
+}

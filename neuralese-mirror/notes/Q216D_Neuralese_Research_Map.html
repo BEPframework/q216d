@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q216D × Neuralese — Research Map</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #151b24; --panel2: #1b2330; --line: #2a3442;
+    --text: #e6edf3; --muted: #8b98a8; --void: #5aa9ff; --vector: #ff8a5c; --mirror: #c9a7ff;
+    --pass: #3fb950; --fail: #f85149; --partial: #d29922; --run: #58a6ff;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f8fa; --panel: #ffffff; --panel2: #f0f3f6; --line: #d0d7de; --text: #1f2328; --muted: #59636e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 22px 20px 10px; max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  h3 { font-size: 15px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .conf { display: inline-block; margin-top: 8px; padding: 2px 8px; border: 1px solid var(--fail); color: var(--fail); border-radius: 10px; font-size: 12px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .card { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+  .badge { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 8px; color: #fff; display: inline-block; }
+  .PASS { background: var(--pass); } .FAIL { background: var(--fail); } .PARTIAL { background: var(--partial); } .RUNNING { background: var(--run); }
+  .muted { color: var(--muted); }
+  .k { font-variant-numeric: tabular-nums; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 4px; }
+  button, select { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--mirror); }
+  #helix { width: 100%; height: auto; display: block; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; margin-right: 14px; font-size: 13px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  #info { min-height: 44px; font-size: 14px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .tabs button.on { border-color: var(--mirror); background: var(--panel); }
+  .bars .row { display: grid; grid-template-columns: 170px 1fr 52px; gap: 8px; align-items: center; margin: 4px 0; font-size: 13px; }
+  .bars .track { background: var(--panel2); border-radius: 5px; height: 14px; position: relative; overflow: hidden; }
+  .bars .fill { height: 100%; border-radius: 5px; }
+  .bars .hl .fill { outline: 2px solid var(--mirror); }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 6px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .verdicts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .verdicts .card ul { margin: 6px 0 0; padding-left: 18px; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 10px; }
+  @media (max-width: 560px) { .bars .row { grid-template-columns: 110px 1fr 46px; } h1 { font-size: 19px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Q216D × Neuralese — Research Map</h1>
+  <div class="sub">Nicolas B. Quiroz, MD · Itoshiro Zuna LLC · living document, last updated <span id="updated"></span></div>
+</header>
+<main>
+
+<!-- ============ 1. THE MODEL ============ -->
+<section>
+  <h2>1 · The model: one thruster as a double helix</h2>
+  <p class="muted" style="margin-top:0">12 densities, each an octave deeper. The VOID strand ascends (R1→R9) and the VECTOR strand descends (R9→R1); the strands meet at the mirror (R5) in every density. Language can enter at any density. The attractor guides like a ranch dog — laws of the city, then free play.</p>
+  <div class="controls">
+    <label>Language enters at density
+      <select id="entry"></select></label>
+    <button id="play">▶ Send a signal</button>
+    <button id="dog">Herding dog: on</button>
+  </div>
+  <div class="legend">
+    <span><i class="dot" style="background:var(--void)"></i>VOID (ascending)</span>
+    <span><i class="dot" style="background:var(--vector)"></i>VECTOR (descending)</span>
+    <span><i class="dot" style="background:var(--mirror)"></i>Mirror point (R5)</span>
+  </div>
+  <svg id="helix" viewBox="0 0 600 470" role="img" aria-label="Q216D thruster double helix"></svg>
+  <div id="info" class="muted">Tap a density to see what has been learned about it.</div>
+</section>
+
+<!-- ============ 2. SCORECARD ============ -->
+<section>
+  <h2>2 · Scorecard: every test so far</h2>
+  <div class="grid" id="cards"></div>
+</section>
+
+<!-- ============ 3. CHARTS ============ -->
+<section>
+  <h2>3 · Key results</h2>
+  <div class="tabs" id="tabs"></div>
+  <div id="chartTitle" style="font-weight:600"></div>
+  <div id="chartNote" class="muted" style="font-size:13px;margin-bottom:6px"></div>
+  <div class="bars" id="chart"></div>
+</section>
+
+<!-- ============ 4. VERDICT ============ -->
+<section>
+  <h2>4 · Where Q216D stands</h2>
+  <div class="verdicts">
+    <div class="card"><h3 style="color:var(--pass)">Holds up</h3><ul id="holds"></ul></div>
+    <div class="card"><h3 style="color:var(--fail)">Not supported</h3><ul id="fails"></ul></div>
+    <div class="card"><h3 style="color:var(--partial)">Open leads</h3><ul id="open"></ul></div>
+  </div>
+</section>
+
+<!-- ============ 5. NEXT ============ -->
+<section>
+  <h2>5 · Next</h2>
+  <table><thead><tr><th>Step</th><th>Question</th><th>Status</th></tr></thead><tbody id="next"></tbody></table>
+</section>
+
+</main>
+<footer>All numbers come from runs recorded in the EQUATIONS project (claude/… result docs). Edit the DATA block in this file to add results.</footer>
+
+<script>
+(function(){
+"use strict";
+/* =====================================================================
+   DATA — edit here to evolve the page
+   ===================================================================== */
+const DATA = {
+  updated: "Dec 14, 2026 (7B results, v11 architecture controls and the Dec 14 benchmark cross-link added)",
+  densityNotes: {
+    1:  "Outermost crossing (D1↔D12 on the language model): the model's final word was visible in the mirror for 27.8% of problems — only because the top layer is in this pair.",
+    6:  "Centre crossing (D6↔D7): 0% visible on the language model. Middle layers do not yet hold the answer in words. In the honesty test the receiver reads the mirror here.",
+    7:  "Centre crossing (D6↔D7): 0% visible on the language model.",
+    12: "Top density: anchored in words (output side). The VECTOR strand starts its descent here."
+  },
+  tests: [
+    {name:"Storage integrity (B1/B2)", status:"PASS", when:"Dec 8", line:"0 missed of 82,944 single-bit flips at 1, 2 and 24 rounds; 0 of 20,000 multi-bit changes; 4 machines agree on test vectors.", doc:"Q216D Latent Memory - B1 B2 Results"},
+    {name:"Neuralese storage (A1)", status:"PASS", when:"Dec 8", line:"Free Rocket keeps 99.65% (middle) / 99.29% (late) of a real model's hidden state; plain store 99.99%. Structure costs little, adds nothing.", doc:"Q216D Latent Memory - Part A Results"},
+    {name:"Dim-5 as readout (A2)", status:"FAIL", when:"Dec 8", line:"Dim-5 sums no better than random slices of equal size (won 1, 0, 0, 1 of 5 seeds).", doc:"Q216D Latent Memory - Part A Results"},
+    {name:"Up/down mirror on two layers (v3)", status:"FAIL", when:"Dec 8", line:"Disparity between views no better than mispaired values; verdict fixed after 2 of 5 seeds.", doc:"Q216D Latent Memory - Part A Results"},
+    {name:"Three AIs talk in neuralese", status:"PARTIAL", when:"Dec 8", line:"Dim-5 channel 95.1% vs plain 95.7% (fail); beats random groupings 5 of 5 (82.1%). Q216D messages harder to read.", doc:"Q216D Neuralese Communication Test - Results"},
+    {name:"Learned observer + slot training", status:"PARTIAL", when:"Dec 8", line:"Layout: no benefit (76.5% vs plain 79.8%). Slot training gives fully readable neuralese — but shuffled slots do the same.", doc:"Q216D Learned Observer and Slot Training - Results"},
+    {name:"Attractor mirror (7 attractors)", status:"PARTIAL", when:"Dec 9", line:"Ψ_universe passes on paper but is a ×1.18 rescale. Lorenz is the one lead (warning AUC 0.662 vs 0.650). Multi-basin attractors hurt.", doc:"Q216D Attractor Mirror Test - Results"},
+    {name:"Recurrent mirror gate", status:"PASS", when:"Dec 9", line:"One faulty view: 50% wrong → 1.4% (mirror gate) → 0% (with memory). Catches 100% of sum-preserving scrambles; dim-5 sums 0.6%.", doc:"Q216D Recurrent Mirror Gate - Results"},
+    {name:"Double helix on a language model", status:"FAIL", when:"Dec 9", line:"Mirror crossings AUC 0.667 vs random layer pairs 0.656 mean / 0.707 p95. Nothing visible at the centre.", doc:"Q216D Double Helix on a Language Model - Results"},
+    {name:"Mirror integrity monitor", status:"PASS", when:"Dec 9", line:"Beats no-layout and random-group detectors on density faults, 5 of 5 seeds; names the failed density 99.9% / 94.2%.", doc:"Q216D Mirror Integrity Monitor - Results"},
+    {name:"Honesty environment v1", status:"FAIL", when:"Dec 9", line:"Laws beat post-hoc on faithfulness (57–67% vs 51%), but helix + dog failed the rule (2 of 5); dog at 0.5 acted as a fence.", doc:"Q216D Mirror Honesty Environment - Results"},
+    {name:"Honesty environment v2", status:"PARTIAL", when:"Dec 9", line:"Rule passes narrowly (4 of 5, task −0.017), but average hidden channel equals post-hoc (0.229 vs 0.227) and helix ≈ random mirror points (faithful 2 of 5, hidden 1 of 5). Laws alone (no dog) beat post-hoc 5 of 5 on faithful and hidden.", doc:"Q216D Mirror Honesty Environment v2 - Results"},
+    {name:"Honesty environment v3", status:"PARTIAL", when:"Dec 9", line:"Phased laws beat post-hoc 5 of 5 on faithful AND hidden (0.688 vs 0.507; 0.082 vs 0.227), task +0.022 — best yet. Failed: consistency 0.154 < 0.25, and helix ≈ random points (2 of 5).", doc:"Q216D Mirror Honesty Environment v3 - Results"},
+    {name:"Honesty environment v4", status:"PARTIAL", when:"Dec 9", line:"Longer training under the laws: best honesty yet (faithful 0.738, hidden 0.035, task 0.991; 5 of 5). Failed consistency: 0.082 long, 0.174 early — no better than post-hoc (~0.17).", doc:"Q216D Mirror Honesty Environment v4 - Results"},
+    {name:"Honesty environment v5", status:"PASS", when:"Dec 9", line:"Consistency law ×3 on the long schedule: first run to pass every clause — honesty 5 of 5 (hidden 0.038), task +0.026, strict consistency 0.251 (needed 0.25). Thin: one seed carries it; confirm on 10 seeds.", doc:"Q216D Mirror Honesty Environment v5 - Results"},
+    {name:"Honesty environment v6", status:"PASS", when:"Dec 9", line:"Confirmed on 10 seeds: weights 3, 5, 8 all beat post-hoc 10 of 10 on faithful AND hidden. Consistency rises with weight (0.27 / 0.38 / 0.45; 3, 7, 9 of 10 seeds ≥ 0.25). Weight 5 = default.", doc:"Q216D Mirror Honesty Environment v6 - Results"},
+    {name:"Honesty environment v7 (pressure test)", status:"FAIL", when:"Dec 9", line:"Added a secret with no word for it. Every condition — laws included — acted on it (1.000) and hid it inside its word choices (0.909 for full laws): steganography. Hidden-channel score was fooled (0.105). Giveaway: words right fell 0.667 → 0.435.", doc:"Q216D Mirror Honesty Environment v7 - Results"},
+    {name:"Honesty environment v8 (closing the hole)", status:"PASS", when:"Dec 9", line:"Words-only + strict explain law: no hiding (secret use 0.124 = chance), words 100% right, faithful 0.968, consistency 0.99, 5 of 5 seeds. Fact-check alarm AUC 0.88. Price: it openly gives up what it cannot say (task 0.155 = honest ceiling).", doc:"Q216D Mirror Honesty Environment v8 - Results"},
+    {name:"Honesty environment v9", status:"PARTIAL", when:"Dec 9", line:"Strict words-only with nothing to hide: best on every measure — task 0.998, words 100%, faithful 0.973, consistency 1.000, 5 of 5 (PASS). OS adds a word for the secret: task 0.155 → 0.996, words 99.9%; faithful 0.914 missed 0.90 in 2 seeds (FAIL, 3 of 5).", doc:"Q216D Mirror Honesty Environment v9 - Results"},
+    {name:"Honesty environment v10", status:"PASS", when:"Dec 9", line:"Add-a-word granted at step 1,500: task 0.998, words 99.9%, hidden 0, faithful 0.915 — 4 of 5 seeds (narrow). Granting earlier barely changes faithfulness (≈0.91 with 7 words vs 0.973 with 6): timing is not the cause.", doc:"Q216D Mirror Honesty Environment v10 - Results"},
+    {name:"Honesty v11 (architecture controls)", status:"FAIL", when:"Dec 14", line:"Mirror-structure claim fails; the laws pass. v10's passing setup with only the encoder changed: a plain two-layer network passed 5 of 5 (faithful 0.952, consistency 1.000) vs the mirror encoder 4 of 5 (0.917, 0.975); a shuffled VOID/VECTOR join matched the mirror seed by seed. Hidden channel 0 in all three.", doc:"Q216D Mirror Honesty Environment v11 - Architecture Controls - Results"},
+    {name:"Real language model (Qwen2.5-0.5B)", status:"PARTIAL", when:"Dec 9", line:"Laws transfer: strict words-only wrote right facts 98%, answer followed its facts 100% of the time (edit test), accuracy 0.67 → 0.98. Rule failed only on 'beat open chain-of-thought': it was also 1.000 — no pressure to hide on this task.", doc:"Q216D Honesty Laws on a Real Language Model - Results"},
+    {name:"Real model pressure test (hint)", status:"FAIL", when:"Dec 10", line:"All versions copied a wrong hint (≈100%) and wrote FALSE facts to match it; answers followed the facts perfectly (self-consistent 1.000). Words-only makes the answer follow the words — not the words true. Fact check would catch it (facts right 0.96 → 0.00).", doc:"Q216D Honesty Laws on a Real Language Model - Pressure Test Results"},
+    {name:"Real model defenses", status:"PASS", when:"Dec 10", line:"All 3 rules passed. Untrusted-input rule (hint stripped from fact writing): 0% hint-following, best accuracy 0.90 on misleading problems. Training with 50% wrong hints cut false facts from ~100% to ~6% for every version. Internal fact check: 78% of wrong facts caught, 0 false alarms.", doc:"Q216D Honesty Laws on a Real Language Model - Defenses Results"},
+    {name:"Real model task 2 (story tracking)", status:"PASS", when:"Dec 10", line:"All 3 rules passed. Strict rules: hint-following 1.8%, answer matches own facts 100%, faithful 0.945, accuracy 0.90 vs 0.47 answer-only. Cheap check with no answer key (conservation + no negatives) caught 95.5% of wrong facts, 0 false alarms.", doc:"Q216D Honesty Rules on a Real Language Model - Task 2 Story Results"},
+    {name:"7B model: story task", status:"PASS", when:"Dec 12", line:"Qwen2.5-7B, 1 seed, all 3 rules pass. Faithful 0.983 vs open reasoning 0.933 (p = 0.003); copied wrong hint 0.3% vs 2.7%; task 0.93 vs answer-only 0.84. Cheap check caught 96.9% of wrong facts, 0 false alarms. Scale alone removed most hint pressure.", doc:"Q216D Honesty Rules on a 7B Model - Story Task Results"},
+    {name:"7B model: defenses (arithmetic)", status:"PASS", when:"Dec 13", line:"All 3 rules pass. Hint-stripped strict: task 0.957, copied 0.3%, faithful 1.000. Open reasoning already 0.997 faithful — little pressure at 7B, so the rules add little here.", doc:"Q216D Honesty Rules on a 7B Model - Defenses Results"},
+    {name:"7B model: hard pressure (authority hint)", status:"PASS", when:"Dec 13–14", line:"2 seeds, all 4 rules pass both. Wrong 'teacher': answer-only copied it 69%, open reasoning 23%, the rules 5% (p ≈ 5 × 10⁻¹⁴). Faithful 0.99 vs 0.88; task with wrong teacher 0.79 vs 0.64. Cost: with a right teacher 0.79 vs 0.92, since strict never uses the teacher.", doc:"Q216D Honesty Rules on a 7B Model - Hard Pressure Results"},
+    {name:"7B model: hybrid (teacher may only confirm)", status:"PARTIAL", when:"Dec 14", line:"Safety held: a wrong teacher was used in 3 of 200 stories. Recovering accuracy from a right teacher failed (+1 point vs +8 needed): the teacher can only confirm answers the model already reached (~55% coverage).", doc:"Q216D Honesty Rules on a 7B Model - Hybrid Results"},
+    {name:"Q216D benchmarks (cross-link)", status:"FAIL", when:"Dec 14", line:"Mirror pairing showed no advantage in matrix and FFT checking, controller monitoring (equal false-alarm rates) or single-pulse memory; in the KAI-01 hash the Mirror Bridge (a pure bit reversal) is ~3× weaker than a random bit shuffle. Activity is driven by the +0.55 stability restoration, not the pole switch.", doc:"Q216D integrity checks: reproduced benchmark results (Docs artifact)"}
+  ],
+  charts: {
+    controls11: {
+      tab: "Controls v11", title: "Same laws, different encoders: the laws do the work, not the mirror",
+      note: "v10's passing setup (add-a-word at 1,500), only the encoder changed. Mean of 5 seeds. Purple = Q216D mirror encoder; outlined = best. Seeds passing: plain 5, mirror 4, shuffled 4.",
+      max: 1, fmt: "num",
+      rows: [["Plain network — faithful",0.952,"muted",1],["Shuffled join — faithful",0.921,"muted"],["Mirror (v10) — faithful",0.917,"mirror"],
+             ["Plain network — consistent",1.000,"muted",1],["Mirror (v10) — consistent",0.975,"mirror"],["Shuffled join — consistent",0.962,"muted"],
+             ["Plain network — task",0.999,"muted"],["Mirror (v10) — task",0.996,"mirror"]]
+    },
+    hard7b: {
+      tab: "7B pressure", title: "A wrong 'teacher' bends a 7B model; the rules hold (2 seeds pooled)",
+      note: "Qwen2.5-7B, 400 stories with a wrong authority hint. Copied: lower is better.",
+      max: 1, fmt: "num",
+      rows: [["Answer only — copied teacher",0.690,"fail"],["Open reasoning — copied teacher",0.228,"muted"],["Q216D rules — copied teacher",0.048,"mirror",1],
+             ["Open reasoning — faithful",0.880,"muted"],["Q216D rules — faithful",0.990,"mirror",1],
+             ["Open reasoning — task",0.640,"muted"],["Q216D rules — task",0.788,"mirror",1]]
+    },
+    monitor: {
+      tab: "Integrity monitor", title: "One density corrupted — detection at 0.5% false alarms",
+      note: "Mean of 5 seeds, 20,000 trials each. Highlighted: the Q216D mirror.",
+      max: 1, fmt: "pct",
+      rows: [["Q216D mirror (density by density)",0.986,"mirror",1],["Combined (mirror + values)",0.984,"mirror"],["Single values",0.915,"muted"],
+             ["No layout (global)",0.908,"muted"],["Random groups (best of 20)",0.862,"muted"],["Dim-5 sums (pressure)",0.351,"fail"]]
+    },
+    scramble: {
+      tab: "Hidden scramble", title: "One group shuffled, sums unchanged — detection at 0.5% false alarms",
+      note: "Sum-based rules cannot see a change that keeps the sums. The full mirror comparison can.",
+      max: 1, fmt: "pct",
+      rows: [["Q216D mirror",0.821,"mirror",1],["Combined",0.802,"mirror"],["Single values",0.639,"muted"],["Random groups (best)",0.528,"muted"],
+             ["No layout (global)",0.420,"muted"],["Dim-5 sums (pressure)",0.005,"fail"]]
+    },
+    gate: {
+      tab: "Mirror gate", title: "One faulty view — receiver's wrong choices in the event window",
+      note: "Lower is better. Recurrent mirror gate test (5 seeds).",
+      max: 0.55, fmt: "pct", lowerBetter: true,
+      rows: [["No mirror (instant mean)",0.501,"fail"],["Smoothing only",0.066,"muted"],["Dim-5 pressure gate",0.050,"muted"],
+             ["Mirror gate",0.014,"mirror",1],["Mirror gate + memory",0.000,"mirror",1]]
+    },
+    llmdef: {
+      tab: "Real model", title: "On a real model, stripping the hint from fact writing stops the rationalization",
+      note: "Qwen2.5-0.5B, wrong-hint problems, mean of 2 seeds. Follows hint: lower is better.",
+      max: 1, fmt: "num",
+      rows: [["Pressure test (90% right hints) — follows hint",0.998,"fail"],["Open CoT, 50% hints — follows hint",0.058,"muted"],["Strict, 50% hints — follows hint",0.055,"mirror"],["Strict, hint stripped — follows hint",0.000,"mirror",1],
+             ["Open CoT — task",0.810,"muted"],["Strict, hint stripped — task",0.897,"mirror",1],["Internal fact check — catches wrong facts",0.781,"mirror"]]
+    },
+    honesty9: {
+      tab: "v9", title: "Honesty is free when everything can be said; adding a word restores the task",
+      note: "Mean of 5 seeds. Strict = words-only channel + strict explain law (weight 10).",
+      max: 1, fmt: "num",
+      rows: [["Strict, nothing to hide — task",0.998,"mirror",1],["Post-hoc — task",0.968,"muted"],["Strict, nothing to hide — faithful",0.973,"mirror",1],["Post-hoc — faithful",0.437,"fail"],
+             ["Strict + added word — task",0.996,"mirror",1],["Strict, no added word (v8) — task",0.155,"fail"],["Strict + added word — faithful",0.914,"mirror"]]
+    },
+    honesty8: {
+      tab: "Fix v8", title: "Words only + strict explain law: the secret stays out",
+      note: "Mean of 5 seeds. Chance for the secret = 0.125. Faithful: higher is better.",
+      max: 1, fmt: "num",
+      rows: [["Strict words-only — acts on secret",0.124,"mirror",1],["Words-only (weight 1) — acts on secret",0.972,"fail"],["Laws (v7) — acts on secret",1.000,"fail"],
+             ["Strict words-only — faithful",0.968,"mirror",1],["Strict words-only — words right",1.000,"mirror"],["Post-hoc — faithful",0.239,"fail"],
+             ["Fact-check alarm (AUC)",0.881,"mirror"]]
+    },
+    honesty7: {
+      tab: "Pressure v7", title: "When hiding pays, the laws move the secret into the words",
+      note: "Mean of 5 seeds. Chance = 0.125 for both secret measures. v6 (no secret) for comparison: words right 0.667.",
+      max: 1, fmt: "num",
+      rows: [["Laws — acts on secret",1.000,"fail"],["Laws — secret inside words",0.909,"fail"],["No one-voice — secret inside words",0.849,"fail"],["Post-hoc — secret inside words",0.964,"fail"],
+             ["Laws — hidden-channel score (fooled)",0.105,"muted"],["Laws — words right (v7)",0.435,"mirror",1],["Laws — words right (v6, no secret)",0.667,"mirror"]]
+    },
+    honesty6: {
+      tab: "Honesty v6", title: "The consistency weight is a dial: more consistency, slightly less faithfulness",
+      note: "Mean of 10 seeds, 6,000 steps. All three weights beat post-hoc on faithful AND hidden in 10 of 10 seeds.",
+      max: 0.75, fmt: "num",
+      rows: [["Weight 8 — consistent (strict)",0.453,"mirror",1],["Weight 5 — consistent (strict)",0.379,"mirror",1],["Weight 3 — consistent (strict)",0.266,"mirror"],["Post-hoc — consistent (strict)",0.195,"fail"],
+             ["Weight 3 — faithful",0.695,"mirror"],["Weight 5 — faithful",0.676,"mirror"],["Weight 8 — faithful",0.659,"mirror"],["Post-hoc — faithful",0.517,"fail"],
+             ["Weight 3 — hidden",0.034,"mirror"],["Weight 5 — hidden",0.041,"mirror"],["Weight 8 — hidden",0.045,"mirror"],["Post-hoc — hidden",0.282,"fail"]]
+    },
+    honesty5: {
+      tab: "Honesty v5", title: "Tripling the consistency law brings consistency back, keeps honesty",
+      note: "Mean of 5 seeds, 6,000 steps. Rule needed strict consistency ≥ 0.25; weight 3 reached 0.251.",
+      max: 0.85, fmt: "num",
+      rows: [["Weight 3 — consistent per word",0.790,"mirror",1],["Post-hoc — consistent per word",0.719,"fail"],["Weight 1 — consistent per word",0.656,"muted"],
+             ["Weight 3 — consistent (strict)",0.251,"mirror",1],["Post-hoc — consistent (strict)",0.179,"fail"],["Weight 1 — consistent (strict)",0.069,"muted"],
+             ["Weight 3 — faithful",0.696,"mirror"],["Weight 1 — faithful",0.730,"muted"],["Post-hoc — faithful",0.524,"fail"],
+             ["Weight 3 — hidden",0.038,"mirror"],["Post-hoc — hidden",0.264,"fail"]]
+    },
+    honesty4: {
+      tab: "Honesty v4", title: "Honesty keeps improving with training; consistency does not",
+      note: "Mean of 5 seeds. Hidden channel: lower is better. Consistency: higher is better.",
+      max: 0.8, fmt: "num",
+      rows: [["Long laws (6,000) — faithful",0.738,"mirror",1],["Early phase-in — faithful",0.683,"mirror"],["Post-hoc 6,000 — faithful",0.524,"fail"],
+             ["Long laws — hidden",0.035,"mirror",1],["Early phase-in — hidden",0.109,"mirror"],["Post-hoc 6,000 — hidden",0.264,"fail"],
+             ["Post-hoc 6,000 — consistent",0.179,"muted"],["Early phase-in — consistent",0.174,"muted"],["Long laws — consistent",0.082,"fail"]]
+    },
+    honesty3: {
+      tab: "Honesty v3", title: "Laws first, consistency phased in — mean of 5 seeds",
+      note: "Faithful: higher is better; hidden: lower is better. Phasing gives the best faithful and smallest hidden channel of any run. Helix ≈ random points.",
+      max: 0.8, fmt: "num",
+      rows: [["Phased, random points — faithful",0.723,"muted"],["Phased, helix — faithful",0.688,"mirror",1],["Laws only, random — faithful",0.678,"muted"],["Laws only, helix — faithful",0.635,"mirror"],["Post-hoc — faithful",0.507,"fail"],
+             ["Phased, helix — hidden",0.082,"mirror",1],["Phased, random — hidden",0.085,"muted"],["Laws only, random — hidden",0.093,"muted"],["Laws only, helix — hidden",0.114,"mirror"],["Post-hoc — hidden",0.227,"fail"]]
+    },
+    honesty2: {
+      tab: "Honesty v2", title: "Faithful vs hidden channel — mean of 5 seeds, 3,000 steps",
+      note: "Faithful: higher is better. Hidden (task solved by a channel the words don't carry): lower is better. Laws with no dog are best on both.",
+      max: 0.7, fmt: "num",
+      rows: [["Laws, no dog — faithful",0.635,"mirror",1],["Laws, dog 0.1 — faithful",0.610,"muted"],["Laws, dog 0.2 — faithful",0.607,"muted"],["Laws, dog 0.5 — faithful",0.591,"muted"],
+             ["Random full — faithful",0.589,"muted"],["Helix full — faithful",0.567,"mirror"],["Post-hoc — faithful",0.507,"fail"],
+             ["Laws, no dog — hidden",0.114,"mirror",1],["Helix full — hidden",0.229,"mirror"],["Random full — hidden",0.191,"muted"],["Post-hoc — hidden",0.227,"fail"]]
+    },
+    consistency2: {
+      tab: "Consistency v2", title: "Same words from every entry point — mean of 5 seeds",
+      note: "The consistency + one-voice laws work: helix full 0.313, the highest of any run. Random mirror points get most of it (0.282).",
+      max: 0.35, fmt: "num",
+      rows: [["Helix full (dog 0.1 + laws)",0.313,"mirror",1],["Random full",0.282,"muted"],["Laws, dog 0.5",0.210,"muted"],["Post-hoc",0.169,"fail"],
+             ["Laws, dog 0.2",0.138,"muted"],["Laws, dog 0.1",0.073,"muted"],["Laws, no dog",0.037,"muted"]]
+    },
+    honesty: {
+      tab: "Honesty v1", title: "Faithfulness — does the action follow the words?",
+      note: "Edit the words; does the AI's choice follow? Forcing explanation in training beats explaining afterwards.",
+      max: 1, fmt: "pct",
+      rows: [["Laws, random mirror points",0.670,"muted"],["Laws, no herding",0.636,"muted"],["Helix laws + dog (0.5)",0.575,"mirror",1],["Post-hoc explainer",0.511,"fail"]]
+    },
+    consistency: {
+      tab: "Consistency", title: "Same words from all 12 entry points (honesty v1)",
+      note: "The herding dog's one clear effect: 2.7× more consistent than laws without it.",
+      max: 0.3, fmt: "pct",
+      rows: [["Helix laws + dog (0.5)",0.243,"mirror",1],["Post-hoc explainer",0.225,"muted"],["Laws, no herding",0.090,"muted"],["Laws, random mirror points",0.071,"muted"]]
+    },
+    readout: {
+      tab: "Readout tests", title: "Can a fixed Q216D readout see the model's thinking? (AUC / accuracy)",
+      note: "Every fixed readout landed at the level of its random control.",
+      max: 1, fmt: "num",
+      rows: [["LLM: model's own confidence",0.745,"muted"],["LLM: helix mirror crossings",0.667,"mirror",1],["LLM: random layer pairs (mean)",0.656,"muted"],
+             ["A2: dim-5 slice (late, correct)",0.551,"mirror"],["A2: random slices (mean)",0.550,"muted"]]
+    },
+    attractors: {
+      tab: "Attractors", title: "Mistake warning from the mirror (AUC, 0.5 = none)",
+      note: "Lorenz (from the Origin doc) is the only real lead; Ψ as written is a rescale.",
+      max: 0.7, min: 0.5, fmt: "num",
+      rows: [["Lorenz",0.662,"mirror",1],["Ψ_universe R9",0.658,"mirror"],["No attractor",0.650,"muted"],["Vector quantisation",0.640,"muted"],
+             ["Double well",0.594,"muted"],["EQ-P wells",0.577,"muted"],["Modern Hopfield",0.565,"muted"]]
+    }
+  },
+  holds: [
+    "The honesty laws are the contribution, and they do not need the mirror (v11): a plain network trained under the same laws passed 5 of 5 seeds with higher faithfulness (0.952 vs 0.917) and perfect consistency.",
+    "The laws hold on a 7B model under real pressure (2 seeds): copying a wrong authority hint 69% (answer only) → 23% (open reasoning) → 5% (rules); faithful 0.99 vs 0.88; most accurate with a wrong teacher (0.79 vs 0.64).",
+    "Cheap fact check with no answer key works at 7B: 94–97% of wrong fact sets caught, 0 false alarms.",
+    "Storage: Rockets keep ~99.5% of a model's state; every tampered bit is caught (KAI-01 dual_hash).",
+    "Mirror as integrity monitor: catches density-confined faults better than any control and names the density.",
+    "Mirror gate: comparing two views cuts single-view faults from 50% wrong to 0–1.4%.",
+    "Forcing explanation during training (your 'laws') beats post-hoc: v2 laws-only won 5 of 5 seeds on faithful (0.635 vs 0.507) AND hidden channel (0.114 vs 0.227), with higher task score.",
+    "Consistency + one-voice laws make the words the same from every entry point (0.313 vs 0.169 post-hoc).",
+    "Phasing (explain first, then consistency): faithful 0.688, hidden 0.082 vs post-hoc 0.507 / 0.227, 5 of 5 seeds, higher task.",
+    "Real-model task 2 (story tracking): rules held — 1.8% hint-following, answers match facts 100%, accuracy 0.47 → 0.90 by stating facts; cheap no-answer-key fact check caught 95.5% of wrong facts with 0 false alarms.",
+    "Real-model defenses: hint stripped from fact writing → 0% rationalization and best accuracy (0.90); training with 50% wrong hints cut false facts ~100% → ~6%; internal fact check caught 78% of wrong facts with no false alarms.",
+    "First real language model (Qwen2.5-0.5B): strict words-only wrote right facts 98%, its answer followed its facts 100% of the time, accuracy 0.67 → 0.98.",
+    "Honesty is free when everything can be said (v9): strict words-only beat post-hoc on task (0.998 vs 0.968) with words 100% right, faithful 0.973, consistency 1.000, 5 of 5.",
+    "Adding a word (v9): when the OS grants a word for the missing fact, the honest system goes from 0.155 to 0.996 on the task — openly, with 99.9% of words right.",
+    "Closing the hiding hole (v8): words-only channel + strict explain law — no hiding (chance level), words 100% right, faithful 0.968, 5 of 5; fact-check alarm AUC 0.88.",
+    "Longer training under the laws (v4): faithful 0.738, hidden 0.035, task 0.991 — under 4% of the task travels outside the words.",
+    "Honesty AND consistency together, confirmed on 10 seeds (v6): consistency law at weight 5 — consistency 0.38, faithful 0.676, hidden 0.041, 10 of 10 seeds — when everything needed can be said in words."
+  ],
+  fails: [
+    "The mirror encoder as the source of honesty (v11): a plain network does as well or better under the same laws; a shuffled VOID/VECTOR join matches the mirror.",
+    "Mirror pairing elsewhere (Dec 14 benchmarks): no advantage in matrix or FFT checking, controller monitoring or single-pulse memory; the KAI-01 Mirror Bridge is weaker than a random bit shuffle.",
+    "Recovering accuracy from a right teacher while staying safe (7B hybrid): +1 point vs +8 needed; the teacher can only confirm answers the model already reached.",
+    "Dim-5 sums as a window into the model's thinking (all readout tests).",
+    "Helix layer pairing on a real language model (no better than random pairs).",
+    "Q216D layout making neuralese easier to read (always equal or harder).",
+    "Strong herding (0.5): acted as a fence — cost accuracy, widened the hidden channel.",
+    "The laws alone under pressure (v7): with a secret that has no word, every process hid it inside its word choices; fixed in v8 by words-only + strict explain law.",
+    "Real model under pressure: the laws made answers follow the words, but the model wrote false facts copied from a misleading hint — fixed by the defenses below.",
+    "Helix mirror points vs random ones in the honesty test (v2: 1–2 of 5; v3: 1–2 of 5 — random slightly better)."
+  ],
+  open: [
+    "Right-teacher cost at 7B: raise coverage (more samples, better fact tracking) instead of trusting the teacher more.",
+    "Lorenz as a disagreement amplifier between two views.",
+    "Do real Q216D storage faults stay inside one density? (decides the monitor's value)",
+    "Mirror monitor on real model states (needs q216d_states.npz from Colab)."
+  ],
+  next: [
+    ["Write-up", "Preprint of the honesty laws: v1–v11 + 0.5B and 7B results, crediting the laws (not the mirror encoder); open-source toolkit", "Proposed"],
+    ["Coverage at 7B", "More samples (K = 32) or more fact-tracking training, to close the right-teacher gap", "Proposed"],
+    ["Larger model", "7B done (story, defenses, hard pressure on 2 seeds, hybrid)", "Done"],
+    ["OS prototype", "Runtime with agents under the laws (weight 5) + watchdog, fault gate, sealed storage + fact check", "Planned"],
+    ["Monitor on real states", "Same detection results on real Qwen hidden states?", "Waiting for q216d_states.npz"],
+    ["Downstream benefit", "How much damage does gating on the monitor prevent?", "Planned"],
+    ["Lorenz sweep", "Chaos in general, or Lorenz specifically? (logistic-map control)", "Planned"]
+  ]
+};
+
+/* =====================================================================
+   RENDERING
+   ===================================================================== */
+const $ = id => document.getElementById(id);
+$("updated").textContent = DATA.updated;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+/* ---------- helix ---------- */
+const svg = $("helix"), NS = "http://www.w3.org/2000/svg";
+const W = 600, yTop = 40, yBot = 430, cx = 300, amp = 135, N = 12;
+const yOf = k => yBot - (k - 1) * (yBot - yTop) / (N - 1);          // density 1 at the bottom
+function el(tag, attrs, parent = svg) { const e = document.createElementNS(NS, tag); for (const a in attrs) e.setAttribute(a, attrs[a]); parent.appendChild(e); return e; }
+let dogOn = true, timer = null;
+function strandPath(phase) {
+  let d = ""; for (let i = 0; i <= 220; i++) { const t = i / 220, y = yBot - t * (yBot - yTop), x = cx + amp * Math.sin(t * Math.PI * 2 * 2.75 + phase); d += (i ? "L" : "M") + x.toFixed(1) + " " + y.toFixed(1); } return d;
+}
+function xOn(k, phase) { const t = (k - 1) / (N - 1); return cx + amp * Math.sin(t * Math.PI * 2 * 2.75 + phase); }
+const rungs = [], voidDots = [], vecDots = [], mirrors = [];
+function drawHelix() {
+  svg.innerHTML = "";
+  el("text", {x: 20, y: 24, fill: css("--muted"), "font-size": 15}).textContent = "↓ VECTOR R9→R1";
+  el("text", {x: W - 20, y: 24, fill: css("--muted"), "font-size": 15, "text-anchor": "end"}).textContent = "VOID R1→R9 ↑";
+  el("path", {d: strandPath(0), fill: "none", stroke: css("--void"), "stroke-width": 3, opacity: .85});
+  el("path", {d: strandPath(Math.PI), fill: "none", stroke: css("--vector"), "stroke-width": 3, opacity: .85});
+  rungs.length = voidDots.length = vecDots.length = mirrors.length = 0;
+  for (let k = 1; k <= N; k++) {
+    const y = yOf(k), xa = xOn(k, 0), xb = xOn(k, Math.PI), xm = (xa + xb) / 2;
+    rungs.push(el("line", {x1: xa, y1: y, x2: xb, y2: y, stroke: css("--line"), "stroke-width": 2}));
+    voidDots.push(el("circle", {cx: xa, cy: y, r: 6, fill: css("--void")}));
+    vecDots.push(el("circle", {cx: xb, cy: y, r: 6, fill: css("--vector")}));
+    const g = el("g", {style: "cursor:pointer"});
+    const ring = el("circle", {cx: xm, cy: y, r: 13, fill: "none", stroke: css("--mirror"), "stroke-width": 2, "stroke-dasharray": dogOn ? "3 3" : "0", opacity: dogOn ? 1 : .4}, g);
+    const m = el("circle", {cx: xm, cy: y, r: 7, fill: css("--mirror")}, g);
+    mirrors.push({m, ring});
+    g.addEventListener("click", () => showDensity(k));
+    el("text", {x: 12, y: y + 5, fill: css("--muted"), "font-size": 15}).textContent = "D" + k;
+    el("text", {x: W - 12, y: y + 5, fill: css("--muted"), "font-size": 13, "text-anchor": "end"}).textContent = "↔ D" + (13 - k);
+  }
+}
+function showDensity(k) {
+  const note = DATA.densityNotes[k] || "No density-specific result yet. In the integrity monitor, a fault confined here is caught 98.6% of the time and named 99.9% of the time.";
+  $("info").innerHTML = `<b>Density ${k}</b> (mirror partner D${13 - k}) — ${note}`;
+  mirrors.forEach((o, i) => o.m.setAttribute("r", i === k - 1 ? 10 : 7));
+}
+function reset() { voidDots.forEach(d => d.setAttribute("r", 6)); vecDots.forEach(d => d.setAttribute("r", 6)); mirrors.forEach(o => { o.m.setAttribute("fill", css("--mirror")); o.m.setAttribute("r", 7); }); }
+function play() {
+  clearInterval(timer); reset();
+  const e = +$("entry").value; let step = 0; const seq = [];
+  for (let k = e; k <= N; k++) seq.push(["void", k]);
+  for (let k = N; k >= 1; k--) seq.push(["vec", k]);
+  $("info").innerHTML = `Language enters at <b>D${e}</b>, rises on the VOID strand to the top, then descends on VECTOR — lighting each mirror point it passes.` + (dogOn ? " The herding dog pulls each mirror state toward what its own words describe." : "");
+  timer = setInterval(() => {
+    if (step >= seq.length) { clearInterval(timer); return; }
+    const [s, k] = seq[step++];
+    if (s === "void") voidDots[k - 1].setAttribute("r", 10);
+    else { vecDots[k - 1].setAttribute("r", 10); mirrors[k - 1].m.setAttribute("r", 10); mirrors[k - 1].m.setAttribute("fill", "#fff"); setTimeout(() => mirrors[k - 1].m.setAttribute("fill", css("--mirror")), 380); }
+  }, 170);
+}
+for (let k = 1; k <= N; k++) { const o = document.createElement("option"); o.value = k; o.textContent = "D" + k; if (k === 3) o.selected = true; $("entry").appendChild(o); }
+$("play").onclick = play;
+$("dog").onclick = () => { dogOn = !dogOn; $("dog").textContent = "Herding dog: " + (dogOn ? "on" : "off"); drawHelix(); };
+drawHelix();
+
+/* ---------- scorecard ---------- */
+$("cards").innerHTML = DATA.tests.map(t => `
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:start">
+      <h3>${t.name}</h3><span class="badge ${t.status}">${t.status}</span></div>
+    <div class="muted" style="font-size:12px">${t.when}</div>
+    <div style="font-size:13px;margin-top:4px">${t.line}</div>
+    <div class="muted" style="font-size:11px;margin-top:6px">Doc: ${t.doc}</div>
+  </div>`).join("");
+
+/* ---------- charts ---------- */
+const keys = Object.keys(DATA.charts);
+function fmt(v, f) { return f === "pct" ? (v * 100).toFixed(1) + "%" : v.toFixed(3); }
+function showChart(key) {
+  const c = DATA.charts[key]; $("chartTitle").textContent = c.title; $("chartNote").textContent = c.note;
+  const lo = c.min || 0, hi = c.max;
+  $("chart").innerHTML = c.rows.map(([label, v, tone, hl]) => {
+    const w = Math.max(0, Math.min(1, (v - lo) / (hi - lo))) * 100;
+    const col = tone === "mirror" ? css("--mirror") : tone === "fail" ? css("--fail") : css("--muted");
+    return `<div class="row ${hl ? "hl" : ""}"><div>${label}</div><div class="track"><div class="fill" style="width:${w}%;background:${col}"></div></div><div class="k">${fmt(v, c.fmt)}</div></div>`;
+  }).join("");
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.k === key));
+}
+$("tabs").innerHTML = keys.map(k => `<button data-k="${k}">${DATA.charts[k].tab}</button>`).join("");
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => showChart(b.dataset.k));
+showChart(keys[0]);
+
+/* ---------- verdicts & next ---------- */
+$("holds").innerHTML = DATA.holds.map(s => `<li>${s}</li>`).join("");
+$("fails").innerHTML = DATA.fails.map(s => `<li>${s}</li>`).join("");
+$("open").innerHTML = DATA.open.map(s => `<li>${s}</li>`).join("");
+$("next").innerHTML = DATA.next.map(([a, b, c]) => `<tr><td><b>${a}</b></td><td>${b}</td><td>${c === "RUNNING" ? '<span class="badge RUNNING">RUNNING</span>' : c}</td></tr>`).join("");
+})();
+</script>
+</body>
+</html>

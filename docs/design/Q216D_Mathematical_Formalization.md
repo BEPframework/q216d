@@ -1,6 +1,6 @@
 > **Note, December 2026.** This is the original design document, kept as written. Two sections have been replaced:
 >
-> - **Section 6 (network entanglement):** redefined. The new version will come with the engine in a later release.
+> - **Section 6 (network entanglement):** redefined. The new version is in `engine-kai-integrity/notes/engine/Q216D_Section_6_v2-Mirror_Bridge.md`.
 > - **Section 7 (trajectory hash): broken. Do not use it for security.** Tests found collisions after 196 tries, and any target value could be matched by appending one entry. Proposition 7.1 and Conjecture 7.2 are false for this construction.
 >
 > Statements here about encryption, currency or other uses are design ideas, not results.

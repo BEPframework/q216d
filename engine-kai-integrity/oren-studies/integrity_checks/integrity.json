@@ -1,0 +1,133 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "sha256": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b",
+  "counts": {
+    "clean": {
+      "attempts": 1200,
+      "snapshot_changed": 0,
+      "magnitude_changed": 0,
+      "observables_changed": 0,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 0,
+      "strict": 0
+    },
+    "sign": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 300,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    },
+    "observer": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 300,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    },
+    "fractal": {
+      "attempts": 300,
+      "snapshot_changed": 276,
+      "magnitude_changed": 277,
+      "observables_changed": 300,
+      "baseline": 121,
+      "final_only": 0,
+      "signed": 121,
+      "strict": 300
+    },
+    "other": {
+      "attempts": 300,
+      "snapshot_changed": 231,
+      "magnitude_changed": 297,
+      "observables_changed": 300,
+      "baseline": 71,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    },
+    "tiny_R5": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 10,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 0,
+      "strict": 300
+    },
+    "wrong_seed": {
+      "attempts": 300,
+      "snapshot_changed": 300,
+      "magnitude_changed": 300,
+      "observables_changed": 300,
+      "baseline": 300,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    },
+    "shared_seed": {
+      "attempts": 300,
+      "snapshot_changed": 300,
+      "magnitude_changed": 300,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 0,
+      "strict": 0
+    },
+    "final_mag": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 300,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 300,
+      "signed": 300,
+      "strict": 300
+    },
+    "density_re": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 0,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 300,
+      "signed": 300,
+      "strict": 300
+    },
+    "rng_after": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 0,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    },
+    "term": {
+      "attempts": 300,
+      "snapshot_changed": 0,
+      "magnitude_changed": 0,
+      "observables_changed": 300,
+      "baseline": 0,
+      "final_only": 0,
+      "signed": 300,
+      "strict": 300
+    }
+  },
+  "median_us": {
+    "baseline": 468.95000000000005,
+    "strict": 1190.15,
+    "final_only": 4.6,
+    "repeat": 1897.15,
+    "signed": 741.5
+  }
+}

@@ -1,0 +1,220 @@
+{
+ "design": {
+  "state_bits": 2592,
+  "rate_bits": 2048,
+  "capacity_bits": 544,
+  "rounds": 24,
+  "output_bits": 256
+ },
+ "gate1_diffusion": {
+  "samples": 16384,
+  "input_bits_tested": 24,
+  "expected_max_bias_from_noise_alone": 0.0172,
+  "by_round": [
+   {
+    "round": 1,
+    "mean_share_of_output_bits_flipped": 0.0376,
+    "output_bits_never_affected": 58694,
+    "largest_bias_from_one_half": 0.5
+   },
+   {
+    "round": 2,
+    "mean_share_of_output_bits_flipped": 0.4933,
+    "output_bits_never_affected": 657,
+    "largest_bias_from_one_half": 0.5
+   },
+   {
+    "round": 3,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.0168
+   },
+   {
+    "round": 4,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.0175
+   },
+   {
+    "round": 5,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.0169
+   },
+   {
+    "round": 6,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.0172
+   },
+   {
+    "round": 7,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.0164
+   },
+   {
+    "round": 8,
+    "mean_share_of_output_bits_flipped": 0.5,
+    "output_bits_never_affected": 0,
+    "largest_bias_from_one_half": 0.017
+   }
+  ],
+  "first_round_every_output_bit_depends_on_every_tested_input_bit": 3,
+  "first_round_bias_within_noise": 3
+ },
+ "gate2a_chi_box": {
+  "max_differential_probability": "128/512",
+  "max_linear_correlation": "256/512"
+ },
+ "gate2b_trails": {
+  "note": "weight w means probability 2^-w; greedy search, so the true minimum may be lower",
+  "starts_tried": {
+   "single bit": 2592,
+   "4-bit theta-kernel rectangle": 6000,
+   "2 bits in one word": 4000
+  },
+  "lowest_weight_found_by_rounds": [
+   {
+    "rounds": 1,
+    "single bit": 96,
+    "4-bit theta-kernel rectangle": 8,
+    "2 bits in one word": 148
+   },
+   {
+    "rounds": 2,
+    "single bit": 1357,
+    "4-bit theta-kernel rectangle": 112,
+    "2 bits in one word": 1471
+   },
+   {
+    "rounds": 3,
+    "single bit": 2964,
+    "4-bit theta-kernel rectangle": 894,
+    "2 bits in one word": 3066
+   },
+   {
+    "rounds": 4,
+    "single bit": 4584,
+    "4-bit theta-kernel rectangle": 2488,
+    "2 bits in one word": 4684
+   },
+   {
+    "rounds": 5,
+    "single bit": 6166,
+    "4-bit theta-kernel rectangle": 4098,
+    "2 bits in one word": 6281
+   },
+   {
+    "rounds": 6,
+    "single bit": 7778,
+    "4-bit theta-kernel rectangle": 5699,
+    "2 bits in one word": 7884
+   }
+  ]
+ },
+ "gate4_collisions": {
+  "message_pairs_per_difference": 4096,
+  "differences_tried": 846,
+  "by_rounds": [
+   {
+    "rounds": 1,
+    "best_collision_count": 4096,
+    "differences_with_a_collision": 160
+   },
+   {
+    "rounds": 2,
+    "best_collision_count": 278,
+    "differences_with_a_collision": 19
+   },
+   {
+    "rounds": 3,
+    "best_collision_count": 0,
+    "differences_with_a_collision": 0
+   },
+   {
+    "rounds": 4,
+    "best_collision_count": 0,
+    "differences_with_a_collision": 0
+   }
+  ]
+ },
+ "gate3_cube_dim16": [
+  {
+   "rounds": 1,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "rounds": 2,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "rounds": 3,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "rounds": 4,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.473,
+    0.484,
+    0.506,
+    0.5
+   ]
+  },
+  {
+   "rounds": 5,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.492,
+    0.49,
+    0.474,
+    0.474
+   ]
+  },
+  {
+   "rounds": 6,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.495,
+    0.494,
+    0.507,
+    0.498
+   ]
+  },
+  {
+   "rounds": 7,
+   "share_of_output_bits_with_nonzero_sum": [
+    0.514,
+    0.482,
+    0.491,
+    0.505
+   ]
+  }
+ ],
+ "full_rounds_sanity": {
+  "inputs": 20000,
+  "share_of_ones_in_output": 0.49998,
+  "distinct_outputs": 20000
+ },
+ "test_vectors": {
+  "empty": "740c5084d4295655630a56bb3f06333632a32aca5dc973fcad25aeb9cd1c0a23",
+  "abc": "53a2feabda4bcc6e4a157cc98f59fc294889d1ca5d4417842dba4de0f0dedc79",
+  "1000 x 0xA5": "9637467bd7a29ba529ebd2b53e8283e69afc6eb7be73fdb0485fe969b50873e8",
+  "dual_hash(abc)": "7821f28b50e2a5373edcca3d1324f300b8031b071954f41765c6bef465d11151"
+ },
+ "speed_kB_per_s_numpy_reference": 170,
+ "runtime_s": 81.5
+}

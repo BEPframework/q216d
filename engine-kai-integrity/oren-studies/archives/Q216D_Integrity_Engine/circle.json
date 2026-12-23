@@ -1,0 +1,114 @@
+{
+  "available": 10116,
+  "trials": {
+    "cosine_bias": {
+      "attempts": 1200,
+      "eligible": 1111,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "bound": 10,
+      "circle": 988,
+      "repeat": 1111
+    },
+    "phase_shift": {
+      "attempts": 1200,
+      "eligible": 1188,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "bound": 0,
+      "circle": 0,
+      "repeat": 1188
+    },
+    "clean": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "bound": 0,
+      "circle": 0,
+      "repeat": 0
+    },
+    "noise_off": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "bound": 1200,
+      "circle": 1200,
+      "repeat": 1200
+    },
+    "wrong_rng": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "bound": 1200,
+      "circle": 1200,
+      "repeat": 1200
+    },
+    "random_lane": {
+      "attempts": 1200,
+      "eligible": 1034,
+      "group": 416,
+      "alias": 498,
+      "bound": 499,
+      "circle": 607,
+      "mirror": 416,
+      "repeat": 1034
+    },
+    "shared_rng": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "bound": 0,
+      "circle": 0,
+      "repeat": 0
+    },
+    "frozen": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "bound": 1200,
+      "circle": 1200,
+      "repeat": 1200
+    },
+    "matched_one": {
+      "attempts": 1085,
+      "eligible": 930,
+      "circle": 844,
+      "mirror": 822,
+      "group": 822,
+      "alias": 825,
+      "bound": 825,
+      "repeat": 930
+    },
+    "matched_both": {
+      "attempts": 1085,
+      "eligible": 1066,
+      "circle": 187,
+      "mirror": 0,
+      "group": 0,
+      "alias": 47,
+      "bound": 49,
+      "repeat": 1066
+    }
+  },
+  "median_us": {
+    "repeat": 2007.15,
+    "mirror": 402.05,
+    "group": 405.0,
+    "alias": 403.55,
+    "bound": 410.1,
+    "circle": 415.8
+  },
+  "sha256": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b"
+}

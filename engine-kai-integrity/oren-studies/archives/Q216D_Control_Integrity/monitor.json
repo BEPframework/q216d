@@ -1,0 +1,348 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "thresholds": {
+    "range": 0.43049692830770125,
+    "assertion": 0.5,
+    "duplicate": 0.5,
+    "innovation": 4.608872178627638,
+    "ema": 0.8031520992525023,
+    "cusum": 7.140008056269512,
+    "mirror": 3.7791783324215054,
+    "shuffled": 3.7674089321739426,
+    "fixed": 3.97554424394341
+  },
+  "summary": {
+    "clean": {
+      "range": {
+        "alarms": 1,
+        "early": 0,
+        "post": 1,
+        "by_1s": 1,
+        "median_seconds_if_detected": 0.9
+      },
+      "assertion": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "duplicate": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "innovation": {
+        "alarms": 1,
+        "early": 1,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "ema": {
+        "alarms": 1,
+        "early": 0,
+        "post": 1,
+        "by_1s": 0,
+        "median_seconds_if_detected": 2.22
+      },
+      "cusum": {
+        "alarms": 2,
+        "early": 1,
+        "post": 1,
+        "by_1s": 0,
+        "median_seconds_if_detected": 2.22
+      },
+      "mirror": {
+        "alarms": 2,
+        "early": 2,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "shuffled": {
+        "alarms": 2,
+        "early": 2,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "fixed": {
+        "alarms": 1,
+        "early": 1,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      }
+    },
+    "sensor_ramp": {
+      "range": {
+        "alarms": 2,
+        "early": 0,
+        "post": 2,
+        "by_1s": 2,
+        "median_seconds_if_detected": 0.87
+      },
+      "assertion": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "duplicate": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "innovation": {
+        "alarms": 89,
+        "early": 1,
+        "post": 88,
+        "by_1s": 3,
+        "median_seconds_if_detected": 1.6
+      },
+      "ema": {
+        "alarms": 96,
+        "early": 0,
+        "post": 96,
+        "by_1s": 95,
+        "median_seconds_if_detected": 0.46
+      },
+      "cusum": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 94,
+        "median_seconds_if_detected": 0.46
+      },
+      "mirror": {
+        "alarms": 95,
+        "early": 2,
+        "post": 93,
+        "by_1s": 17,
+        "median_seconds_if_detected": 1.3800000000000001
+      },
+      "shuffled": {
+        "alarms": 95,
+        "early": 2,
+        "post": 93,
+        "by_1s": 20,
+        "median_seconds_if_detected": 1.32
+      },
+      "fixed": {
+        "alarms": 95,
+        "early": 1,
+        "post": 94,
+        "by_1s": 13,
+        "median_seconds_if_detected": 1.43
+      }
+    },
+    "sensor_stuck": {
+      "range": {
+        "alarms": 1,
+        "early": 0,
+        "post": 1,
+        "by_1s": 0,
+        "median_seconds_if_detected": 1.46
+      },
+      "assertion": {
+        "alarms": 96,
+        "early": 0,
+        "post": 96,
+        "by_1s": 96,
+        "median_seconds_if_detected": 0.0
+      },
+      "duplicate": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "innovation": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 41,
+        "median_seconds_if_detected": 1.1
+      },
+      "ema": {
+        "alarms": 96,
+        "early": 0,
+        "post": 96,
+        "by_1s": 85,
+        "median_seconds_if_detected": 0.31
+      },
+      "cusum": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 83,
+        "median_seconds_if_detected": 0.32
+      },
+      "mirror": {
+        "alarms": 96,
+        "early": 2,
+        "post": 94,
+        "by_1s": 43,
+        "median_seconds_if_detected": 1.06
+      },
+      "shuffled": {
+        "alarms": 96,
+        "early": 2,
+        "post": 94,
+        "by_1s": 43,
+        "median_seconds_if_detected": 1.06
+      },
+      "fixed": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 41,
+        "median_seconds_if_detected": 1.1
+      }
+    },
+    "power_fade": {
+      "range": {
+        "alarms": 12,
+        "early": 0,
+        "post": 12,
+        "by_1s": 7,
+        "median_seconds_if_detected": 1.0
+      },
+      "assertion": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "duplicate": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "innovation": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 10,
+        "median_seconds_if_detected": 1.52
+      },
+      "ema": {
+        "alarms": 96,
+        "early": 0,
+        "post": 96,
+        "by_1s": 95,
+        "median_seconds_if_detected": 0.64
+      },
+      "cusum": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 94,
+        "median_seconds_if_detected": 0.66
+      },
+      "mirror": {
+        "alarms": 96,
+        "early": 2,
+        "post": 94,
+        "by_1s": 32,
+        "median_seconds_if_detected": 1.12
+      },
+      "shuffled": {
+        "alarms": 96,
+        "early": 2,
+        "post": 94,
+        "by_1s": 32,
+        "median_seconds_if_detected": 1.11
+      },
+      "fixed": {
+        "alarms": 96,
+        "early": 1,
+        "post": 95,
+        "by_1s": 22,
+        "median_seconds_if_detected": 1.2
+      }
+    },
+    "command_drift": {
+      "range": {
+        "alarms": 3,
+        "early": 0,
+        "post": 3,
+        "by_1s": 2,
+        "median_seconds_if_detected": 0.9
+      },
+      "assertion": {
+        "alarms": 0,
+        "early": 0,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "duplicate": {
+        "alarms": 96,
+        "early": 0,
+        "post": 96,
+        "by_1s": 96,
+        "median_seconds_if_detected": 0.0
+      },
+      "innovation": {
+        "alarms": 1,
+        "early": 1,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "ema": {
+        "alarms": 1,
+        "early": 0,
+        "post": 1,
+        "by_1s": 0,
+        "median_seconds_if_detected": 2.22
+      },
+      "cusum": {
+        "alarms": 2,
+        "early": 1,
+        "post": 1,
+        "by_1s": 0,
+        "median_seconds_if_detected": 2.22
+      },
+      "mirror": {
+        "alarms": 2,
+        "early": 2,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "shuffled": {
+        "alarms": 2,
+        "early": 2,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      },
+      "fixed": {
+        "alarms": 1,
+        "early": 1,
+        "post": 0,
+        "by_1s": 0,
+        "median_seconds_if_detected": null
+      }
+    }
+  },
+  "hashes": {
+    "controllers.py": "73fe769bccf1254d4d85b2a4034b4080f32c052b6a73e4eab9f5b4d85dfbcbde",
+    "plant.py": "42c28e6413af93efed0214bd76a353b29b5abcf68e9648fc0eea03d70c0d032a",
+    "selected.json": "df99e3d9fe790d9d5faafc26be279bc45b356e689192cb3ad32df19631c925b1",
+    "protocol.json": "8dd79e8df72a2a7243fa647cee150d18258892bf33c79617e98030b40ff990d7"
+  }
+}

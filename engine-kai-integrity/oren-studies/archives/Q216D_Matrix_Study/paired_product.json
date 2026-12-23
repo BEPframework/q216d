@@ -1,0 +1,84 @@
+[
+  {
+    "n": 108,
+    "counts": {
+      "sum_plus_one": {
+        "attempts": 100,
+        "changed": 0,
+        "internal": 100,
+        "projection": 0
+      },
+      "sum_plus_two": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      },
+      "center_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      },
+      "decoded_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 100,
+        "projection": 100
+      },
+      "input_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      }
+    },
+    "median_us": {
+      "direct": 718.3499999999999,
+      "direct_checked": 763.25,
+      "paired_checked": 916.1,
+      "paired_both": 941.55
+    }
+  },
+  {
+    "n": 216,
+    "counts": {
+      "sum_plus_one": {
+        "attempts": 100,
+        "changed": 0,
+        "internal": 100,
+        "projection": 0
+      },
+      "sum_plus_two": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      },
+      "center_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      },
+      "decoded_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 100,
+        "projection": 100
+      },
+      "input_plus_one": {
+        "attempts": 100,
+        "changed": 100,
+        "internal": 0,
+        "projection": 100
+      }
+    },
+    "median_us": {
+      "direct": 4351.2,
+      "direct_checked": 4508.5,
+      "paired_checked": 5033.65,
+      "paired_both": 5095.0
+    }
+  }
+]

@@ -1,0 +1,10 @@
+1 F2_density_swap 19688
+1 F3_group_scramble 16252
+2 F2_density_swap 19716
+2 F3_group_scramble 16335
+3 F2_density_swap 19731
+3 F3_group_scramble 16428
+4 F2_density_swap 19739
+4 F3_group_scramble 16277
+5 F2_density_swap 19722
+5 F3_group_scramble 16267

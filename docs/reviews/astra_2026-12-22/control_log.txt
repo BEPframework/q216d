@@ -1,0 +1,25 @@
+episodes per fault 128
+
+=== target episode false-alarm rate 5pct ===
+monitor       clean FA           sensor_ramp          sensor_stuck            power_fade         command_drift
+innovation       5/128    81/ 15 1.54s e2    126/ 44 1.31s e2    125/ 31 1.42s e2      4/  0 1.49s e2 
+ema              7/128    98/ 37 1.29s e0    128/ 76 0.57s e0    128/ 35 1.22s e0      7/  4 0.98s e0 
+cusum            7/128    71/  0 2.62s e0    128/ 20 1.70s e0    119/  0 2.64s e0     11/  0 3.38s e0 
+mirror           5/128    86/ 20 1.50s e3    125/ 53 1.24s e3    124/ 35 1.28s e3      3/  0 2.06s e3 
+shuffled         5/128    86/ 19 1.50s e3    125/ 53 1.24s e3    124/ 35 1.34s e3      4/  0 1.53s e3 
+fixed            6/128    85/ 18 1.50s e2    126/ 50 1.25s e2    125/ 34 1.42s e2      5/  0 1.48s e2 
+blend_fast       5/128    84/ 17 1.49s e2    126/ 51 1.24s e2    125/ 33 1.38s e2      4/  0 1.53s e2 
+blend_mid        5/128    89/ 20 1.54s e2    126/ 54 1.20s e2    125/ 36 1.36s e2      4/  0 1.53s e2 
+blend_slow       6/128    88/ 16 1.54s e1    127/ 47 1.26s e1    126/ 28 1.53s e1      5/  0 1.48s e1 
+
+=== target episode false-alarm rate 1pct ===
+monitor       clean FA           sensor_ramp          sensor_stuck            power_fade         command_drift
+innovation       1/128    62/ 11 1.63s e1    127/ 40 1.32s e1    121/ 16 1.68s e1      0/  0  nans e1 
+ema              1/128    92/ 30 1.35s e0    128/ 74 0.60s e0    128/ 33 1.35s e0      2/  2 0.54s e0 
+cusum            2/128    64/  0 2.81s e0    128/ 11 1.78s e0    113/  0 2.86s e0      3/  0 3.62s e0 
+mirror           2/128    71/ 11 1.54s e2    126/ 47 1.27s e2    125/ 27 1.52s e2      0/  0  nans e2 
+shuffled         2/128    64/ 11 1.59s e2    126/ 44 1.31s e2    122/ 21 1.60s e2      0/  0  nans e2 
+fixed            1/128    65/ 11 1.56s e1    127/ 44 1.32s e1    123/ 18 1.68s e1      0/  0  nans e1 
+blend_fast       1/128    65/ 11 1.62s e1    127/ 44 1.32s e1    123/ 19 1.62s e1      0/  0  nans e1 
+blend_mid        1/128    70/ 12 1.55s e1    127/ 47 1.28s e1    126/ 23 1.65s e1      0/  0  nans e1 
+blend_slow       1/128    67/ 12 1.62s e1    127/ 44 1.32s e1    126/ 17 1.78s e1      0/  0  nans e1 

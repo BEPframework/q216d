@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Q216D: honesty rules for language models, and the formal core"
+title: "Q216D: architecture, honesty rules and formal core"
 type: software
 authors:
   - family-names: Quiroz
     given-names: Nicolas Brian
     orcid: "https://orcid.org/0009-0003-8431-0048"
     affiliation: "Independent Researcher"
-version: "0.1.0"
-doi: 10.5281/zenodo.25515341
+version: "0.2.0"
 license: MIT
 repository-code: "https://github.com/BEPframework/q216d"
 keywords:
@@ -27,3 +26,12 @@ references:
     year: 2026
     doi: 10.5281/zenodo.25541591
     notes: "Preprint, not peer reviewed"
+  - type: report
+    title: "Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests"
+    authors:
+      - family-names: Quiroz
+        given-names: Nicolas Brian
+        orcid: "https://orcid.org/0009-0003-8431-0048"
+    year: 2026
+    doi: 10.5281/zenodo.25575706
+    notes: "Technical report, not peer reviewed"

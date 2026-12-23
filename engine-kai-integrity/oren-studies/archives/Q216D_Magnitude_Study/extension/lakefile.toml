@@ -1,0 +1,7 @@
+name = "q216d_skip"
+version = "0.1.0"
+defaultTargets = ["Skip"]
+
+[[lean_lib]]
+name = "Skip"
+

@@ -1,0 +1,44 @@
+{
+  "clean": {
+    "attempts": 600,
+    "magnitude_changed": 0,
+    "signed": 0,
+    "strict": 0,
+    "anchored_strict": 0
+  },
+  "R1": {
+    "attempts": 120,
+    "magnitude_changed": 102,
+    "signed": 49,
+    "strict": 120,
+    "anchored_strict": 120
+  },
+  "R5_unit": {
+    "attempts": 120,
+    "magnitude_changed": 3,
+    "signed": 0,
+    "strict": 120,
+    "anchored_strict": 120
+  },
+  "sign": {
+    "attempts": 120,
+    "magnitude_changed": 120,
+    "signed": 120,
+    "strict": 120,
+    "anchored_strict": 120
+  },
+  "common": {
+    "attempts": 120,
+    "magnitude_changed": 120,
+    "signed": 0,
+    "strict": 0,
+    "anchored_strict": 120
+  },
+  "common_anchor": {
+    "attempts": 120,
+    "magnitude_changed": 120,
+    "signed": 0,
+    "strict": 0,
+    "anchored_strict": 0
+  }
+}

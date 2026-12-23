@@ -1,0 +1,27 @@
+Hashes OK. Wrapper 9d67fbed9b48cde00c68ae49b6b5046ee8cbd4422fa0afb485698ff309191c3a
+full 0.7173945
+fully_disconnected 1.0453648
+direct_input 0.9515039
+substitute 0.9559146
+shuffled 0.7172359
+switch_off 0.710935
+restore_off 0.7379422
+both_off 0.7069465
+shared 0.6991658
+esn360 0.1460093
+esn108 0.2818891
+leaky360 0.4834946
+leaky108 0.4887471
+delay 0.378235
+nldelay 0.1685982
+reset 0.6997919
+fully_disconnected gain CI 0.313738 0.305576 0.321975
+direct_input gain CI 0.246041 0.236131 0.256108
+substitute gain CI 0.24952 0.240165 0.259018
+esn360 gain CI -3.913348 -4.191198 -3.643515
+reset gain CI -0.025154 -0.030936 -0.019178
+Exception 0 ['cons4'] 0.7250309060884997 0.7065800122415402
+Exception 1 ['cons4'] 0.6904019768629059 0.6950059100864151
+Exception 2 ['cons4'] 0.7313331822708016 0.7428700700103785
+Saved vector count 40
+All merged scores agree within 1e-6

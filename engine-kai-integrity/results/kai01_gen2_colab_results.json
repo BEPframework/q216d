@@ -1,0 +1,414 @@
+{
+ "device": "cuda",
+ "scale": 1.0,
+ "torch": "2.14.1+cu130",
+ "numpy": "2.4.6",
+ "part1_vectors_match": true,
+ "part2_gpu_matches_reference": true,
+ "part3": [
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 160.73594117164612
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 2,
+   "accuracy": 0.4978675842285156,
+   "sigma": -2.18359375,
+   "test_pairs": 262144,
+   "seconds": 160.99098944664001
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 3,
+   "accuracy": 0.5017547607421875,
+   "sigma": 1.796875,
+   "test_pairs": 262144,
+   "seconds": 167.16074895858765
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 24,
+   "accuracy": 0.4993438720703125,
+   "sigma": -0.671875,
+   "test_pairs": 262144,
+   "seconds": 311.18038392066956
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 154.90848779678345
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 2,
+   "accuracy": 0.499237060546875,
+   "sigma": -0.78125,
+   "test_pairs": 262144,
+   "seconds": 161.09459853172302
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 3,
+   "accuracy": 0.5,
+   "sigma": 0.0,
+   "test_pairs": 262144,
+   "seconds": 167.01422762870789
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 24,
+   "accuracy": 0.5001144409179688,
+   "sigma": 0.1171875,
+   "test_pairs": 262144,
+   "seconds": 310.4413800239563
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 154.9291477203369
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 2,
+   "accuracy": 0.4992866516113281,
+   "sigma": -0.73046875,
+   "test_pairs": 262144,
+   "seconds": 161.1596269607544
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 3,
+   "accuracy": 0.4996490478515625,
+   "sigma": -0.359375,
+   "test_pairs": 262144,
+   "seconds": 166.596675157547
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 24,
+   "accuracy": 0.5007743835449219,
+   "sigma": 0.79296875,
+   "test_pairs": 262144,
+   "seconds": 310.64880990982056
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 154.94894742965698
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 2,
+   "accuracy": 0.9998435974121094,
+   "sigma": 511.83984375,
+   "test_pairs": 262144,
+   "seconds": 160.72599387168884
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 3,
+   "accuracy": 0.5000534057617188,
+   "sigma": 0.0546875,
+   "test_pairs": 262144,
+   "seconds": 166.82037997245789
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 4,
+   "accuracy": 0.5002250671386719,
+   "sigma": 0.23046875,
+   "test_pairs": 262144,
+   "seconds": 172.8301920890808
+  },
+  {
+   "view": "full state (2,592 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 24,
+   "accuracy": 0.5008926391601562,
+   "sigma": 0.9140625,
+   "test_pairs": 262144,
+   "seconds": 309.4124150276184
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 94.25225615501404
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 2,
+   "accuracy": 0.49971771240234375,
+   "sigma": -0.2890625,
+   "test_pairs": 262144,
+   "seconds": 100.16300868988037
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 3,
+   "accuracy": 0.4986076354980469,
+   "sigma": -1.42578125,
+   "test_pairs": 262144,
+   "seconds": 105.93942499160767
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "one bit (VOID dim 1)",
+   "rounds": 24,
+   "accuracy": 0.4994468688964844,
+   "sigma": -0.56640625,
+   "test_pairs": 262144,
+   "seconds": 257.1213626861572
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 94.26454997062683
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 2,
+   "accuracy": 0.4981269836425781,
+   "sigma": -1.91796875,
+   "test_pairs": 262144,
+   "seconds": 100.15522003173828
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 3,
+   "accuracy": 0.4991912841796875,
+   "sigma": -0.828125,
+   "test_pairs": 262144,
+   "seconds": 105.95818638801575
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "mirror state (VOID 5 + VECTOR 5)",
+   "rounds": 24,
+   "accuracy": 0.4998054504394531,
+   "sigma": -0.19921875,
+   "test_pairs": 262144,
+   "seconds": 257.32012915611267
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 94.69728493690491
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 2,
+   "accuracy": 0.499969482421875,
+   "sigma": -0.03125,
+   "test_pairs": 262144,
+   "seconds": 100.14015626907349
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 3,
+   "accuracy": 0.4993095397949219,
+   "sigma": -0.70703125,
+   "test_pairs": 262144,
+   "seconds": 105.98043942451477
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "helix pair (VOID 1 + VECTOR 9)",
+   "rounds": 24,
+   "accuracy": 0.49919891357421875,
+   "sigma": -0.8203125,
+   "test_pairs": 262144,
+   "seconds": 258.20652413368225
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 1,
+   "accuracy": 1.0,
+   "sigma": 512.0,
+   "test_pairs": 262144,
+   "seconds": 94.22634482383728
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 2,
+   "accuracy": 0.9924583435058594,
+   "sigma": 504.27734375,
+   "test_pairs": 262144,
+   "seconds": 99.94522643089294
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 3,
+   "accuracy": 0.4979095458984375,
+   "sigma": -2.140625,
+   "test_pairs": 262144,
+   "seconds": 105.97989845275879
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 4,
+   "accuracy": 0.49983978271484375,
+   "sigma": -0.1640625,
+   "test_pairs": 262144,
+   "seconds": 112.2578694820404
+  },
+  {
+   "view": "digest only (first 256 bits)",
+   "difference": "rectangle (hidden from theta)",
+   "rounds": 24,
+   "accuracy": 0.5005111694335938,
+   "sigma": 0.5234375,
+   "test_pairs": 262144,
+   "seconds": 258.69501852989197
+  }
+ ],
+ "part4": [
+  {
+   "rounds": 1,
+   "mean_bit_accuracy": 0.5000712871551514,
+   "best_bit_accuracy": 0.503631591796875,
+   "sigma": 0.41293931007385254,
+   "messages": 131072
+  },
+  {
+   "rounds": 2,
+   "mean_bit_accuracy": 0.49995505809783936,
+   "best_bit_accuracy": 0.5031890869140625,
+   "sigma": -0.26033130288124084,
+   "messages": 131072
+  },
+  {
+   "rounds": 3,
+   "mean_bit_accuracy": 0.5001757144927979,
+   "best_bit_accuracy": 0.5041580200195312,
+   "sigma": 1.0178470611572266,
+   "messages": 131072
+  },
+  {
+   "rounds": 4,
+   "mean_bit_accuracy": 0.49997806549072266,
+   "best_bit_accuracy": 0.5043869018554688,
+   "sigma": -0.1270582526922226,
+   "messages": 131072
+  },
+  {
+   "rounds": 24,
+   "mean_bit_accuracy": 0.4999176263809204,
+   "best_bit_accuracy": 0.5027084350585938,
+   "sigma": -0.4771589934825897,
+   "messages": 131072
+  }
+ ],
+ "part5a": [
+  {
+   "rounds": 2,
+   "messages": 8388608,
+   "bits": 36,
+   "found": 503,
+   "expected": 511.99993896484375,
+   "sigma": -0.3977448907265719
+  },
+  {
+   "rounds": 3,
+   "messages": 8388608,
+   "bits": 36,
+   "found": 544,
+   "expected": 511.99993896484375,
+   "sigma": 1.414216344065265
+  },
+  {
+   "rounds": 4,
+   "messages": 8388608,
+   "bits": 36,
+   "found": 514,
+   "expected": 511.99993896484375,
+   "sigma": 0.08839105031514044
+  },
+  {
+   "rounds": 24,
+   "messages": 8388608,
+   "bits": 36,
+   "found": 517,
+   "expected": 511.99993896484375,
+   "sigma": 0.2209735796901529
+  }
+ ],
+ "part5b": [
+  {
+   "rounds": 1,
+   "differences": 4000,
+   "pairs_each": 131072,
+   "collisions": 55837139,
+   "differences_with_a_collision": 433,
+   "closest_distance_bits": 0
+  },
+  {
+   "rounds": 2,
+   "differences": 4000,
+   "pairs_each": 131072,
+   "collisions": 0,
+   "differences_with_a_collision": 0,
+   "closest_distance_bits": 47
+  },
+  {
+   "rounds": 3,
+   "differences": 4000,
+   "pairs_each": 131072,
+   "collisions": 0,
+   "differences_with_a_collision": 0,
+   "closest_distance_bits": 82
+  }
+ ],
+ "highest_round_distinguished": 2
+}

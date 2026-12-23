@@ -1,10 +1,12 @@
-# Q216D: honesty rules, and the formal core
+# Q216D: architecture, honesty rules and formal core
 
-Research record by Nicolas Brian Quiroz, Independent Researcher. It includes the results that went against the design. Not peer reviewed.
+Q216D is a layered state architecture, independently conceived and designed by Nicolas Brian Quiroz, Independent Researcher. This repository holds its definition, a reproducible engine, machine-checked proofs, controlled tests, and a study of training rules for faithful reasoning in language models. Every result is reported, whether or not it favoured the design. Not peer reviewed.
 
-This is the first release (v0.1.0). It covers tests of three training rules for faithful reasoning in language models, the simulated environment those rules came from, the definition of Q216D, and machine-checked proofs about it. Later releases will add the other studies.
+This is version 0.2.0. Version 0.1.0 covered three training rules for faithful reasoning in language models, the simulated environment they came from, the definition of Q216D and machine-checked proofs. This version adds the engine, the tests of the architecture and a technical report. A later release will add the memory studies.
 
 **Preprint:** Quiroz, N. B. (2026). *Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines.* [doi.org/10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591)
+
+**Technical report:** Quiroz, N. B. (2026). *Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests.* [doi.org/10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). Also in [`report/`](report/).
 
 **Archived code, v0.1.0:** [doi.org/10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341)
 
@@ -15,9 +17,13 @@ This is the first release (v0.1.0). It covers tests of three training rules for 
 | [`honesty-rules/`](honesty-rules/) | Do three training rules keep a language model's answer tied to its written facts, and away from a misleading "teacher" hint? | Mixed. In fine-tuned Qwen2.5-7B, a facts-only answer stage followed a changed fact table on 600 of 600 stories. But the untuned model did not need the rules and was about 14 points more accurate. On OLMo-2 7B (one seed) training helped, mostly from clean training and not from the other two rules. |
 | [`mirror-honesty-env/`](mirror-honesty-env/) | In a small simulated environment, which rules stop a system from hiding information? | A words-only channel plus a heavy penalty for wrong words. A plain network with the same rules was at least as honest, so the effect comes from the rules and not from the Q216D mirror structure. |
 | [`formal/`](formal/) | What can be proved about Q216D? | Seven Lean 4 files build without gaps. They cover mirror counting and bounds on the engine's update rule. |
+| [`reservoir-study/`](reservoir-study/) | Does the engine work as a reservoir computer? | Yes, in that it responds to its input. But its error was 4.9 times that of a standard network. |
+| [`neuralese-mirror/`](neuralese-mirror/) | Does the layout make internal model signals readable? Can it detect faults? | Not readable in the tests we ran. Grouping by density helped detect faults planted along density boundaries. The mirror encoding gave no measured benefit. |
+| [`autonomous-dynamics-study/`](autonomous-dynamics-study/) | Do linked densities do something simpler units cannot? | A disturbance spreads, fades and settles, and the observer carries real information about it. Simpler rules did the same or better in our tests. |
+| [`engine-kai-integrity/`](engine-kai-integrity/) | The engine, its fault checks, and experimental cryptography | The engine is reproducible. The checks are instances of known methods. **The cryptography is experimental and unreviewed: do not use it to protect real data.** |
 | [`docs/`](docs/) | How is Q216D defined, and what has been corrected? | The design document, with a warning on two sections that did not hold up, and the list of corrections. |
 
-**Nothing in this release shows an advantage of the Q216D structure.** The language-model experiments do not use it.
+**We found no task on which the full Q216D engine beats a conventional method.** The language-model experiments in `honesty-rules/` do not use the Q216D structure.
 
 ## What Q216D is
 
@@ -47,7 +53,7 @@ Code: MIT ([`LICENSE`](LICENSE)). Text, notes and figures: CC BY 4.0 ([`LICENSE-
 
 ## Cite
 
-For the results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the code, cite the archived release: [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
+For the honesty-rules results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the tests of the architecture, cite the technical report: [10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). For the code, cite the archived release: version 0.1.0 is [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

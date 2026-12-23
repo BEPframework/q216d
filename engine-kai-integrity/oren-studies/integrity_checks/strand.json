@@ -1,0 +1,84 @@
+{
+  "trials": {
+    "clean": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "base": 0,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "repeat": 0
+    },
+    "noise_off": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "base": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "repeat": 1200
+    },
+    "wrong_rng": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "base": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "repeat": 1200
+    },
+    "random_lane": {
+      "attempts": 1200,
+      "eligible": 1034,
+      "base": 0,
+      "mirror": 416,
+      "group": 416,
+      "alias": 498,
+      "repeat": 1034
+    },
+    "shared_rng": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "base": 0,
+      "mirror": 0,
+      "group": 0,
+      "alias": 0,
+      "repeat": 0
+    },
+    "frozen": {
+      "attempts": 1200,
+      "eligible": 1200,
+      "base": 1200,
+      "mirror": 1200,
+      "group": 1200,
+      "alias": 1200,
+      "repeat": 1200
+    },
+    "matched_one": {
+      "attempts": 1085,
+      "eligible": 930,
+      "base": 0,
+      "mirror": 822,
+      "group": 822,
+      "alias": 825,
+      "repeat": 930
+    },
+    "matched_both": {
+      "attempts": 1085,
+      "eligible": 1066,
+      "base": 0,
+      "mirror": 0,
+      "group": 0,
+      "alias": 47,
+      "repeat": 1066
+    }
+  },
+  "median_us": {
+    "repeat": 1621.05,
+    "base": 340.1,
+    "mirror": 338.65,
+    "group": 332.8,
+    "alias": 330.8
+  },
+  "sha256": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b"
+}

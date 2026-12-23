@@ -1,0 +1,19 @@
+{
+  "EMA": {
+    "parameters": {
+      "kp": 5.0,
+      "ki": 0.5,
+      "tau": 0
+    },
+    "development_rmse": 0.08339722029307249
+  },
+  "Paired": {
+    "parameters": {
+      "kp": 5.0,
+      "ki": 0.5,
+      "scale": 0.25,
+      "blend": 0.25
+    },
+    "development_rmse": 0.08344022604993828
+  }
+}

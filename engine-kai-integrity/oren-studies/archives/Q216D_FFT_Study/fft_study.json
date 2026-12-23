@@ -1,0 +1,296 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "runs": [
+    {
+      "n": 4096,
+      "seed": 2213,
+      "per_case": 320,
+      "counts": {
+        "clean": {
+          "sum_energy": 0,
+          "weighted": 0,
+          "weighted_energy": 0,
+          "paired": 0,
+          "manual": 0,
+          "hybrid": 0,
+          "repeat": 0
+        },
+        "internal": {
+          "sum_energy": 319,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 37,
+          "manual": 37,
+          "hybrid": 319,
+          "repeat": 320
+        },
+        "time_shift": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 320,
+          "manual": 320,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "single": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 26,
+          "manual": 26,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "opposite": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 44,
+          "manual": 44,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "swap": {
+          "sum_energy": 0,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 44,
+          "manual": 44,
+          "hybrid": 44,
+          "repeat": 320
+        },
+        "phase": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 26,
+          "manual": 26,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "burst": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 160,
+          "manual": 160,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "triple": {
+          "sum_energy": 319,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 61,
+          "manual": 61,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "shared_input": {
+          "sum_energy": 0,
+          "weighted": 0,
+          "weighted_energy": 0,
+          "paired": 0,
+          "manual": 0,
+          "hybrid": 0,
+          "repeat": 0
+        }
+      },
+      "max_clean_error": 2.6203521364587025e-13,
+      "us": {
+        "sum_energy": [
+          7.4,
+          8.0,
+          8.6
+        ],
+        "weighted": [
+          4.6,
+          4.9,
+          5.3
+        ],
+        "weighted_energy": [
+          8.7,
+          9.2,
+          9.8
+        ],
+        "paired": [
+          14.775,
+          15.7,
+          17.0
+        ],
+        "manual": [
+          48.275,
+          49.0,
+          50.3
+        ],
+        "hybrid": [
+          22.5,
+          23.85,
+          25.9
+        ],
+        "repeat": [
+          44.275,
+          45.45,
+          47.0
+        ],
+        "numpy_fft": [
+          32.5,
+          33.25,
+          34.025
+        ],
+        "dit_fft": [
+          156.3,
+          158.25,
+          160.625
+        ]
+      }
+    },
+    {
+      "n": 65536,
+      "seed": 3351,
+      "per_case": 320,
+      "counts": {
+        "clean": {
+          "sum_energy": 0,
+          "weighted": 0,
+          "weighted_energy": 0,
+          "paired": 0,
+          "manual": 0,
+          "hybrid": 0,
+          "repeat": 0
+        },
+        "internal": {
+          "sum_energy": 317,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 34,
+          "manual": 34,
+          "hybrid": 318,
+          "repeat": 320
+        },
+        "time_shift": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 320,
+          "manual": 320,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "single": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 23,
+          "manual": 23,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "opposite": {
+          "sum_energy": 296,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 42,
+          "manual": 42,
+          "hybrid": 298,
+          "repeat": 320
+        },
+        "swap": {
+          "sum_energy": 0,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 42,
+          "manual": 42,
+          "hybrid": 42,
+          "repeat": 320
+        },
+        "phase": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 23,
+          "manual": 23,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "burst": {
+          "sum_energy": 320,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 153,
+          "manual": 153,
+          "hybrid": 320,
+          "repeat": 320
+        },
+        "triple": {
+          "sum_energy": 306,
+          "weighted": 320,
+          "weighted_energy": 320,
+          "paired": 54,
+          "manual": 54,
+          "hybrid": 310,
+          "repeat": 320
+        },
+        "shared_input": {
+          "sum_energy": 0,
+          "weighted": 0,
+          "weighted_energy": 0,
+          "paired": 0,
+          "manual": 0,
+          "hybrid": 0,
+          "repeat": 0
+        }
+      },
+      "max_clean_error": 1.5489831639570184e-12,
+      "us": {
+        "sum_energy": [
+          70.975,
+          98.1,
+          186.425
+        ],
+        "weighted": [
+          116.15,
+          141.14999999999998,
+          219.875
+        ],
+        "weighted_energy": [
+          159.625,
+          197.0,
+          355.34999999999997
+        ],
+        "paired": [
+          169.875,
+          196.25,
+          317.04999999999995
+        ],
+        "manual": [
+          269.79999999999995,
+          352.6,
+          626.725
+        ],
+        "hybrid": [
+          205.52499999999998,
+          280.4,
+          508.475
+        ],
+        "repeat": [
+          1543.6,
+          1634.75,
+          4147.95
+        ],
+        "numpy_fft": [
+          1127.225,
+          1208.15,
+          3391.375
+        ],
+        "dit_fft": [
+          3395.4,
+          3691.7,
+          7120.35
+        ]
+      }
+    }
+  ]
+}

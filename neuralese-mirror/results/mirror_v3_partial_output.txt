@@ -1,0 +1,7 @@
+q216d_mirror_v3_colab.py, Google Colab T4, as printed (Dec 8, 2026). The run was not finished when these lines were copied.
+
+model accuracy 0.156; kept 4000; 42s
+[seed 1] correct     mirror 0.597 (mispaired p95 0.610, slices p95 0.611) | mirror_trit 0.557 (mispaired p95 0.574) | sums_trit 0.573 (grouped p95 0.583, slices p95 0.599) | both views 0.608  (432s)
+[seed 1] first_digit mirror 0.489 (mispaired p95 0.497, slices p95 0.493) | mirror_trit 0.306 (mispaired p95 0.329) | sums_trit 0.405 (grouped p95 0.425, slices p95 0.476) | both views 0.509  (822s)
+[seed 2] correct     mirror 0.596 (mispaired p95 0.611, slices p95 0.608) | mirror_trit 0.579 (mispaired p95 0.581) | sums_trit 0.571 (grouped p95 0.576, slices p95 0.596) | both views 0.615  (1186s)
+[seed 2] first_digit mirror 0.490 (mispaired p95 0.501, slices p95 0.493) | mirror_trit 0.326 (mispaired p95 0.326) | sums_trit 0.430 (grouped p95 0.430, slices p95 0.477) | both views 0.505  (1555s)

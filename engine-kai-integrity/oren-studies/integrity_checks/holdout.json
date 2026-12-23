@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "honest": 1200,
+    "has_cosine": 1125,
+    "changed": 1062,
+    "changed_with_sine": 773,
+    "alias": 0,
+    "bound": 17,
+    "circle": 701
+  },
+  "median_us": {
+    "alias": 630.0,
+    "bound": 640.5,
+    "circle": 654.1
+  }
+}

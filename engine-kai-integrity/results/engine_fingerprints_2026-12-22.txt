@@ -1,0 +1,8 @@
+Seed 216. run_fingerprint(216, steps, version) from reservoir-study/q216d_fixed.py (SHA-256 b9c88e07...).
+Identical on both computers for all four rows:
+  cloud workspace: Intel Xeon @ 2.10GHz, Linux, Python 3.13.18, x86_64
+  Linux VM on a Windows PC: Intel Core Ultra 9 185H, Python 3.10.12, x86_64
+v2  300  81d011b7ddf962b3ed1d86bd42d38ae33cc5c9062e9d5fe01cb562657e0c2aec
+v2 3000  25d300763dc7fc74910649cfd148260009b8d37a30c942b60f7521d1b41b37c2
+v3  300  365b035ab4c769fbee781a49a993abf8f680d825a08f9246edddb08b31d061b3
+v3 3000  b3bd5786a35b6df5a66af9312e9147ba3ab6eee5cccde87d6fda73a3e504c1ce

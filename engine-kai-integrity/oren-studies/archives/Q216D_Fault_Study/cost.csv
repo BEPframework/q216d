@@ -1,0 +1,15 @@
+method,packed_check_bits,median_ns_per_encoding
+Parity,1,62.4
+Grid,21,1762.5
+CRC32,32,160.4
+Prime27,27,71.3
+Complement,108,92.5
+Copy,108,88.0
+Hierarchy2,42,1345.6
+Residue2,27,163.9
+Hierarchy8,494,5004.3
+Residue8,108,263.3
+Hierarchy9,617,5199.2
+Residue9,122,156.0
+Hierarchy12,1066,5218.1
+Residue12,162,159.4

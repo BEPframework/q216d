@@ -1,0 +1,10 @@
+{
+  "first": true,
+  "repeat": false,
+  "new_verifier_same_epoch": true,
+  "repeat_after_rotation": false,
+  "unseen_old_default": true,
+  "unseen_old_strict": false,
+  "restart_old_default": true,
+  "current": true
+}

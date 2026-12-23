@@ -1,0 +1,107 @@
+{
+  "development": [
+    {
+      "tau": 0.5,
+      "delay": 0.04,
+      "lag": 0.08,
+      "noise": 0.0,
+      "loss": 0.0,
+      "cap": 4.0,
+      "seed": 101
+    },
+    {
+      "tau": 0.5,
+      "delay": 0.04,
+      "lag": 0.08,
+      "noise": 0.01,
+      "loss": 0.0,
+      "cap": 4.0,
+      "seed": 103
+    },
+    {
+      "tau": 0.5,
+      "delay": 0.04,
+      "lag": 0.08,
+      "noise": 0.0,
+      "loss": 0.0,
+      "cap": 4.0,
+      "seed": 107,
+      "tau_after": 0.4
+    },
+    {
+      "tau": 0.5,
+      "delay": 0.08,
+      "lag": 0.08,
+      "noise": 0.0,
+      "loss": 0.4,
+      "cap": 4.0,
+      "seed": 109
+    }
+  ],
+  "gain_grid": {
+    "kp": [
+      2.0,
+      5.0,
+      10.0
+    ],
+    "ki": [
+      0.0,
+      0.5,
+      2.0,
+      5.0
+    ]
+  },
+  "EMA_tau_grid": [
+    0,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32
+  ],
+  "paired_scale_grid": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "paired_blend_grid": [
+    0.25,
+    1.0
+  ],
+  "scenarios": {
+    "nominal": {},
+    "confinement_drop": {
+      "tau_after": 0.35
+    },
+    "heat_loss": {
+      "loss": 0.8
+    },
+    "long_delay": {
+      "delay": 0.12
+    },
+    "slow_actuator": {
+      "lag": 0.16
+    },
+    "limited_power": {
+      "cap": 2.0,
+      "tau_after": 0.4
+    },
+    "sensor_noise": {
+      "noise": 0.04
+    },
+    "noisy_delayed": {
+      "noise": 0.04,
+      "delay": 0.12
+    }
+  },
+  "test_seeds": [
+    307,
+    311,
+    313,
+    317,
+    331
+  ],
+  "scope": "New paired-filter/PI adapter on illustrative reduced plant, not original Q216D engine or calibrated tokamak."
+}

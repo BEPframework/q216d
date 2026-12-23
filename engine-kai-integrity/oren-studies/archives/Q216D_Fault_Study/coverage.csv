@@ -1,0 +1,127 @@
+case,method,trials,flagged,unflagged
+Clean,Parity,1000,0,1000
+Clean,Grid,1000,0,1000
+Clean,CRC32,1000,0,1000
+Clean,Prime27,1000,0,1000
+Clean,Complement,1000,0,1000
+Clean,Copy,1000,0,1000
+Clean,Hierarchy2,1000,0,1000
+Clean,Residue2,1000,0,1000
+Clean,Hierarchy8,1000,0,1000
+Clean,Residue8,1000,0,1000
+Clean,Hierarchy9,1000,0,1000
+Clean,Residue9,1000,0,1000
+Clean,Hierarchy12,1000,0,1000
+Clean,Residue12,1000,0,1000
+One bit,Parity,108,108,0
+One bit,Grid,108,108,0
+One bit,CRC32,108,108,0
+One bit,Prime27,108,108,0
+One bit,Complement,108,108,0
+One bit,Copy,108,108,0
+One bit,Hierarchy2,108,108,0
+One bit,Residue2,108,108,0
+One bit,Hierarchy8,108,108,0
+One bit,Residue8,108,108,0
+One bit,Hierarchy9,108,108,0
+One bit,Residue9,108,108,0
+One bit,Hierarchy12,108,108,0
+One bit,Residue12,108,108,0
+Two bits,Parity,5778,0,5778
+Two bits,Grid,5778,5778,0
+Two bits,CRC32,5778,5778,0
+Two bits,Prime27,5778,5778,0
+Two bits,Complement,5778,5778,0
+Two bits,Copy,5778,5778,0
+Two bits,Hierarchy2,5778,5778,0
+Two bits,Residue2,5778,5778,0
+Two bits,Hierarchy8,5778,5778,0
+Two bits,Residue8,5778,5778,0
+Two bits,Hierarchy9,5778,5778,0
+Two bits,Residue9,5778,5778,0
+Two bits,Hierarchy12,5778,5778,0
+Two bits,Residue12,5778,5778,0
+Grid rectangle,Parity,2376,0,2376
+Grid rectangle,Grid,2376,0,2376
+Grid rectangle,CRC32,2376,2376,0
+Grid rectangle,Prime27,2376,2376,0
+Grid rectangle,Complement,2376,2376,0
+Grid rectangle,Copy,2376,2376,0
+Grid rectangle,Hierarchy2,2376,2376,0
+Grid rectangle,Residue2,2376,2376,0
+Grid rectangle,Hierarchy8,2376,2376,0
+Grid rectangle,Residue8,2376,2376,0
+Grid rectangle,Hierarchy9,2376,2376,0
+Grid rectangle,Residue9,2376,2376,0
+Grid rectangle,Hierarchy12,2376,2376,0
+Grid rectangle,Residue12,2376,2376,0
+Burst 1-32,Parity,2960,1488,1472
+Burst 1-32,Grid,2960,2960,0
+Burst 1-32,CRC32,2960,2960,0
+Burst 1-32,Prime27,2960,2960,0
+Burst 1-32,Complement,2960,2960,0
+Burst 1-32,Copy,2960,2960,0
+Burst 1-32,Hierarchy2,2960,2960,0
+Burst 1-32,Residue2,2960,2960,0
+Burst 1-32,Hierarchy8,2960,2960,0
+Burst 1-32,Residue8,2960,2960,0
+Burst 1-32,Hierarchy9,2960,2960,0
+Burst 1-32,Residue9,2960,2960,0
+Burst 1-32,Hierarchy12,2960,2960,0
+Burst 1-32,Residue12,2960,2960,0
+Random change,Parity,10000,5069,4931
+Random change,Grid,10000,10000,0
+Random change,CRC32,10000,10000,0
+Random change,Prime27,10000,10000,0
+Random change,Complement,10000,10000,0
+Random change,Copy,10000,10000,0
+Random change,Hierarchy2,10000,10000,0
+Random change,Residue2,10000,10000,0
+Random change,Hierarchy8,10000,10000,0
+Random change,Residue8,10000,10000,0
+Random change,Hierarchy9,10000,10000,0
+Random change,Residue9,10000,10000,0
+Random change,Hierarchy12,10000,10000,0
+Random change,Residue12,10000,10000,0
+CM step 2,Parity,1000,512,488
+CM step 2,Grid,1000,1000,0
+CM step 2,CRC32,1000,1000,0
+CM step 2,Prime27,1000,1000,0
+CM step 2,Complement,1000,1000,0
+CM step 2,Copy,1000,1000,0
+CM step 2,Hierarchy2,1000,0,1000
+CM step 2,Residue2,1000,0,1000
+CM step 2,Hierarchy8,1000,1000,0
+CM step 2,Residue8,1000,1000,0
+CM step 2,Hierarchy9,1000,1000,0
+CM step 2,Residue9,1000,1000,0
+CM step 2,Hierarchy12,1000,1000,0
+CM step 2,Residue12,1000,1000,0
+CM step 8,Parity,1000,528,472
+CM step 8,Grid,1000,1000,0
+CM step 8,CRC32,1000,1000,0
+CM step 8,Prime27,1000,1000,0
+CM step 8,Complement,1000,1000,0
+CM step 8,Copy,1000,1000,0
+CM step 8,Hierarchy2,1000,0,1000
+CM step 8,Residue2,1000,0,1000
+CM step 8,Hierarchy8,1000,0,1000
+CM step 8,Residue8,1000,0,1000
+CM step 8,Hierarchy9,1000,1000,0
+CM step 8,Residue9,1000,1000,0
+CM step 8,Hierarchy12,1000,1000,0
+CM step 8,Residue12,1000,1000,0
+Control step,Parity,1000,511,489
+Control step,Grid,1000,999,1
+Control step,CRC32,1000,1000,0
+Control step,Prime27,1000,0,1000
+Control step,Complement,1000,1000,0
+Control step,Copy,1000,1000,0
+Control step,Hierarchy2,1000,1000,0
+Control step,Residue2,1000,1000,0
+Control step,Hierarchy8,1000,1000,0
+Control step,Residue8,1000,1000,0
+Control step,Hierarchy9,1000,1000,0
+Control step,Residue9,1000,1000,0
+Control step,Hierarchy12,1000,1000,0
+Control step,Residue12,1000,1000,0

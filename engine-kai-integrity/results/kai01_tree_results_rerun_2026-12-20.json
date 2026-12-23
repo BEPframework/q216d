@@ -1,0 +1,104 @@
+{
+ "F_batch_equals_reference": true,
+ "vectors": {
+  "0": {
+   "root": "0ea351fcc64183664ea7dee1b266267aa12bde39dffd27c3551e1a85647ebfe2",
+   "depth": 0,
+   "levels": "Thruster",
+   "seconds": 0.0
+  },
+  "1": {
+   "root": "538c974235b13654e1cbe2fca4366ffd66fb2d1fe6d311e882f8d1b0487b5c89",
+   "depth": 0,
+   "levels": "Thruster",
+   "seconds": 0.0
+  },
+  "1023": {
+   "root": "63809ced59fc2b629d6c8d92bdd89bb0c02f3fe15ea38a5d83b0596884952a44",
+   "depth": 0,
+   "levels": "Thruster",
+   "seconds": 0.01
+  },
+  "1024": {
+   "root": "c80a57c2f20141792449c655f9febc1e6e8eabe0e47aaa7e31480aaacd69a51b",
+   "depth": 0,
+   "levels": "Thruster",
+   "seconds": 0.01
+  },
+  "1025": {
+   "root": "c77b9845aef3a2ab417b941b5bc67827a8debdc11171278de0bcf946802fc86a",
+   "depth": 1,
+   "levels": "Rocket",
+   "seconds": 0.01
+  },
+  "12288": {
+   "root": "57b08ba1e6f9ebb38377cdbe8b8c4eba81ae492f879b9157cbf70692853a66d5",
+   "depth": 1,
+   "levels": "Rocket",
+   "seconds": 0.02
+  },
+  "12289": {
+   "root": "2b0d5a8caaf699c9dda9d6f5d3cde64282cda8b629e438cc2a916bf11c3a35f7",
+   "depth": 2,
+   "levels": "Galaxy",
+   "seconds": 0.02
+  },
+  "147456": {
+   "root": "1117a552c4637b9a809ab92d6aec36a55b186803e64cdcb19701621436007cd3",
+   "depth": 2,
+   "levels": "Galaxy",
+   "seconds": 0.06
+  },
+  "147457": {
+   "root": "9648afa4ed66440cfb8c9f6ebec9c88c2b09088b34fd641e7edfff6fe5dd1c6a",
+   "depth": 3,
+   "levels": "Cluster",
+   "seconds": 0.07
+  }
+ },
+ "naive_tree_collision": {
+  "messages_differ": true,
+  "naive_roots_equal": true
+ },
+ "kai_tree_same_trick": {
+  "root_of_message": "7b4716fa2359cae4",
+  "root_of_its_digest_list": "e911ed19acd5c5d2",
+  "root_of_node_input": "8e7b307daae7bcb7",
+  "any_equal": false
+ },
+ "boundary_roots_distinct": {
+  "cases": 10,
+  "distinct_roots": 10
+ },
+ "tree_root_differs_from_plain_kai01": true,
+ "avalanche_60_flips": {
+  "mean_fraction_changed": 0.4961,
+  "min": 0.4219,
+  "max": 0.5547
+ },
+ "inclusion_proofs": {
+  "honest_verified": "6/6",
+  "tampered_accepted": "0/100",
+  "tamper_kinds": {
+   "chunk": 20,
+   "sibling": 20,
+   "index": 20,
+   "length": 20,
+   "wrong_chunk_index": 20
+  },
+  "proof_bytes_depth3": 736
+ },
+ "incremental_update": {
+  "matches_full_recompute": true,
+  "node_hashes_recomputed": 4,
+  "node_hashes_in_full_tree": 167
+ },
+ "speed_288KB_leaves": {
+  "one_at_a_time_s_(extrapolated)": 2.3,
+  "batched_1_core_s": 0.1,
+  "batched_2_processes_s": 0.1,
+  "same_digests": true,
+  "MB_per_s_batched_2proc": 3.222,
+  "cores": 2
+ }
+}

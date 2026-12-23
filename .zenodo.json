@@ -1,8 +1,8 @@
 {
-  "title": "Q216D: honesty rules for language models, and the formal core",
+  "title": "Q216D: architecture, honesty rules and formal core",
   "upload_type": "software",
-  "version": "0.1.0",
-  "description": "<p>First release of the Q216D research record. Contents: three training rules for faithful reasoning under misleading hints, tested on Qwen2.5-7B and OLMo-2 7B against published baselines; the simulated environment the rules came from, with a control showing that the effect comes from the rules and not from the Q216D mirror structure; the definition of Q216D; and Lean 4 proofs. Results against the design are included: the untuned Qwen2.5-7B was about 14 points more accurate than the trained method.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
+  "version": "0.2.0",
+  "description": "<p>Second release of the Q216D research record. It adds the fixed-point engine, tests of the architecture and a technical report, \"Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests\". The engine is reproducible, several of its properties are proved, and grouping by density helped detect synthetic faults planted along density boundaries. The mirror encoding gave no measured benefit, and no task was found on which the full engine beats a conventional method. It also contains the first release: three training rules for faithful reasoning under misleading hints, the simulated environment they came from, the definition of Q216D and Lean 4 proofs.</p><p>The cryptographic code is experimental and unreviewed. Do not use it to protect real data.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
   "creators": [
     {
       "name": "Quiroz, Nicolas Brian",
@@ -32,6 +32,12 @@
       "relation": "isSupplementTo",
       "scheme": "doi",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25575706",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-report"
     }
   ]
 }

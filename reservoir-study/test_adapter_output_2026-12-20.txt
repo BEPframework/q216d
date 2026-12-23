@@ -1,0 +1,12 @@
+seed 216 boost   0.0 phase 0    sigma 0.12: identical for 400 steps
+seed   7 boost   0.0 phase 3.25 sigma 0.12: identical for 400 steps
+seed  11 boost   0.0 phase 0    sigma 0   : identical for 400 steps
+seed 216 boost   0.4 phase 0    sigma 0.12: identical for 400 steps
+seed  99 boost   2.0 phase 1.5  sigma 0.03: identical for 400 steps
+seed   5 boost  20.0 phase 0    sigma 0.12: identical for 400 steps
+native fingerprint 81d011b7 ... 0c2aec (expected 81d011b7 ... 0c2aec)
+200 random matchings: reciprocal, centre kept, original excluded
+{'switching': False} flip events 422 VECTOR poles now 0
+{'restoration': False} flip events 710 VECTOR poles now 44
+{'switching': False, 'restoration': False} flip events 892 VECTOR poles now 0
+FAILURES: 0

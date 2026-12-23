@@ -1,0 +1,325 @@
+{
+ "config": {
+  "master_seed": 20261206,
+  "traces": 8,
+  "steps_per_trace": 600,
+  "trials_per_scenario": 2000,
+  "engine": "q216d_fixed v3",
+  "B_DN": 0.1630009536165744,
+  "B_UP": 0.11200095363892615
+ },
+ "honest": {
+  "B": {
+   "records": 4800,
+   "legitimate_rejected": 0,
+   "verify_us_p50": 42.124,
+   "verify_us_p99": 69.672
+  },
+  "Full B+P+D+H": {
+   "records": 4800,
+   "legitimate_rejected": 0,
+   "verify_us_p50": 86.073,
+   "verify_us_p99": 163.19
+  },
+  "engine": {
+   "pole_flips_per_frame": 1.2752083333333333,
+   "share_of_dimension_frames_below_theta": 0.30837456597222224,
+   "hamming_weight_plain_min_max": [
+    0,
+    72
+   ],
+   "hamming_weight_paired_min_max": [
+    108,
+    120
+   ]
+  },
+  "record_bytes": {
+   "B (plain state)": 617,
+   "B+CRC": 621,
+   "B+P": 629,
+   "B+H (explicit tag)": 649,
+   "Full": 661
+  }
+ },
+ "harmless_fault_share": {
+  "single bit": {
+   "B": 0.0395,
+   "B+CRC": 0.248,
+   "B+P": 0.0,
+   "B+D": 0.0395,
+   "B+H": 0.0395,
+   "B+P+D": 0.0,
+   "B+P+H": 0.0,
+   "B+D+H": 0.0395,
+   "Full B+P+D+H": 0.0
+  },
+  "burst": {
+   "B": 0.0005,
+   "B+CRC": 0.012,
+   "B+P": 0.0,
+   "B+D": 0.0005,
+   "B+H": 0.0005,
+   "B+P+D": 0.0,
+   "B+P+H": 0.0,
+   "B+D+H": 0.0005,
+   "Full B+P+D+H": 0.0
+  }
+ },
+ "adaptive_forger_frames_to_flip_one_pole": {
+  "trials": 1000,
+  "baseline_frames": 1,
+  "with_D_min": 1,
+  "with_D_median": 2,
+  "with_D_p90": 4,
+  "with_D_max": 5,
+  "share_done_in_one_frame": 0.44,
+  "early_flip_attempts": 1196,
+  "early_flip_attempts_refused": 1196,
+  "eventually_accepted": 1.0
+ },
+ "fork_trials": 300,
+ "crash_restart_key_nonce_reuse_of_2000": {
+  "resume from last persisted counter": 2000,
+  "new epoch on every restart": 0
+ },
+ "table": [
+  {
+   "group": "network, no key",
+   "scenario": "replay of an old record",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "reordered / skipped record",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "duplicate record",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "forged record, wrong key",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "one bit changed in transit",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "stale-epoch record after ratchet",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "cross-session or reflected record",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "verifier state rolled back, counter in trusted storage",
+   "accepted": {
+    "B": 0.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "network, no key",
+   "scenario": "verifier state rolled back, counter NOT trusted",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 1.0,
+    "B+P": 1.0,
+    "B+D": 1.0,
+    "B+H": 1.0,
+    "Full B+P+D+H": 1.0
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "one random stored state bit flips",
+   "accepted": {
+    "B": 0.9605,
+    "B+CRC": 0.0,
+    "B+P": 0.0745,
+    "B+D": 0.0,
+    "B+H": 0.9605,
+    "B+P+D": 0.0,
+    "B+P+H": 0.0745,
+    "B+D+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "2-8 random stored state bits flip",
+   "accepted": {
+    "B": 0.9995,
+    "B+CRC": 0.0,
+    "B+P": 0.0015,
+    "B+D": 0.0,
+    "B+H": 0.9995,
+    "B+P+D": 0.0,
+    "B+P+H": 0.0015,
+    "B+D+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "one dimension's stored pole inverts (both pair bits)",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 0.0,
+    "B+P": 1.0,
+    "B+D": 0.0,
+    "B+H": 1.0,
+    "B+P+D": 0.0,
+    "B+P+H": 1.0,
+    "B+D+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "one bit flips in a stored stability value",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 0.0,
+    "B+P": 1.0,
+    "B+D": 0.056,
+    "B+H": 1.0,
+    "B+P+D": 0.057,
+    "B+P+H": 1.0,
+    "B+D+H": 0.056,
+    "Full B+P+D+H": 0.057
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "computation fault: illegal flip, all codes recomputed",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 1.0,
+    "B+P": 1.0,
+    "B+D": 0.2915,
+    "B+H": 1.0,
+    "B+P+D": 0.2915,
+    "B+P+H": 1.0,
+    "B+D+H": 0.2915,
+    "Full B+P+D+H": 0.2915
+   }
+  },
+  {
+   "group": "fault inside the trusted boundary (record still authenticates)",
+   "scenario": "tag check skipped, verifier ingests garbage",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 0.0,
+    "B+P": 0.0,
+    "B+D": 0.0,
+    "B+H": 1.0,
+    "B+P+D": 0.0,
+    "B+P+H": 0.0,
+    "B+D+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "stolen key",
+   "scenario": "forger rewrites 1-5 poles in one frame",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 1.0,
+    "B+P": 1.0,
+    "B+D": 0.0,
+    "B+H": 1.0,
+    "B+P+D": 0.0,
+    "B+P+H": 1.0,
+    "B+D+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  },
+  {
+   "group": "cloned device (keys + state)",
+   "scenario": "clone's first record accepted",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 1.0,
+    "B+P": 1.0,
+    "B+D": 1.0,
+    "B+H": 1.0,
+    "Full B+P+D+H": 1.0
+   }
+  },
+  {
+   "group": "cloned device (keys + state)",
+   "scenario": "then the real device's next record is also accepted (two writers merge silently)",
+   "accepted": {
+    "B": 1.0,
+    "B+CRC": 1.0,
+    "B+P": 1.0,
+    "B+D": 0.0,
+    "B+H": 0.0,
+    "Full B+P+D+H": 0.0
+   }
+  }
+ ],
+ "runtime_s": 54.7
+}

@@ -1,0 +1,23 @@
+{
+ "single_bit": {
+  "1": {
+   "undetected": 0,
+   "undetected_by_block": {},
+   "secs": 43.3
+  },
+  "2": {
+   "undetected": 0,
+   "undetected_by_block": {},
+   "secs": 61.0
+  },
+  "24": {
+   "undetected": 0,
+   "undetected_by_block": {},
+   "secs": 417.8
+  }
+ },
+ "dual_inner_unchanged": 0,
+ "multibit_missed": 0,
+ "multibit_n": 20000,
+ "distinct": 5000
+}

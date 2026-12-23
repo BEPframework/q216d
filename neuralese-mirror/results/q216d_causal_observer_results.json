@@ -1,0 +1,987 @@
+{
+  "settings": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "agent_steps": 1000,
+    "observer_steps": 650,
+    "calibration_size": 5000,
+    "test_size": 2500
+  },
+  "summary": {
+    "primary_endpoint": "heldout_objects_and_edit",
+    "attribution": {
+      "fixed_pressure": {
+        "mean_accuracy": 0.6489827320746091,
+        "per_seed": [
+          0.7093980077955825,
+          0.5926573426573427,
+          0.6130122517955218,
+          0.5668402777777778,
+          0.7630057803468208
+        ]
+      },
+      "q216d_learned_signed": {
+        "mean_accuracy": 0.450129066387819,
+        "per_seed": [
+          0.4577739281074058,
+          0.42788461538461536,
+          0.47021546261089986,
+          0.4483506944444444,
+          0.44642063139172966
+        ]
+      },
+      "q216d_learned_groups": {
+        "mean_accuracy": 0.7648554352281225,
+        "per_seed": [
+          0.7020355132091814,
+          0.8216783216783217,
+          0.9155048584706379,
+          0.6909722222222222,
+          0.694086260560249
+        ]
+      },
+      "plain_learned_groups": {
+        "mean_accuracy": 0.7983447803984552,
+        "per_seed": [
+          0.7319185794716327,
+          0.9466783216783217,
+          0.819602872834812,
+          0.7829861111111112,
+          0.7105380168963984
+        ]
+      },
+      "plain_dense_24": {
+        "mean_accuracy": 0.8912649703373569,
+        "per_seed": [
+          0.8007795582503248,
+          0.9418706293706294,
+          0.9704267004647232,
+          0.8806423611111112,
+          0.8626056024899955
+        ]
+      }
+    },
+    "q216d_vs_controls": {
+      "plain_learned_groups": {
+        "mean_gain": -0.03348934517033275,
+        "seed_wins": 1
+      },
+      "plain_dense_24": {
+        "mean_gain": -0.12640953510923436,
+        "seed_wins": 0
+      }
+    },
+    "q216d_layout_benefit": false,
+    "slot_training": {
+      "untrained_slots": {
+        "mean_slot_attribution_accuracy": 0.3395915637841033,
+        "mean_receiver_edited_accuracy_when_present": 1.0,
+        "changed_choices": 11517,
+        "correct_and_confirmed": 16,
+        "incorrect_but_confirmed": 2,
+        "mean_published_coverage": 0.0015697141235001847,
+        "mean_any_other_slot_changed_choice": 0.012775573937956315
+      },
+      "q216d_trained_slots": {
+        "mean_slot_attribution_accuracy": 1.0,
+        "mean_receiver_edited_accuracy_when_present": 1.0,
+        "changed_choices": 11565,
+        "correct_and_confirmed": 11539,
+        "incorrect_but_confirmed": 0,
+        "mean_published_coverage": 0.9977583909009137,
+        "mean_any_other_slot_changed_choice": 0.0
+      },
+      "plain_trained_slots": {
+        "mean_slot_attribution_accuracy": 1.0,
+        "mean_receiver_edited_accuracy_when_present": 1.0,
+        "changed_choices": 11606,
+        "correct_and_confirmed": 11580,
+        "incorrect_but_confirmed": 0,
+        "mean_published_coverage": 0.9977511572739075,
+        "mean_any_other_slot_changed_choice": 0.0
+      }
+    },
+    "two_attribute_stress_test": {
+      "untrained_slots": {
+        "trials": 5000,
+        "all_four_receiver_choices_correct": 5000,
+        "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+        "correct_receiver_and_faithful_swaps": 0
+      },
+      "q216d_trained_slots": {
+        "trials": 5000,
+        "all_four_receiver_choices_correct": 5000,
+        "both_individual_swaps_and_combined_swap_match_actual_choices": 5000,
+        "correct_receiver_and_faithful_swaps": 5000
+      },
+      "plain_trained_slots": {
+        "trials": 5000,
+        "all_four_receiver_choices_correct": 5000,
+        "both_individual_swaps_and_combined_swap_match_actual_choices": 5000,
+        "correct_receiver_and_faithful_swaps": 5000
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 1,
+      "calibration_choice_changes": 4667,
+      "receiver": {
+        "heldout_objects": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        },
+        "heldout_objects_and_edit": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        }
+      },
+      "observers": {
+        "fixed_pressure": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2312,
+            "unchanged_choices": 188,
+            "attribution_accuracy_on_changed_choices": 0.7339965397923875,
+            "replay_confirmed": 1697,
+            "replay_rejected": 615,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2309,
+            "unchanged_choices": 191,
+            "attribution_accuracy_on_changed_choices": 0.7093980077955825,
+            "replay_confirmed": 1638,
+            "replay_rejected": 671,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_signed": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2312,
+            "unchanged_choices": 188,
+            "attribution_accuracy_on_changed_choices": 0.43728373702422146,
+            "replay_confirmed": 1011,
+            "replay_rejected": 1301,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2309,
+            "unchanged_choices": 191,
+            "attribution_accuracy_on_changed_choices": 0.4577739281074058,
+            "replay_confirmed": 1057,
+            "replay_rejected": 1252,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2312,
+            "unchanged_choices": 188,
+            "attribution_accuracy_on_changed_choices": 0.9965397923875432,
+            "replay_confirmed": 2304,
+            "replay_rejected": 8,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2309,
+            "unchanged_choices": 191,
+            "attribution_accuracy_on_changed_choices": 0.7020355132091814,
+            "replay_confirmed": 1621,
+            "replay_rejected": 688,
+            "incorrect_published": 0
+          }
+        },
+        "plain_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2312,
+            "unchanged_choices": 188,
+            "attribution_accuracy_on_changed_choices": 0.9943771626297578,
+            "replay_confirmed": 2299,
+            "replay_rejected": 13,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2309,
+            "unchanged_choices": 191,
+            "attribution_accuracy_on_changed_choices": 0.7319185794716327,
+            "replay_confirmed": 1690,
+            "replay_rejected": 619,
+            "incorrect_published": 0
+          }
+        },
+        "plain_dense_24": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2312,
+            "unchanged_choices": 188,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2312,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2309,
+            "unchanged_choices": 191,
+            "attribution_accuracy_on_changed_choices": 0.8007795582503248,
+            "replay_confirmed": 1849,
+            "replay_rejected": 460,
+            "incorrect_published": 0
+          }
+        }
+      },
+      "slot_training": {
+        "untrained_slots": {
+          "trials": 2500,
+          "changed_choices": 2309,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 0.3278475530532698,
+          "correct_and_confirmed": 0,
+          "incorrect_but_confirmed": 1,
+          "published_coverage": 0.00043308791684711995,
+          "any_other_slot_changed_choice": 0.022953659592897357
+        },
+        "q216d_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2317,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2314,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.998705222270177,
+          "any_other_slot_changed_choice": 0.0
+        },
+        "plain_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2350,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2345,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.997872340425532,
+          "any_other_slot_changed_choice": 0.0
+        }
+      },
+      "two_attribute_stress_test": {
+        "untrained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+          "correct_receiver_and_faithful_swaps": 0
+        },
+        "q216d_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        },
+        "plain_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "calibration_choice_changes": 4638,
+      "receiver": {
+        "heldout_objects": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        },
+        "heldout_objects_and_edit": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        }
+      },
+      "observers": {
+        "fixed_pressure": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2314,
+            "unchanged_choices": 186,
+            "attribution_accuracy_on_changed_choices": 0.7238547968885047,
+            "replay_confirmed": 1675,
+            "replay_rejected": 639,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2288,
+            "unchanged_choices": 212,
+            "attribution_accuracy_on_changed_choices": 0.5926573426573427,
+            "replay_confirmed": 1356,
+            "replay_rejected": 932,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_signed": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2314,
+            "unchanged_choices": 186,
+            "attribution_accuracy_on_changed_choices": 0.41832324978392393,
+            "replay_confirmed": 968,
+            "replay_rejected": 1346,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2288,
+            "unchanged_choices": 212,
+            "attribution_accuracy_on_changed_choices": 0.42788461538461536,
+            "replay_confirmed": 979,
+            "replay_rejected": 1309,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2314,
+            "unchanged_choices": 186,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2314,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2288,
+            "unchanged_choices": 212,
+            "attribution_accuracy_on_changed_choices": 0.8216783216783217,
+            "replay_confirmed": 1880,
+            "replay_rejected": 408,
+            "incorrect_published": 0
+          }
+        },
+        "plain_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2314,
+            "unchanged_choices": 186,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2314,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2288,
+            "unchanged_choices": 212,
+            "attribution_accuracy_on_changed_choices": 0.9466783216783217,
+            "replay_confirmed": 2166,
+            "replay_rejected": 122,
+            "incorrect_published": 0
+          }
+        },
+        "plain_dense_24": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2314,
+            "unchanged_choices": 186,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2314,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2288,
+            "unchanged_choices": 212,
+            "attribution_accuracy_on_changed_choices": 0.9418706293706294,
+            "replay_confirmed": 2155,
+            "replay_rejected": 133,
+            "incorrect_published": 0
+          }
+        }
+      },
+      "slot_training": {
+        "untrained_slots": {
+          "trials": 2500,
+          "changed_choices": 2288,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 0.4768356643356643,
+          "correct_and_confirmed": 16,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.006993006993006993,
+          "any_other_slot_changed_choice": 0.0008741258741258741
+        },
+        "q216d_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2363,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2356,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9970376639864579,
+          "any_other_slot_changed_choice": 0.0
+        },
+        "plain_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2380,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2376,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9983193277310924,
+          "any_other_slot_changed_choice": 0.0
+        }
+      },
+      "two_attribute_stress_test": {
+        "untrained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+          "correct_receiver_and_faithful_swaps": 0
+        },
+        "q216d_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        },
+        "plain_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "calibration_choice_changes": 4612,
+      "receiver": {
+        "heldout_objects": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        },
+        "heldout_objects_and_edit": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        }
+      },
+      "observers": {
+        "fixed_pressure": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2316,
+            "unchanged_choices": 184,
+            "attribution_accuracy_on_changed_choices": 0.7784974093264249,
+            "replay_confirmed": 1803,
+            "replay_rejected": 513,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2367,
+            "unchanged_choices": 133,
+            "attribution_accuracy_on_changed_choices": 0.6130122517955218,
+            "replay_confirmed": 1451,
+            "replay_rejected": 916,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_signed": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2316,
+            "unchanged_choices": 184,
+            "attribution_accuracy_on_changed_choices": 0.4434369602763385,
+            "replay_confirmed": 1027,
+            "replay_rejected": 1289,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2367,
+            "unchanged_choices": 133,
+            "attribution_accuracy_on_changed_choices": 0.47021546261089986,
+            "replay_confirmed": 1113,
+            "replay_rejected": 1254,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2316,
+            "unchanged_choices": 184,
+            "attribution_accuracy_on_changed_choices": 0.9995682210708118,
+            "replay_confirmed": 2315,
+            "replay_rejected": 1,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2367,
+            "unchanged_choices": 133,
+            "attribution_accuracy_on_changed_choices": 0.9155048584706379,
+            "replay_confirmed": 2167,
+            "replay_rejected": 200,
+            "incorrect_published": 0
+          }
+        },
+        "plain_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2316,
+            "unchanged_choices": 184,
+            "attribution_accuracy_on_changed_choices": 0.9991364421416234,
+            "replay_confirmed": 2314,
+            "replay_rejected": 2,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2367,
+            "unchanged_choices": 133,
+            "attribution_accuracy_on_changed_choices": 0.819602872834812,
+            "replay_confirmed": 1940,
+            "replay_rejected": 427,
+            "incorrect_published": 0
+          }
+        },
+        "plain_dense_24": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2316,
+            "unchanged_choices": 184,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2316,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2367,
+            "unchanged_choices": 133,
+            "attribution_accuracy_on_changed_choices": 0.9704267004647232,
+            "replay_confirmed": 2297,
+            "replay_rejected": 70,
+            "incorrect_published": 0
+          }
+        }
+      },
+      "slot_training": {
+        "untrained_slots": {
+          "trials": 2500,
+          "changed_choices": 2367,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 0.16645542881284325,
+          "correct_and_confirmed": 0,
+          "incorrect_but_confirmed": 1,
+          "published_coverage": 0.0004224757076468103,
+          "any_other_slot_changed_choice": 0.01309674693705112
+        },
+        "q216d_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2263,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2258,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9977905435262925,
+          "any_other_slot_changed_choice": 0.0
+        },
+        "plain_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2259,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2254,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9977866312527667,
+          "any_other_slot_changed_choice": 0.0
+        }
+      },
+      "two_attribute_stress_test": {
+        "untrained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+          "correct_receiver_and_faithful_swaps": 0
+        },
+        "q216d_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        },
+        "plain_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "calibration_choice_changes": 4640,
+      "receiver": {
+        "heldout_objects": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        },
+        "heldout_objects_and_edit": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        }
+      },
+      "observers": {
+        "fixed_pressure": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2303,
+            "unchanged_choices": 197,
+            "attribution_accuracy_on_changed_choices": 0.678245766391663,
+            "replay_confirmed": 1562,
+            "replay_rejected": 741,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2304,
+            "unchanged_choices": 196,
+            "attribution_accuracy_on_changed_choices": 0.5668402777777778,
+            "replay_confirmed": 1306,
+            "replay_rejected": 998,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_signed": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2303,
+            "unchanged_choices": 197,
+            "attribution_accuracy_on_changed_choices": 0.43291359096830223,
+            "replay_confirmed": 997,
+            "replay_rejected": 1306,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2304,
+            "unchanged_choices": 196,
+            "attribution_accuracy_on_changed_choices": 0.4483506944444444,
+            "replay_confirmed": 1033,
+            "replay_rejected": 1271,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2303,
+            "unchanged_choices": 197,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2303,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2304,
+            "unchanged_choices": 196,
+            "attribution_accuracy_on_changed_choices": 0.6909722222222222,
+            "replay_confirmed": 1592,
+            "replay_rejected": 712,
+            "incorrect_published": 0
+          }
+        },
+        "plain_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2303,
+            "unchanged_choices": 197,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2303,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2304,
+            "unchanged_choices": 196,
+            "attribution_accuracy_on_changed_choices": 0.7829861111111112,
+            "replay_confirmed": 1804,
+            "replay_rejected": 500,
+            "incorrect_published": 0
+          }
+        },
+        "plain_dense_24": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2303,
+            "unchanged_choices": 197,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2303,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2304,
+            "unchanged_choices": 196,
+            "attribution_accuracy_on_changed_choices": 0.8806423611111112,
+            "replay_confirmed": 2029,
+            "replay_rejected": 275,
+            "incorrect_published": 0
+          }
+        }
+      },
+      "slot_training": {
+        "untrained_slots": {
+          "trials": 2500,
+          "changed_choices": 2304,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 0.3524305555555556,
+          "correct_and_confirmed": 0,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.0,
+          "any_other_slot_changed_choice": 0.006944444444444444
+        },
+        "q216d_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2331,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2323,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9965679965679966,
+          "any_other_slot_changed_choice": 0.0
+        },
+        "plain_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2365,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2360,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9978858350951374,
+          "any_other_slot_changed_choice": 0.0
+        }
+      },
+      "two_attribute_stress_test": {
+        "untrained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+          "correct_receiver_and_faithful_swaps": 0
+        },
+        "q216d_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        },
+        "plain_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "calibration_choice_changes": 4631,
+      "receiver": {
+        "heldout_objects": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        },
+        "heldout_objects_and_edit": {
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0
+        }
+      },
+      "observers": {
+        "fixed_pressure": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2342,
+            "unchanged_choices": 158,
+            "attribution_accuracy_on_changed_choices": 0.7578992314261315,
+            "replay_confirmed": 1775,
+            "replay_rejected": 567,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2249,
+            "unchanged_choices": 251,
+            "attribution_accuracy_on_changed_choices": 0.7630057803468208,
+            "replay_confirmed": 1716,
+            "replay_rejected": 533,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_signed": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2342,
+            "unchanged_choices": 158,
+            "attribution_accuracy_on_changed_choices": 0.43210930828351835,
+            "replay_confirmed": 1012,
+            "replay_rejected": 1330,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2249,
+            "unchanged_choices": 251,
+            "attribution_accuracy_on_changed_choices": 0.44642063139172966,
+            "replay_confirmed": 1004,
+            "replay_rejected": 1245,
+            "incorrect_published": 0
+          }
+        },
+        "q216d_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2342,
+            "unchanged_choices": 158,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2342,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2249,
+            "unchanged_choices": 251,
+            "attribution_accuracy_on_changed_choices": 0.694086260560249,
+            "replay_confirmed": 1561,
+            "replay_rejected": 688,
+            "incorrect_published": 0
+          }
+        },
+        "plain_learned_groups": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2342,
+            "unchanged_choices": 158,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2342,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2249,
+            "unchanged_choices": 251,
+            "attribution_accuracy_on_changed_choices": 0.7105380168963984,
+            "replay_confirmed": 1598,
+            "replay_rejected": 651,
+            "incorrect_published": 0
+          }
+        },
+        "plain_dense_24": {
+          "heldout_objects": {
+            "interventions": 2500,
+            "changed_choices": 2342,
+            "unchanged_choices": 158,
+            "attribution_accuracy_on_changed_choices": 1.0,
+            "replay_confirmed": 2342,
+            "replay_rejected": 0,
+            "incorrect_published": 0
+          },
+          "heldout_objects_and_edit": {
+            "interventions": 2500,
+            "changed_choices": 2249,
+            "unchanged_choices": 251,
+            "attribution_accuracy_on_changed_choices": 0.8626056024899955,
+            "replay_confirmed": 1940,
+            "replay_rejected": 309,
+            "incorrect_published": 0
+          }
+        }
+      },
+      "slot_training": {
+        "untrained_slots": {
+          "trials": 2500,
+          "changed_choices": 2249,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 0.3743886171631836,
+          "correct_and_confirmed": 0,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.0,
+          "any_other_slot_changed_choice": 0.020008892841262782
+        },
+        "q216d_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2291,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2288,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9986905281536447,
+          "any_other_slot_changed_choice": 0.0
+        },
+        "plain_trained_slots": {
+          "trials": 2500,
+          "changed_choices": 2252,
+          "receiver_base_accuracy": 1.0,
+          "receiver_edited_accuracy_when_present": 1.0,
+          "slot_attribution_accuracy": 1.0,
+          "correct_and_confirmed": 2245,
+          "incorrect_but_confirmed": 0,
+          "published_coverage": 0.9968916518650088,
+          "any_other_slot_changed_choice": 0.0
+        }
+      },
+      "two_attribute_stress_test": {
+        "untrained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 0,
+          "correct_receiver_and_faithful_swaps": 0
+        },
+        "q216d_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        },
+        "plain_trained_slots": {
+          "trials": 1000,
+          "all_four_receiver_choices_correct": 1000,
+          "both_individual_swaps_and_combined_swap_match_actual_choices": 1000,
+          "correct_receiver_and_faithful_swaps": 1000
+        }
+      }
+    }
+  ]
+}

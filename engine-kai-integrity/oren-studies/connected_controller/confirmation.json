@@ -1,0 +1,187 @@
+{
+  "clean": {
+    "EMA_plus_duplicate": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    "combined": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    "mirror_only": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    "mirror_plus_duplicate": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    "shuffled_plus_duplicate": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ]
+  },
+  "sensor_ramp": {
+    "EMA_plus_duplicate": [
+      64,
+      0,
+      64,
+      62,
+      0.43
+    ],
+    "combined": [
+      64,
+      0,
+      64,
+      62,
+      0.43
+    ],
+    "mirror_only": [
+      63,
+      0,
+      63,
+      5,
+      1.36
+    ],
+    "mirror_plus_duplicate": [
+      63,
+      0,
+      63,
+      5,
+      1.36
+    ],
+    "shuffled_plus_duplicate": [
+      64,
+      0,
+      64,
+      7,
+      1.32
+    ]
+  },
+  "sensor_stuck": {
+    "EMA_plus_duplicate": [
+      64,
+      0,
+      64,
+      55,
+      0.28
+    ],
+    "combined": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ],
+    "mirror_only": [
+      64,
+      0,
+      64,
+      28,
+      1.09
+    ],
+    "mirror_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ],
+    "shuffled_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ]
+  },
+  "power_fade": {
+    "EMA_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.66
+    ],
+    "combined": [
+      64,
+      0,
+      64,
+      64,
+      0.66
+    ],
+    "mirror_only": [
+      64,
+      0,
+      64,
+      16,
+      1.12
+    ],
+    "mirror_plus_duplicate": [
+      64,
+      0,
+      64,
+      16,
+      1.12
+    ],
+    "shuffled_plus_duplicate": [
+      64,
+      0,
+      64,
+      19,
+      1.11
+    ]
+  },
+  "command_drift": {
+    "EMA_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ],
+    "combined": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ],
+    "mirror_only": [
+      0,
+      0,
+      0,
+      0,
+      null
+    ],
+    "mirror_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ],
+    "shuffled_plus_duplicate": [
+      64,
+      0,
+      64,
+      64,
+      0.0
+    ]
+  }
+}

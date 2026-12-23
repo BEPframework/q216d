@@ -1,0 +1,43 @@
+{
+  "fault_trials": 24222,
+  "hurwitz_counts": {
+    "1": 0,
+    "2": 0,
+    "3": 8,
+    "4": 6,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 12,
+    "9": 0,
+    "10": 0,
+    "11": 24,
+    "12": 8,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 6
+  },
+  "B": 11375,
+  "B8": 280292348632307112216949462890625,
+  "B9": 3188325465692493401467800140380859375,
+  "domain_size": 324518553658426726783156020576256,
+  "snapshot": {
+    "fresh": 1000,
+    "replay": 1000,
+    "guarded_replay": 0,
+    "guarded_fresh": 1000,
+    "wrong_state": 0,
+    "restored_old_counter": 1000,
+    "modified": 0
+  },
+  "direct_aad": {
+    "fresh": 1000,
+    "replay": 1000,
+    "guarded_replay": 0,
+    "guarded_fresh": 1000,
+    "wrong_state": 0,
+    "restored_old_counter": 1000,
+    "modified": 0
+  }
+}

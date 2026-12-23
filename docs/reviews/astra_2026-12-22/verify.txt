@@ -1,0 +1,100 @@
+ok   NARMA-10 full: 0.7174 (report 0.717)
+ok   NARMA-10 fully_disconnected: 1.0454 (report 1.045)
+ok   NARMA-10 direct_input: 0.9515 (report 0.952)
+ok   NARMA-10 substitute: 0.9559 (report 0.956)
+ok   NARMA-10 esn360: 0.146 (report 0.146)
+ok   NARMA-10 shuffled: 0.7172 (report 0.717)
+ok   NARMA-10 switch_off: 0.7109 (report 0.711)
+ok   NARMA-10 restore_off: 0.7379 (report 0.738)
+ok   NARMA-10 both_off: 0.7069 (report 0.707)
+ok   NARMA-10 shared: 0.6992 (report 0.699)
+ok   NARMA-10 seeds: 40 (report 40)
+ok   scalar reset: 0.6998 (report 0.7)
+ok   finding 1: True (report True)
+ok   finding 2: False (report False)
+ok   pulse mirror: 54.596 (report 54.6)
+ok   pulse fixed: 53.619 (report 53.62)
+ok   pulse shuffled: 54.108 (report 54.11)
+ok   pulse reset: 52.795 (report 52.8)
+ok   pulse rule passed: False (report False)
+ok   restoration both on: 0.8651 (report 0.865)
+ok   restoration switch off: 0.8762 (report 0.876)
+ok   restoration restore off: 0.3343 (report 0.334)
+ok   restoration both off: 0.3111 (report 0.311)
+ok   restoration raised range (switching on): 192 (report 192)
+ok   restoration raised range (switching off): 192 (report 192)
+ok   switching raised range: 90 (report 90)
+ok   comm acc q216d_dim5: 0.951 (report 0.951)
+ok   comm readable q216d_dim5: 0.5633 (report 0.563)
+ok   comm acc plain_24: 0.9567 (report 0.957)
+ok   comm readable plain_24: 0.6512 (report 0.651)
+ok   comm acc grouped_24: 0.821 (report 0.821)
+ok   comm readable grouped_24: 0.5181 (report 0.518)
+ok   observer q216d_learned_groups: 0.7649 (report 0.765)
+ok   observer plain_learned_groups: 0.7983 (report 0.798)
+ok   observer plain_dense_24: 0.8913 (report 0.891)
+ok   slots q216d_trained_slots: 1.0 (report 1.0)
+ok   slots plain_trained_slots: 1.0 (report 1.0)
+ok   storage R2 middle: 0.9965 (report 0.9965)
+ok   storage R2 late: 0.99292 (report 0.9929)
+ok   dim 5 wins middle correct: 1 (report 1)
+ok   dim 5 wins middle first_digit: 0 (report 0)
+ok   dim 5 wins late correct: 0 (report 0)
+ok   dim 5 wins late first_digit: 1 (report 1)
+ok   attractor readable none: 0.4818 (report 0.482)
+ok   attractor readable lorenz: 0.4431 (report 0.443)
+ok   attractor warning none: 0.6495 (report 0.65)
+ok   attractor warning lorenz: 0.6621 (report 0.662)
+     gate arms: ['instant_mean', 'plain_ema', 'pressure_gated_ema', 'mirror_gated_ema', 'mirror_gated_damped', 'mirror_temporal_ema']
+ok   gate instant: 50.14 (report 50.1)
+ok   gate ema: 6.58 (report 6.6)
+ok   gate mirror: 1.38 (report 1.4)
+ok   gate mirror genuine: 17.64 (report 17.6)
+ok   gate ema genuine: 17.49 (report 17.5)
+ok   gate mirror shared error: 82.36 (report 82.4)
+ok   monitor F2_density_swap q216d_groups: 0.9861 (report 0.986)
+ok   monitor F2_density_swap global: 0.9091 (report 0.909)
+ok   monitor F2_density_swap coordinate: 0.9163 (report 0.916)
+ok   monitor F2_density_swap random_groups_best: 0.8665 (report 0.867)
+ok   monitor F2_density_swap q216d_localization: 0.9984 (report 0.998)
+ok   monitor F3_group_scramble q216d_localization: 0.9421 (report 0.942)
+ok   monitor F3_group_scramble global: 0.4156 (report 0.416)
+ok   monitor F3_group_scramble random_groups_best: 0.5274 (report 0.527)
+ok   monitor F3_group_scramble q216d_groups: 0.8166 (report 0.817)
+ok   monitor F3_group_scramble coordinate: 0.6373 (report 0.637)
+ok   monitor F5_scattered q216d_groups: 0.848 (report 0.848)
+ok   monitor F5_scattered coordinate: 0.9147 (report 0.915)
+ok   monitor F7_common_mode q216d_groups: 0.0048 (report 0.005)
+ok   single-bit misses: 0 (report 0)
+ok   strand random_lane: (1034, 416, 416) (report (1034, 416, 416))
+ok   strand matched_one: (930, 822, 822) (report (930, 822, 822))
+ok   strand matched_both: (1066, 0, 0) (report (1066, 0, 0))
+ok   strand shared_rng: (1200, 0, 0) (report (1200, 0, 0))
+ok   strand false alarms: 0 (report 0)
+ok   signal calls: (259200, 180491, 2560) (report (259200, 180491, 2560))
+ok   codes: 81 (report 81)
+     g=40 Q216D ring 0.442 960
+     g=40 Q216D ring no switching 0.397 960
+     g=40 reset ring, phase readout .25 0.446 960
+     g=40 reset ring, phase readout .5 0.446 960
+     g=40 reset ring, plain readout 0.446 960
+     g=40 Q216D ring+mirror 0.367 960
+     g=40 reset ring+mirror 0.367 960
+     g=40 linear ring+mirror 0.399 960
+     g=40 Q216D ring+rand 0.355 960
+     g=40 reset ring+rand 0.353 960
+     g=40 linear ring+rand 0.386 960
+     g=40 ring 0.442 480
+     g=40 mirror pairs 0.756 480
+     g=40 random pairs 0.758 480
+     g=40 ring+mirror 0.367 480
+     g=40 ring+random 0.355 480
+     g=40 ring, observer-gated 0.364 480
+     g=40 ring, wrong-observer gate 0.432 480
+     g=40 ring, no switching 0.397 480
+     g=40 ring, no restoration 0.462 480
+     g=40 ring, shuffled lanes 0.436 480
+     g=40 plain reset ring 0.446 480
+     g=40 linear units ring 0.469 480
+
+checked 74 figures. DIFFERENCES: none

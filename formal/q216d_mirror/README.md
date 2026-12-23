@@ -29,5 +29,5 @@ Build: install Lean 4.24.0, then `lake build`. Validation: `python validate.py p
 
 ## Running the checks in this repository
 
-- **The Lean build needs nothing else.** `check_certificates.py` runs on its own. The other Python check scripts also need the engine, `q216d_fixed.py`, which is not in this release and will come with a later one (SHA-256 `b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b`). Their saved outputs are included here.
+- **The Lean build needs nothing else.** `check_certificates.py` runs on its own. The other Python check scripts also need the engine, `q216d_fixed.py`, now in `../../reservoir-study/q216d_fixed.py` (SHA-256 `b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b`). Their saved outputs are included here.
 - **Build status for this release:** an independent rebuild on 21 December with Lean 4.24.0 passed all seven modules ("Build completed successfully (15 jobs)."). The full output, including the axioms each theorem depends on, is in `lake_build_2026-12-21.txt`. A passing build checks the Lean statements only. It does not verify the Python engine, the independence assumptions or the written proofs.

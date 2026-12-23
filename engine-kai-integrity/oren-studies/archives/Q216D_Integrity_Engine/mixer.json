@@ -1,0 +1,74 @@
+{
+  "counts": {
+    "clean": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 0,
+      "weighted": 0,
+      "norm": 0,
+      "repeat": 0,
+      "signed": 0
+    },
+    "phase": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 2000,
+      "weighted": 2000,
+      "norm": 0,
+      "repeat": 2000,
+      "signed": 2000
+    },
+    "shared_phase": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 2000,
+      "weighted": 0,
+      "norm": 0,
+      "repeat": 0,
+      "signed": 0
+    },
+    "total_only": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 2000,
+      "weighted": 2000,
+      "norm": 0,
+      "repeat": 2000,
+      "signed": 2000
+    },
+    "sign": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 2000,
+      "weighted": 2000,
+      "norm": 0,
+      "repeat": 2000,
+      "signed": 2000
+    },
+    "swap": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 0,
+      "weighted": 2000,
+      "norm": 2000,
+      "repeat": 2000,
+      "signed": 0
+    },
+    "opposite": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 0,
+      "weighted": 2000,
+      "norm": 2000,
+      "repeat": 2000,
+      "signed": 0
+    },
+    "balanced_three": {
+      "attempts": 2000,
+      "total_changed_above_tolerance": 0,
+      "weighted": 0,
+      "norm": 2000,
+      "repeat": 2000,
+      "signed": 0
+    }
+  },
+  "median_us": {
+    "weighted": 38.2,
+    "norm": 21.7,
+    "repeat": 14.0,
+    "signed": 6.3
+  }
+}

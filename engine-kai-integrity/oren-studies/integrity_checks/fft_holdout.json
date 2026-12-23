@@ -1,0 +1,136 @@
+[
+  {
+    "n": 4096,
+    "seed": 781,
+    "per_case": 160,
+    "counts": {
+      "clean": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 0,
+        "manual": 0,
+        "hybrid": 0,
+        "repeat": 0,
+        "second_weight": 0
+      },
+      "single": {
+        "sum_energy": 160,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 13,
+        "manual": 13,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "swap": {
+        "sum_energy": 0,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 22,
+        "manual": 22,
+        "hybrid": 22,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "three_bin": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 28,
+        "manual": 28,
+        "hybrid": 28,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "dense": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 160,
+        "manual": 160,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "persistent_bin_13": {
+        "sum_energy": 160,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 10,
+        "manual": 10,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      }
+    }
+  },
+  {
+    "n": 65536,
+    "seed": 782,
+    "per_case": 160,
+    "counts": {
+      "clean": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 0,
+        "manual": 0,
+        "hybrid": 0,
+        "repeat": 0,
+        "second_weight": 0
+      },
+      "single": {
+        "sum_energy": 160,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 7,
+        "manual": 7,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "swap": {
+        "sum_energy": 0,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 16,
+        "manual": 16,
+        "hybrid": 16,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "three_bin": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 26,
+        "manual": 26,
+        "hybrid": 26,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "dense": {
+        "sum_energy": 0,
+        "weighted": 0,
+        "weighted_energy": 0,
+        "paired": 160,
+        "manual": 160,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      },
+      "persistent_bin_13": {
+        "sum_energy": 160,
+        "weighted": 160,
+        "weighted_energy": 160,
+        "paired": 10,
+        "manual": 10,
+        "hybrid": 160,
+        "repeat": 160,
+        "second_weight": 160
+      }
+    }
+  }
+]

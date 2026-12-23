@@ -1,0 +1,322 @@
+{
+  "numpy": "2.4.4",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "runs": [
+    {
+      "size": 108,
+      "seed": 31415,
+      "attempts_per_row": 300,
+      "counts": {
+        "clean": {
+          "linear": 0,
+          "square": 0,
+          "local9": 0,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 0,
+          "rowcol": 0,
+          "fresh_binary": 0,
+          "fresh_integer": 0
+        },
+        "cell": {
+          "linear": 300,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 226,
+          "fresh_integer": 300
+        },
+        "mirrored_pair": {
+          "linear": 300,
+          "square": 300,
+          "local9": 268,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 216,
+          "fresh_integer": 300
+        },
+        "across_blocks": {
+          "linear": 300,
+          "square": 300,
+          "local9": 0,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 215,
+          "fresh_integer": 300
+        },
+        "rectangle": {
+          "linear": 300,
+          "square": 300,
+          "local9": 268,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 0,
+          "fresh_binary": 221,
+          "fresh_integer": 300
+        },
+        "second_difference": {
+          "linear": 0,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 282,
+          "fresh_integer": 300
+        },
+        "third_difference": {
+          "linear": 0,
+          "square": 0,
+          "local9": 100,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 289,
+          "fresh_integer": 300
+        },
+        "mirror_cancel": {
+          "linear": 300,
+          "square": 300,
+          "local9": 300,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 298,
+          "fresh_integer": 300
+        },
+        "dense_row": {
+          "linear": 299,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 300,
+          "fresh_integer": 300
+        }
+      },
+      "time_us_p25_median_p75": {
+        "linear": [
+          46.7,
+          48.8,
+          89.225
+        ],
+        "square": [
+          46.675000000000004,
+          48.05,
+          88.125
+        ],
+        "local9": [
+          46.8,
+          47.9,
+          88.6
+        ],
+        "mirror": [
+          46.675000000000004,
+          48.25,
+          88.325
+        ],
+        "same_space": [
+          46.6,
+          48.1,
+          88.525
+        ],
+        "fixed_random": [
+          46.6,
+          47.7,
+          88.375
+        ],
+        "rowcol": [
+          54.9,
+          57.75,
+          103.225
+        ],
+        "fresh_binary": [
+          57.675000000000004,
+          63.6,
+          112.675
+        ],
+        "fresh_integer": [
+          58.075,
+          70.80000000000001,
+          111.8
+        ],
+        "repeat": [
+          695.825,
+          745.5999999999999,
+          1325.75
+        ]
+      }
+    },
+    {
+      "size": 216,
+      "seed": 27182,
+      "attempts_per_row": 300,
+      "counts": {
+        "clean": {
+          "linear": 0,
+          "square": 0,
+          "local9": 0,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 0,
+          "rowcol": 0,
+          "fresh_binary": 0,
+          "fresh_integer": 0
+        },
+        "cell": {
+          "linear": 300,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 226,
+          "fresh_integer": 300
+        },
+        "mirrored_pair": {
+          "linear": 300,
+          "square": 300,
+          "local9": 270,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 223,
+          "fresh_integer": 300
+        },
+        "across_blocks": {
+          "linear": 300,
+          "square": 300,
+          "local9": 0,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 231,
+          "fresh_integer": 300
+        },
+        "rectangle": {
+          "linear": 300,
+          "square": 300,
+          "local9": 270,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 0,
+          "fresh_binary": 230,
+          "fresh_integer": 300
+        },
+        "second_difference": {
+          "linear": 0,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 281,
+          "fresh_integer": 300
+        },
+        "third_difference": {
+          "linear": 0,
+          "square": 0,
+          "local9": 92,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 278,
+          "fresh_integer": 300
+        },
+        "mirror_cancel": {
+          "linear": 300,
+          "square": 300,
+          "local9": 300,
+          "mirror": 0,
+          "same_space": 0,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 299,
+          "fresh_integer": 300
+        },
+        "dense_row": {
+          "linear": 300,
+          "square": 300,
+          "local9": 300,
+          "mirror": 300,
+          "same_space": 300,
+          "fixed_random": 300,
+          "rowcol": 300,
+          "fresh_binary": 300,
+          "fresh_integer": 300
+        }
+      },
+      "time_us_p25_median_p75": {
+        "linear": [
+          115.8,
+          119.05,
+          124.05000000000001
+        ],
+        "square": [
+          116.0,
+          118.5,
+          122.625
+        ],
+        "local9": [
+          116.175,
+          118.6,
+          123.725
+        ],
+        "mirror": [
+          116.0,
+          118.9,
+          124.14999999999999
+        ],
+        "same_space": [
+          115.975,
+          119.05,
+          124.6
+        ],
+        "fixed_random": [
+          115.775,
+          118.65,
+          122.8
+        ],
+        "rowcol": [
+          120.7,
+          123.3,
+          129.27499999999998
+        ],
+        "fresh_binary": [
+          125.375,
+          131.25,
+          141.925
+        ],
+        "fresh_integer": [
+          125.475,
+          134.25,
+          148.32500000000002
+        ],
+        "repeat": [
+          4038.85,
+          4169.1,
+          4306.825
+        ]
+      }
+    }
+  ]
+}

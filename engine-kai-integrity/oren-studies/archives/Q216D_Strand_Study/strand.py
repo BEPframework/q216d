@@ -1,0 +1,119 @@
+"""Default engine v3 only. Standalone inverse transition checker and paired study."""
+import copy, random, statistics, time, json, collections, hashlib
+from pathlib import Path
+import q216d_fixed as Q
+U=2**32
+def fix(n,d=100):return (n*U+d//2)//d
+def mul(a,b):return (a*b+U//2)//U
+T,LO,REST=map(fix,[22,2,55])
+CAP=fix(55,1000)
+def stream(start):
+    # Index directly from a trusted pre-step counter, separate from the engine object.
+    i=0
+    while True:
+        i+=1
+        z=(start+i*11400714819323198485)%2**64
+        z=((z^(z//2**30))*13787848793156543929)%2**64
+        z=((z^(z//2**27))*10723151780598845931)%2**64
+        yield (z^(z//2**31))//U
+def snap(t):
+    return tuple(tuple((d.trit(),d.stab) for d in row.dims) for row in t.densities)
+idx=(0,1,2,3,5,6,7,8)
+def check(old,new,seed,mode):
+    draws=stream(seed)
+    for a,b in zip(old,new):
+        pressures=[0,0]
+        intervals={}
+        for j in idx:
+            pole,s=a[j];p,v=b[j]
+            pressures[pole]+=(s-T)//8
+            noise=mul(mul(next(draws)-U//2,fix(12)),fix(18,10))
+            base=s+noise+mul(mul(fix(40),s-mul(s,s)),fix(4))
+            raw=v-REST if p!=pole else v
+            if not LO<=raw<=U:return False
+            if raw<T:
+                threshold=mul(fix(7),((T-raw)*U+T//2)//T)
+                if (next(draws)<threshold)!=(p!=pole):return False
+            elif p!=pole:return False
+            # Infer an interval for the unobserved drain, including both clamp boundaries.
+            lower=0 if raw==U else max(0,base-raw)
+            upper=CAP if raw==LO else min(CAP,base-raw)
+            if lower>upper:return False
+            if mode=='base':continue
+            if mode=='mirror':
+                key=min(j,8-j)
+                if j>4 and a[8-j][0]==pole:continue
+            else:
+                key=8-j if pole else j
+                if mode=='alias' and key==2:key=1
+            if key in intervals:
+                l,h=intervals[key];lower=max(l,lower);upper=min(h,upper)
+                if lower>upper:return False
+            intervals[key]=(lower,upper)
+        x,y=pressures
+        obs=a[4][0]
+        if x>fix(20)>y:obs=0
+        elif y>fix(20)>x:obs=1
+        elif max(x,y)<fix(7):obs=2
+        if b[4]!=(obs,(sum(b[j][1] for j in idx)+4)//8):return False
+    return True
+def perturb(t,lanes):
+    for k,j in lanes:
+        d=t.densities[k].dims[j]
+        def changed(ts,d=d):
+            Q.Dimension.compute(d,ts)
+            d.sig+=fix(1,1000)
+            return d.sig
+        d.compute=changed
+def main():
+    rng=random.Random(73139)
+    stats=collections.defaultdict(collections.Counter)
+    timings=collections.defaultdict(list)
+    modes=['base','mirror','group','alias']
+    def trial(label,out,seed,expected):
+        r=stats[label];r['attempts']+=1
+        if out==clean and label!='clean':return
+        r['eligible']+=1
+        flags={}
+        for mode in modes:
+            start=time.perf_counter_ns()
+            flags[mode]=not check(prev,out,seed,mode)
+            if label=='clean':timings[mode].append(time.perf_counter_ns()-start)
+            r[mode]+=flags[mode]
+        assert flags['mirror']==flags['group']
+        r['repeat']+=out!=expected
+    for s in range(8):
+        t=Q.Thruster(1900+s)
+        for _ in range(150):
+            prev=snap(t);startseed=t.rng.s
+            # Independent deep copies only for creating paired inputs. Excluded from timed update.
+            rep,noise,wrong,small=[copy.deepcopy(t) for _ in range(4)]
+            for row in noise.densities:
+                for dim in row.dims:dim.sigma=0
+            wrong.rng.s^=rng.getrandbits(64);badseed=wrong.rng.s
+            shared=copy.deepcopy(wrong)
+            shared.update()
+            lane=(rng.randrange(12),rng.choice(idx))
+            perturb(small,[lane])
+            matches=[(k,j) for k,a in enumerate(prev) for j in range(4) if a[j][0]!=a[8-j][0]]
+            if matches:
+                k,j=rng.choice(matches)
+                single,both=copy.deepcopy(t),copy.deepcopy(t)
+                perturb(single,[(k,j)]);perturb(both,[(k,j),(k,8-j)])
+                single.update();both.update()
+            t.update();clean=snap(t)
+            a=time.perf_counter_ns();rep.update();assert snap(rep)==clean
+            timings['repeat'].append(time.perf_counter_ns()-a)
+            trial('clean',clean,startseed,clean)
+            for label,obj in [('noise_off',noise),('wrong_rng',wrong),('random_lane',small)]:
+                obj.update();trial(label,snap(obj),startseed,clean)
+            trial('shared_rng',snap(wrong),badseed,snap(shared))
+            trial('frozen',prev,startseed,clean)
+            if matches:
+                trial('matched_one',snap(single),startseed,clean)
+                trial('matched_both',snap(both),startseed,clean)
+    assert not any(stats['clean'][m] for m in modes)
+    result=dict(trials=stats,median_us={k:statistics.median(v)/1000 for k,v in timings.items()},
+                sha256=hashlib.sha256(Path('q216d_fixed.py').read_bytes()).hexdigest())
+    print(result);Path('strand.json').write_text(json.dumps(result,indent=2))
+if __name__=='__main__':main()

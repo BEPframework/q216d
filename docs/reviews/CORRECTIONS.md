@@ -1,6 +1,6 @@
 # Corrections applied on 21 December 2026
 
-*This is the full list for the whole Q216D project. Some rows concern studies that are not in this release (the memory gauntlet, learner pilots, Mirror Mind and neuralese tests); their files will come with those studies. The review's working files that mostly concern those studies (`02_*`, `03_ledger*`, `03_support*`, `03_extra*`) are held back for the same reason, so `SHA256SUMS.txt` lists some files that are not here.*
+*This is the full list for the whole Q216D project. Some rows concern studies that are not in this release (the memory gauntlet, learner pilots and Mirror Mind); their files will come with those studies. The review's working files that mostly concern those studies (`02_*`, `03_ledger*`, `03_support*`, `03_extra*`) are held back for the same reason, so `SHA256SUMS.txt` lists some files that are not here.*
 
 An independent review (ChatGPT, "Astra"; full report in `astra_2026-12-21/03_Review.md`) checked the 20 December draft against its result files. Claude rechecked each item below against the files before changing the text.
 
@@ -28,3 +28,18 @@ An independent review (ChatGPT, "Astra"; full report in `astra_2026-12-21/03_Rev
 The seven Mirror Mind result files with bare `NaN` values were rewritten on 21 December with `null` in those places and no other change.
 
 Still open from the review: the controller's 0.999 ratio cannot be recomputed from the saved files; cryptographic strength is unverified.
+
+## 22 December 2026: review of the Round 2 technical report
+
+An independent AI review (ChatGPT, "Astra"; `astra_2026-12-22/`) corrected draft 1. These points also apply to earlier notes in this repository:
+
+| Earlier statement | Correction |
+|---|---|
+| The Q216D layout, or the mirror, detects faults better than controls | The advantage is from grouping residuals along the boundaries where faults were planted. With the invert-and-mirror step removed, all 240 rates are identical (`neuralese-mirror/results/monitor_controls_2026-12-22/`) |
+| Localization 99.9% and 94.2% | Those used a fresh noise draw. On the same draw as the alarm, 99.99% and 99.88% of alarms name the right density. No other method was scored for location |
+| The two-layer mirror test fails "whatever seeds 3-5 show" | Printed values are rounded, and one comparison is a rounded tie, so this cannot be established for every rule. The primary mirror scores missed both times. The run is incomplete |
+| The engine is identical on every machine | Shown for v1 and v2 on a cloud workspace and Kaggle, and for v2 and v3 on two x86-64 computers (`engine-kai-integrity/results/engine_fingerprints_2026-12-22.txt`) |
+| Pole switching has probability 0.07 | It is 0.07 x (0.22 - s)/0.22 below the threshold |
+| Densities never influence each other | No density reads another's state, but the shared random stream passes disturbances on indirectly |
+| The connected controller "tied" with a simple filter | Median RMSE ratio 0.999249; better tracking in 23 of 40 settings; no worse on both measures in 15 of 40. Raw tracking data are not archived |
+| Monitors compared "at equal false-alarm rates" | They shared a calibration target. Observed false alarms were 5 to 7 of 128 |

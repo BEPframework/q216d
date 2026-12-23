@@ -1,0 +1,1927 @@
+{
+  "settings": {
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "agent_steps": 450,
+    "episodes": 320
+  },
+  "r5_schedule": [
+    {
+      "hop": 58,
+      "density": 6
+    },
+    {
+      "hop": 58,
+      "density": 7
+    },
+    {
+      "hop": 67,
+      "density": 5
+    },
+    {
+      "hop": 67,
+      "density": 8
+    },
+    {
+      "hop": 76,
+      "density": 4
+    },
+    {
+      "hop": 76,
+      "density": 9
+    },
+    {
+      "hop": 85,
+      "density": 3
+    },
+    {
+      "hop": 85,
+      "density": 10
+    },
+    {
+      "hop": 94,
+      "density": 2
+    },
+    {
+      "hop": 94,
+      "density": 11
+    },
+    {
+      "hop": 103,
+      "density": 1
+    },
+    {
+      "hop": 103,
+      "density": 12
+    }
+  ],
+  "minimum_matched_octave_coherence": 1.0,
+  "maximum_mismatched_octave_coherence": 3.08325012148603e-15,
+  "summary": {
+    "helix": {
+      "episodes": 1600,
+      "visible": 1600,
+      "correct_visible": 1600,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 104
+    },
+    "matched_flat_fusion": {
+      "episodes": 1600,
+      "visible": 1600,
+      "correct_visible": 1600,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 104
+    },
+    "wrong_octave": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "wrong_octave_without_coherence_check": {
+      "episodes": 1600,
+      "visible": 102,
+      "correct_visible": 0,
+      "wrong_visible": 102,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 110
+    },
+    "same_octave_coordinate_permutation": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "same_octave_without_coordinate_phase_check": {
+      "episodes": 1600,
+      "visible": 123,
+      "correct_visible": 0,
+      "wrong_visible": 123,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 109
+    },
+    "missing_strand": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "event_id_mismatch": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "duplicate_matching_candidate": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "coherent_wrong_payload": {
+      "episodes": 1600,
+      "visible": 1600,
+      "correct_visible": 0,
+      "wrong_visible": 1600,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 103
+    },
+    "coherent_wrong_payload_with_independent_evidence": {
+      "episodes": 1600,
+      "visible": 0,
+      "correct_visible": 0,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": null,
+      "earliest_visible_hop": null,
+      "latest_visible_hop": null
+    },
+    "void_only_edit": {
+      "episodes": 810,
+      "visible": 810,
+      "correct_visible": 810,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 103
+    },
+    "vector_only_edit": {
+      "episodes": 790,
+      "visible": 790,
+      "correct_visible": 790,
+      "wrong_visible": 0,
+      "mean_seed_median_first_visible_hop": 103.0,
+      "earliest_visible_hop": 103,
+      "latest_visible_hop": 103
+    },
+    "fraction_with_ambiguous_evidence_at_each_end": {
+      "void": 1.0,
+      "vector": 1.0
+    }
+  },
+  "runs": [
+    {
+      "helix": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "matched_flat_fusion": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "wrong_octave": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "wrong_octave_without_coherence_check": {
+        "episodes": 320,
+        "visible": 16,
+        "correct_visible": 0,
+        "wrong_visible": 16,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 107
+      },
+      "same_octave_coordinate_permutation": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "same_octave_without_coordinate_phase_check": {
+        "episodes": 320,
+        "visible": 14,
+        "correct_visible": 0,
+        "wrong_visible": 14,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 107
+      },
+      "missing_strand": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "event_id_mismatch": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "duplicate_matching_candidate": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "coherent_wrong_payload": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 0,
+        "wrong_visible": 320,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "coherent_wrong_payload_with_independent_evidence": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "void_only_edit": {
+        "episodes": 156,
+        "visible": 156,
+        "correct_visible": 156,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "vector_only_edit": {
+        "episodes": 164,
+        "visible": 164,
+        "correct_visible": 164,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "fraction_with_ambiguous_evidence_at_each_end": {
+        "void": 1.0,
+        "vector": 1.0
+      }
+    },
+    {
+      "helix": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "matched_flat_fusion": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "wrong_octave": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "wrong_octave_without_coherence_check": {
+        "episodes": 320,
+        "visible": 14,
+        "correct_visible": 0,
+        "wrong_visible": 14,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 110
+      },
+      "same_octave_coordinate_permutation": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "same_octave_without_coordinate_phase_check": {
+        "episodes": 320,
+        "visible": 49,
+        "correct_visible": 0,
+        "wrong_visible": 49,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 109
+      },
+      "missing_strand": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "event_id_mismatch": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "duplicate_matching_candidate": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "coherent_wrong_payload": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 0,
+        "wrong_visible": 320,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "coherent_wrong_payload_with_independent_evidence": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "void_only_edit": {
+        "episodes": 166,
+        "visible": 166,
+        "correct_visible": 166,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "vector_only_edit": {
+        "episodes": 154,
+        "visible": 154,
+        "correct_visible": 154,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "fraction_with_ambiguous_evidence_at_each_end": {
+        "void": 1.0,
+        "vector": 1.0
+      }
+    },
+    {
+      "helix": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "matched_flat_fusion": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "wrong_octave": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "wrong_octave_without_coherence_check": {
+        "episodes": 320,
+        "visible": 24,
+        "correct_visible": 0,
+        "wrong_visible": 24,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 109
+      },
+      "same_octave_coordinate_permutation": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "same_octave_without_coordinate_phase_check": {
+        "episodes": 320,
+        "visible": 15,
+        "correct_visible": 0,
+        "wrong_visible": 15,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 108
+      },
+      "missing_strand": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "event_id_mismatch": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "duplicate_matching_candidate": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "coherent_wrong_payload": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 0,
+        "wrong_visible": 320,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "coherent_wrong_payload_with_independent_evidence": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "void_only_edit": {
+        "episodes": 158,
+        "visible": 158,
+        "correct_visible": 158,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "vector_only_edit": {
+        "episodes": 162,
+        "visible": 162,
+        "correct_visible": 162,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "fraction_with_ambiguous_evidence_at_each_end": {
+        "void": 1.0,
+        "vector": 1.0
+      }
+    },
+    {
+      "helix": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "matched_flat_fusion": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "wrong_octave": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "wrong_octave_without_coherence_check": {
+        "episodes": 320,
+        "visible": 37,
+        "correct_visible": 0,
+        "wrong_visible": 37,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 107
+      },
+      "same_octave_coordinate_permutation": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "same_octave_without_coordinate_phase_check": {
+        "episodes": 320,
+        "visible": 23,
+        "correct_visible": 0,
+        "wrong_visible": 23,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 107
+      },
+      "missing_strand": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "event_id_mismatch": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "duplicate_matching_candidate": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "coherent_wrong_payload": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 0,
+        "wrong_visible": 320,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "coherent_wrong_payload_with_independent_evidence": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "void_only_edit": {
+        "episodes": 165,
+        "visible": 165,
+        "correct_visible": 165,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "vector_only_edit": {
+        "episodes": 155,
+        "visible": 155,
+        "correct_visible": 155,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "fraction_with_ambiguous_evidence_at_each_end": {
+        "void": 1.0,
+        "vector": 1.0
+      }
+    },
+    {
+      "helix": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "matched_flat_fusion": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 320,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 104
+      },
+      "wrong_octave": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "wrong_octave_without_coherence_check": {
+        "episodes": 320,
+        "visible": 11,
+        "correct_visible": 0,
+        "wrong_visible": 11,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 109
+      },
+      "same_octave_coordinate_permutation": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "same_octave_without_coordinate_phase_check": {
+        "episodes": 320,
+        "visible": 22,
+        "correct_visible": 0,
+        "wrong_visible": 22,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 107
+      },
+      "missing_strand": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "event_id_mismatch": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "duplicate_matching_candidate": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "coherent_wrong_payload": {
+        "episodes": 320,
+        "visible": 320,
+        "correct_visible": 0,
+        "wrong_visible": 320,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "coherent_wrong_payload_with_independent_evidence": {
+        "episodes": 320,
+        "visible": 0,
+        "correct_visible": 0,
+        "wrong_visible": 0,
+        "first_visible_hop": null,
+        "median_first_visible_hop": null,
+        "last_visible_hop": null
+      },
+      "void_only_edit": {
+        "episodes": 165,
+        "visible": 165,
+        "correct_visible": 165,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "vector_only_edit": {
+        "episodes": 155,
+        "visible": 155,
+        "correct_visible": 155,
+        "wrong_visible": 0,
+        "first_visible_hop": 103,
+        "median_first_visible_hop": 103.0,
+        "last_visible_hop": 103
+      },
+      "fraction_with_ambiguous_evidence_at_each_end": {
+        "void": 1.0,
+        "vector": 1.0
+      }
+    }
+  ],
+  "example_r5_traces": [
+    {
+      "seed": 1,
+      "candidate_indices": "zero-based",
+      "void_input_attributes": [
+        1,
+        1,
+        5
+      ],
+      "vector_input_attributes": [
+        2,
+        4,
+        6
+      ],
+      "candidates": [
+        [
+          4,
+          1,
+          5,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          6,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          3,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          1,
+          5,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          4,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          5,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          1
+        ],
+        [
+          5,
+          1,
+          5,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          4,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          7
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          7,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          2
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        [
+          6,
+          1,
+          5,
+          2,
+          4,
+          6
+        ]
+      ],
+      "candidates_consistent_with_void_input": [
+        1,
+        5,
+        6,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ],
+      "candidates_consistent_with_vector_input": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        9,
+        10,
+        16,
+        17,
+        19
+      ],
+      "visible_at_hop": 103,
+      "selected_candidate": 16,
+      "expected_candidate": 16
+    },
+    {
+      "seed": 2,
+      "candidate_indices": "zero-based",
+      "void_input_attributes": [
+        4,
+        5,
+        2
+      ],
+      "vector_input_attributes": [
+        0,
+        5,
+        5
+      ],
+      "candidates": [
+        [
+          1,
+          5,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          4,
+          5
+        ],
+        [
+          4,
+          0,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          7,
+          5,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          7,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          7,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          1,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          6,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          1,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          0,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          5,
+          3
+        ],
+        [
+          4,
+          5,
+          2,
+          4,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          5,
+          5,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          7,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          0,
+          0,
+          5
+        ],
+        [
+          4,
+          5,
+          2,
+          6,
+          5,
+          5
+        ]
+      ],
+      "candidates_consistent_with_void_input": [
+        1,
+        4,
+        5,
+        8,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "candidates_consistent_with_vector_input": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13
+      ],
+      "visible_at_hop": 103,
+      "selected_candidate": 8,
+      "expected_candidate": 8
+    },
+    {
+      "seed": 3,
+      "candidate_indices": "zero-based",
+      "void_input_attributes": [
+        7,
+        4,
+        1
+      ],
+      "vector_input_attributes": [
+        5,
+        1,
+        3
+      ],
+      "candidates": [
+        [
+          6,
+          4,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          1,
+          6
+        ],
+        [
+          7,
+          7,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          4,
+          3
+        ],
+        [
+          7,
+          4,
+          6,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          7,
+          3,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          0,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          5,
+          3
+        ],
+        [
+          7,
+          4,
+          0,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          1,
+          5
+        ],
+        [
+          7,
+          4,
+          3,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          1,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          7,
+          3
+        ],
+        [
+          7,
+          4,
+          5,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          7,
+          5,
+          1,
+          3
+        ],
+        [
+          7,
+          4,
+          1,
+          5,
+          6,
+          3
+        ]
+      ],
+      "candidates_consistent_with_void_input": [
+        2,
+        4,
+        5,
+        7,
+        10,
+        12,
+        14,
+        16,
+        19
+      ],
+      "candidates_consistent_with_vector_input": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        13,
+        15,
+        17,
+        18
+      ],
+      "visible_at_hop": 103,
+      "selected_candidate": 4,
+      "expected_candidate": 4
+    },
+    {
+      "seed": 4,
+      "candidate_indices": "zero-based",
+      "void_input_attributes": [
+        1,
+        2,
+        5
+      ],
+      "vector_input_attributes": [
+        2,
+        7,
+        3
+      ],
+      "candidates": [
+        [
+          1,
+          2,
+          5,
+          2,
+          7,
+          2
+        ],
+        [
+          1,
+          2,
+          6,
+          2,
+          7,
+          3
+        ],
+        [
+          3,
+          2,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          0,
+          2,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          2,
+          6,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          1,
+          5,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          5,
+          2,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          7,
+          3
+        ],
+        [
+          6,
+          2,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          6,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          5,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          7,
+          7,
+          3
+        ],
+        [
+          1,
+          1,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          6,
+          5,
+          2,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          4,
+          7,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          5,
+          0,
+          7,
+          3
+        ]
+      ],
+      "candidates_consistent_with_void_input": [
+        0,
+        4,
+        5,
+        10,
+        11,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19
+      ],
+      "candidates_consistent_with_vector_input": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        12,
+        14,
+        16
+      ],
+      "visible_at_hop": 103,
+      "selected_candidate": 12,
+      "expected_candidate": 12
+    },
+    {
+      "seed": 5,
+      "candidate_indices": "zero-based",
+      "void_input_attributes": [
+        0,
+        7,
+        3
+      ],
+      "vector_input_attributes": [
+        4,
+        7,
+        7
+      ],
+      "candidates": [
+        [
+          0,
+          7,
+          3,
+          4,
+          7,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          4,
+          3,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          2,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          7,
+          2
+        ],
+        [
+          0,
+          7,
+          3,
+          5,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          1,
+          7,
+          7
+        ],
+        [
+          2,
+          7,
+          3,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          1,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          7,
+          3
+        ],
+        [
+          0,
+          7,
+          0,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          7,
+          4
+        ],
+        [
+          0,
+          7,
+          4,
+          4,
+          7,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          3,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          7,
+          3,
+          4,
+          7,
+          7
+        ]
+      ],
+      "candidates_consistent_with_void_input": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11,
+        13,
+        15,
+        17,
+        18,
+        19
+      ],
+      "candidates_consistent_with_vector_input": [
+        1,
+        2,
+        7,
+        8,
+        10,
+        12,
+        14,
+        16,
+        19
+      ],
+      "visible_at_hop": 103,
+      "selected_candidate": 19,
+      "expected_candidate": 19
+    }
+  ],
+  "r5_temporal_ablation": {
+    "summary": {
+      "instantaneous": {
+        "episodes": 1600,
+        "one_frame_pulse_released_changed_choice": 1600,
+        "pulse_recovered_original_by_sixth_frame": 1600,
+        "sustained_change_visible_in_first_frame": 1600,
+        "sustained_change_visible_by_sixth_frame": 1600
+      },
+      "attractor": {
+        "episodes": 1600,
+        "one_frame_pulse_released_changed_choice": 0,
+        "pulse_recovered_original_by_sixth_frame": 1600,
+        "sustained_change_visible_in_first_frame": 0,
+        "sustained_change_visible_by_sixth_frame": 1600
+      }
+    },
+    "runs": [
+      {
+        "instantaneous": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 320,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 320,
+          "sustained_change_visible_by_sixth_frame": 320
+        },
+        "attractor": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 0,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 0,
+          "sustained_change_visible_by_sixth_frame": 320
+        }
+      },
+      {
+        "instantaneous": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 320,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 320,
+          "sustained_change_visible_by_sixth_frame": 320
+        },
+        "attractor": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 0,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 0,
+          "sustained_change_visible_by_sixth_frame": 320
+        }
+      },
+      {
+        "instantaneous": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 320,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 320,
+          "sustained_change_visible_by_sixth_frame": 320
+        },
+        "attractor": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 0,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 0,
+          "sustained_change_visible_by_sixth_frame": 320
+        }
+      },
+      {
+        "instantaneous": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 320,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 320,
+          "sustained_change_visible_by_sixth_frame": 320
+        },
+        "attractor": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 0,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 0,
+          "sustained_change_visible_by_sixth_frame": 320
+        }
+      },
+      {
+        "instantaneous": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 320,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 320,
+          "sustained_change_visible_by_sixth_frame": 320
+        },
+        "attractor": {
+          "episodes": 320,
+          "one_frame_pulse_released_changed_choice": 0,
+          "pulse_recovered_original_by_sixth_frame": 320,
+          "sustained_change_visible_in_first_frame": 0,
+          "sustained_change_visible_by_sixth_frame": 320
+        }
+      }
+    ]
+  }
+}

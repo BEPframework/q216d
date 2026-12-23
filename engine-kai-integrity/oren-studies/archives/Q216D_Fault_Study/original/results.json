@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "round_trip": 1,
+    "fresh_nonce": 1,
+    "deterministic_key": 1,
+    "wrong_master": 1,
+    "wrong_context": 1,
+    "envelope_byte_tampering": 82,
+    "each_rocket_bit_bound": 1296,
+    "complementary_mapping": 108,
+    "invalid_state": 4,
+    "truncated": 3,
+    "node_order": 1,
+    "node_count": 1,
+    "hierarchy_round_trip": 5,
+    "r5_same_representation": 1,
+    "r5_distinct_encoding": 1
+  },
+  "total_checks": 1507,
+  "scaling": [
+    {
+      "thrusters": 1,
+      "binary_positions": 108,
+      "encoded_bytes": 38,
+      "encrypt_and_decrypt_seconds": 5.029997555539012e-05
+    },
+    {
+      "thrusters": 12,
+      "binary_positions": 1296,
+      "encoded_bytes": 192,
+      "encrypt_and_decrypt_seconds": 5.64999645575881e-05
+    },
+    {
+      "thrusters": 144,
+      "binary_positions": 15552,
+      "encoded_bytes": 2040,
+      "encrypt_and_decrypt_seconds": 0.00024349999148398638
+    },
+    {
+      "thrusters": 1728,
+      "binary_positions": 186624,
+      "encoded_bytes": 24216,
+      "encrypt_and_decrypt_seconds": 0.0015067000058479607
+    },
+    {
+      "thrusters": 20736,
+      "binary_positions": 2239488,
+      "encoded_bytes": 290328,
+      "encrypt_and_decrypt_seconds": 0.017385999963153154
+    }
+  ],
+  "scope": "Functional and negative tests, not cryptanalysis or proof of Q216D superiority.",
+  "source_sha256": "2a29d321c4c32c3d49aa529c21d70403e6c7cd69cd1567bac1fb60c7ce892dab"
+}

@@ -1,0 +1,14 @@
+{
+  "sign_R3_or_R4": {
+    "trials": 200,
+    "changed_snapshot": 0,
+    "changed_aggregate": 200,
+    "detected": 0
+  },
+  "R5_only": {
+    "trials": 200,
+    "changed_snapshot": 0,
+    "changed_aggregate": 200,
+    "detected": 0
+  }
+}
