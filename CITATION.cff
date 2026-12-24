@@ -11,11 +11,21 @@ version: "0.2.0"
 license: MIT
 repository-code: "https://github.com/BEPframework/q216d"
 keywords:
+  - Q216D
+  - layered state architecture
+  - dynamical systems
+  - reproducible computation
+  - fixed-point arithmetic
+  - formal verification
+  - Lean 4
+  - reservoir computing
+  - fault detection
   - language models
   - faithful reasoning
   - chain-of-thought
-  - formal verification
+  - authority bias
   - negative results
+  - open science
 references:
   - type: article
     title: "Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines"

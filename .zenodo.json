@@ -13,13 +13,21 @@
   "license": "MIT",
   "access_right": "open",
   "keywords": [
+    "Q216D",
+    "layered state architecture",
+    "dynamical systems",
+    "reproducible computation",
+    "fixed-point arithmetic",
+    "formal verification",
+    "Lean 4",
+    "reservoir computing",
+    "fault detection",
     "language models",
     "faithful reasoning",
     "chain-of-thought",
     "authority bias",
-    "formal verification",
     "negative results",
-    "Q216D"
+    "open science"
   ],
   "related_identifiers": [
     {
