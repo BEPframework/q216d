@@ -1,4 +1,4 @@
-# Q216D: architecture, honesty rules and formal core
+# Q216D research code: engine, architecture tests, honesty rules and formal proofs
 
 Q216D is a layered state architecture, independently conceived and designed by Nicolas Brian Quiroz, Independent Researcher. This repository holds its definition, a reproducible engine, machine-checked proofs, controlled tests, and a study of training rules for faithful reasoning in language models. Every result is reported, whether or not it favoured the design. Not peer reviewed.
 
@@ -8,7 +8,7 @@ This is version 0.2.0. Version 0.1.0 covered three training rules for faithful r
 
 **Technical report:** Quiroz, N. B. (2026). *Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests.* [doi.org/10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). Also in [`report/`](report/).
 
-**Archived code, v0.1.0:** [doi.org/10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341)
+**Archived code, v0.2.0:** [doi.org/10.5281/zenodo.25588837](https://doi.org/10.5281/zenodo.25588837). Earlier version, v0.1.0: [doi.org/10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341)
 
 ## Main findings
 
@@ -53,7 +53,7 @@ Code: MIT ([`LICENSE`](LICENSE)). Text, notes and figures: CC BY 4.0 ([`LICENSE-
 
 ## Cite
 
-For the honesty-rules results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the tests of the architecture, cite the technical report: [10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). For the code, cite the archived release: version 0.1.0 is [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
+For the honesty-rules results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the tests of the architecture, cite the technical report: [10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). For the code, cite the archived release you used: version 0.2.0 is [10.5281/zenodo.25588837](https://doi.org/10.5281/zenodo.25588837), and version 0.1.0 is [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

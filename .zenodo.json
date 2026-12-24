@@ -1,5 +1,5 @@
 {
-  "title": "Q216D: architecture, honesty rules and formal core",
+  "title": "Q216D research code: engine, architecture tests, honesty rules and formal proofs",
   "upload_type": "software",
   "version": "0.2.0",
   "description": "<p>Second release of the Q216D research record. It adds the fixed-point engine, tests of the architecture and a technical report, \"Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests\". The engine is reproducible, several of its properties are proved, and grouping by density helped detect synthetic faults planted along density boundaries. The mirror encoding gave no measured benefit, and no task was found on which the full engine beats a conventional method. It also contains the first release: three training rules for faithful reasoning under misleading hints, the simulated environment they came from, the definition of Q216D and Lean 4 proofs.</p><p>The cryptographic code is experimental and unreviewed. Do not use it to protect real data.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
