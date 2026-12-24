@@ -1,6 +1,6 @@
 # Licence for text, notes and figures
 
-Copyright (c) 2026 Nicolas B. Quiroz, Itoshiro Zuna LLC.
+Copyright (c) 2026 Nicolas Brian Quiroz.
 
 Everything in this repository that is not source code (the README files, the results notes, the design documents, and any figures) is licensed under the **Creative Commons Attribution 4.0 International** licence (CC BY 4.0).
 
