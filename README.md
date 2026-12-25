@@ -6,7 +6,7 @@ This is version 0.3.0. Version 0.1.0 covered three training rules for faithful r
 
 **Preprint:** Quiroz, N. B. (2026). *Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines.* [doi.org/10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591)
 
-**Memory preprint:** Quiroz, N. B. (2027). *Resisting planted memories without ignoring the user: a sealed test of memory-update rules when source labels are wrong.* [doi.org/10.5281/zenodo.25638701](https://doi.org/10.5281/zenodo.25638701)
+**Memory preprint:** Quiroz, N. B. (2026). *Resisting planted memories without ignoring the user: a sealed test of memory-update rules when source labels are wrong.* [doi.org/10.5281/zenodo.25638701](https://doi.org/10.5281/zenodo.25638701)
 
 **Technical report:** Quiroz, N. B. (2026). *Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests.* [doi.org/10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). Also in [`report/`](report/).
 
