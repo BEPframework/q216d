@@ -1,0 +1,13 @@
+
+Q216D Learner Pilot v4 predictions (written before the run; fresh seed 2026)
+Disclosure: post-hoc diagnostics on the v3 seed suggested the hybrid is competitive under weekly practice.
+All tuning on training learners only, to equal training coverage (weekly 0.65, sparse 0.40).
+H1 WEEKLY FALSE MASTERY: hybrid minus BKT + forgetting false mastery has point estimate <= 0 and its 95% CI includes 0
+   or lies below it.
+H2 WEEKLY BAD DAYS: hybrid wrongful de-certification after low-Energy sessions is <= half of BKT's and <= half of
+   hysteresis's.
+H3 WEEKLY STABILITY: hybrid flips per learner are lower than BKT's (95% CI of the difference below 0).
+H4 WEEKLY SIMPLE ALTERNATIVE: no clear false-mastery difference between hysteresis and hybrid (95% CI includes 0).
+H5 SPARSE STRESS TEST: hybrid false mastery is higher than BKT's (point estimate > 0).
+H6 CLAIMS (both schedules): BKT, hysteresis and hybrid certify <= 0.05 of falsely-claimed unmastered skills;
+   credulous BKT >= 0.15.

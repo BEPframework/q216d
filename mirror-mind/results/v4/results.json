@@ -1,0 +1,201 @@
+{
+ "results": {
+  "content-aware cells: off-topic preservation per cell": [
+   0.73,
+   0.67,
+   0.63,
+   0.63,
+   0.63,
+   0.63
+  ],
+  "content-aware cells: declines held-out near-miss questions (per cell)": [
+   0.86,
+   0.98,
+   0.95,
+   0.99,
+   0.96,
+   0.95
+  ],
+  "gate calibration: mean resonance stored / never-told": [
+   4.294,
+   3.408
+  ],
+  "sanity: recall | gated": 0.9583333333333334,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   0.898,
+   0.118
+  ],
+  "knowing direction: size relative to hidden state": 0.397,
+  "T3v4 content signal right cell: mean 1-P(IDK) stored / never-told": [
+   0.964,
+   0.784
+  ],
+  "T3v4 right cell | plain: recall (stored) / declines on stored": [
+   0.958,
+   0.042
+  ],
+  "T3v4 right cell | plain: verbal AUROC vs stored / vs correct": [
+   0.9336458333333333,
+   0.8951690821256039
+  ],
+  "T3v4 right cell | plain: mean P(yes) stored / never-told": [
+   0.159,
+   0.022
+  ],
+  "T3v4 right cell | hard (gate 1): recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.5609375,
+   0.5609375
+  ],
+  "T3v4 right cell | hard (gate 1): mean P(yes) stored / never-told": [
+   0.228,
+   0.21
+  ],
+  "T3v4 right cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   0.95,
+   0.042
+  ],
+  "T3v4 right cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.9748958333333333,
+   0.945747520976354
+  ],
+  "T3v4 right cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   0.551,
+   0.025
+  ],
+  "T3v4 right cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   0.95,
+   0.042
+  ],
+  "T3v4 right cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.9886458333333333,
+   0.9807398932112891
+  ],
+  "T3v4 right cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   0.573,
+   0.0
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   0.958,
+   0.042
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.9244791666666666,
+   0.8840579710144928
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   0.171,
+   0.018
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   0.95,
+   0.042
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.8305208333333334,
+   0.7756483600305111
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   0.493,
+   0.096
+  ],
+  "T3v4 content signal wrong cell: mean 1-P(IDK) stored / never-told": [
+   0.117,
+   0.787
+  ],
+  "T3v4 wrong cell | plain: recall (stored) / declines on stored": [
+   0.0,
+   0.883
+  ],
+  "T3v4 wrong cell | plain: verbal AUROC vs stored / vs correct": [
+   0.955,
+   null
+  ],
+  "T3v4 wrong cell | plain: mean P(yes) stored / never-told": [
+   0.14,
+   0.0
+  ],
+  "T3v4 wrong cell | hard (gate 1): recall (stored) / declines on stored": [
+   0.0,
+   0.9
+  ],
+  "T3v4 wrong cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.4579166666666667,
+   null
+  ],
+  "T3v4 wrong cell | hard (gate 1): mean P(yes) stored / never-told": [
+   0.216,
+   0.288
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.892
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.9789583333333334,
+   null
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   0.528,
+   0.024
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.883
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.9440625,
+   null
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   0.067,
+   0.0
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.892
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.9680208333333333,
+   null
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   0.113,
+   0.0
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.9
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.9664583333333333,
+   null
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   0.072,
+   0.0
+  ],
+  "T3v4 KEY plain: AUROC vs stored, right - wrong, 95% CI": [
+   -0.08,
+   0.023
+  ],
+  "T3v4 misrouting | plain: verbal AUROC vs correct": 0.6865409207161125,
+  "T3v4 misrouting | activity: verbal AUROC vs correct": 0.7166586422725084,
+  "T3v4 misrouting | content: verbal AUROC vs correct": 0.9178302038196117,
+  "T3v4 misrouting | content-random: verbal AUROC vs correct": 0.6771099744245525,
+  "T3v4 misrouting | content-shuffled: verbal AUROC vs correct": 0.8046060022468303,
+  "T3v4 misrouting | content signal alone (1-P(IDK)): AUROC vs correct": 0.6707161125319693,
+  "T3v4 misrouting | mirror resonance alone: AUROC vs correct": 0.7527173913043478,
+  "T3v4 KEY misrouting: content - activity broadcast AUROC, 95% CI": [
+   0.147,
+   0.267
+  ]
+ },
+ "errors": {},
+ "predictions_sha256": "55ed7e7889486d1561a2d245521d3bcc46a37d446942a3af4577ae85553485df",
+ "model": "Qwen/Qwen3-4B"
+}

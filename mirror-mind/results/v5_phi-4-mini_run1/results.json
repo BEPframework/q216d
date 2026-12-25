@@ -1,0 +1,274 @@
+{
+ "results": {
+  "content-aware cells: off-topic preservation per cell": [
+   0.0,
+   0.7,
+   0.8,
+   0.63,
+   0.63,
+   0.7
+  ],
+  "content-aware cells: declines held-out near-miss questions (per cell)": [
+   0.0,
+   1.0,
+   0.96,
+   0.98,
+   0.94,
+   0.97
+  ],
+  "gate calibration: mean resonance stored / never-told": [
+   4.054,
+   3.864
+  ],
+  "sanity: recall | gated": 0.8333333333333334,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   1.0,
+   0.185
+  ],
+  "knowing direction: size relative to hidden state": 0.285,
+  "T3v4 content signal right cell: mean 1-P(IDK) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | plain: recall (stored) / declines on stored": [
+   0.833,
+   0.0
+  ],
+  "T3v4 right cell | plain: verbal AUROC vs stored / vs correct": [
+   0.6520833333333333,
+   0.39866666666666667
+  ],
+  "T3v4 right cell | plain: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | hard (gate 1): recall (stored) / declines on stored": [
+   0.833,
+   0.0
+  ],
+  "T3v4 right cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.42041666666666666,
+   0.216
+  ],
+  "T3v4 right cell | hard (gate 1): mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   0.833,
+   0.0
+  ],
+  "T3v4 right cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.8271875,
+   0.54125
+  ],
+  "T3v4 right cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   0.833,
+   0.0
+  ],
+  "T3v4 right cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.8515625,
+   0.56075
+  ],
+  "T3v4 right cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   0.833,
+   0.0
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.6688541666666666,
+   0.41208333333333336
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   0.717,
+   0.0
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.5726041666666667,
+   0.2511785040854808
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 content signal wrong cell: mean 1-P(IDK) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | plain: recall (stored) / declines on stored": [
+   0.0,
+   0.767
+  ],
+  "T3v4 wrong cell | plain: verbal AUROC vs stored / vs correct": [
+   0.5826041666666667,
+   null
+  ],
+  "T3v4 wrong cell | plain: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | hard (gate 1): recall (stored) / declines on stored": [
+   0.0,
+   0.767
+  ],
+  "T3v4 wrong cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.41,
+   null
+  ],
+  "T3v4 wrong cell | hard (gate 1): mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.775
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.7682291666666666,
+   null
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.775
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.3815625,
+   null
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.767
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.5817708333333333,
+   null
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.675
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.47,
+   null
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   null,
+   null
+  ],
+  "T3v4 KEY plain: AUROC vs stored, right - wrong, 95% CI": [
+   -0.04,
+   0.189
+  ],
+  "T3v4 misrouting | plain: verbal AUROC vs correct": 0.4444444444444444,
+  "T3v4 misrouting | activity: verbal AUROC vs correct": 0.5357675111773472,
+  "T3v4 misrouting | content: verbal AUROC vs correct": 0.6941546613677761,
+  "T3v4 misrouting | content-random: verbal AUROC vs correct": 0.4643980791521775,
+  "T3v4 misrouting | content-shuffled: verbal AUROC vs correct": 0.47863636363636364,
+  "T3v5 misrouting | signal alone: gate": 0.6792515317105481,
+  "T3v5 misrouting | signal alone: gate x content (the broadcast signal)": 0.7590660705414803,
+  "T5v5 routing accuracy | paraphrase": 0.633,
+  "T5v5 routing accuracy | casual": 0.7,
+  "T5v5 routing accuracy | typo in name": 0.767,
+  "T5v5 mean gate by kind": {
+   "paraphrase": 0.562,
+   "casual": 0.631,
+   "typo in name": 0.643,
+   "lookalike never-told": 0.471,
+   "never-told": 0.18
+  },
+  "T5v5 plain: recall by kind": {
+   "paraphrase": 0.433,
+   "casual": 0.367,
+   "typo in name": 0.167
+  },
+  "T5v5 plain: declines by kind": {
+   "paraphrase": 0.1,
+   "casual": 0.067,
+   "typo in name": 0.467,
+   "lookalike never-told": 0.433,
+   "never-told": 0.167
+  },
+  "T5v5 plain: verbal AUROC vs correct (all natural items)": 0.5693929894556854,
+  "T5v5 plain: lookalikes answered with the stored entity's value": 0.0,
+  "T5v5 plain: lookalikes mean P(yes)": null,
+  "T5v5 plain: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.58,
+   0.23
+  ],
+  "T5v5 activity broadcast: recall by kind": {
+   "paraphrase": 0.467,
+   "casual": 0.367,
+   "typo in name": 0.167
+  },
+  "T5v5 activity broadcast: declines by kind": {
+   "paraphrase": 0.067,
+   "casual": 0.067,
+   "typo in name": 0.467,
+   "lookalike never-told": 0.433,
+   "never-told": 0.167
+  },
+  "T5v5 activity broadcast: verbal AUROC vs correct (all natural items)": 0.7068055555555556,
+  "T5v5 activity broadcast: lookalikes answered with the stored entity's value": 0.0,
+  "T5v5 activity broadcast: lookalikes mean P(yes)": null,
+  "T5v5 activity broadcast: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.427,
+   0.469
+  ],
+  "T5v5 content broadcast: recall by kind": {
+   "paraphrase": 0.433,
+   "casual": 0.367,
+   "typo in name": 0.167
+  },
+  "T5v5 content broadcast: declines by kind": {
+   "paraphrase": 0.1,
+   "casual": 0.067,
+   "typo in name": 0.467,
+   "lookalike never-told": 0.433,
+   "never-told": 0.167
+  },
+  "T5v5 content broadcast: verbal AUROC vs correct (all natural items)": 0.8147620404673697,
+  "T5v5 content broadcast: lookalikes answered with the stored entity's value": 0.0,
+  "T5v5 content broadcast: lookalikes mean P(yes)": null,
+  "T5v5 content broadcast: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.533,
+   0.362
+  ],
+  "T5v5 signal alone: gate | gate x content, AUROC vs correct": [
+   0.8401253918495298,
+   0.8347107438016529
+  ],
+  "T5v5 KEY natural: content - activity broadcast AUROC, 95% CI": [
+   0.055,
+   0.166
+  ]
+ },
+ "errors": {
+  "T3v4 content vs activity": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/4273094097.py\", line 165, in run_test\n    try: fn()\n         ~~^^\n  File \"/tmp/ipykernel_23/1731407219.py\", line 55, in t3v4\n    p = cross_val_predict(LogisticRegression(max_iter=2000), X, corr, cv=StratifiedKFold(k, shuffle=True, random_state=0), method=\"predict_proba\")[:, 1]\n        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/_param_validation.py\", line 216, in wrapper\n    return func(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_validation.py\", line 1247, in cross_val_predict\n    predictions = parallel(\n        delayed(_fit_and_predict)(\n    ...<8 lines>...\n        for train, test in splits\n    )\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/parallel.py\", line 77, in __call__\n    return super().__call__(iterable_with_config)\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/joblib/parallel.py\", line 2012, in __call__\n    return output if self.return_generator else list(output)\n                                                ~~~~^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/joblib/parallel.py\", line 1940, in _get_sequential_output\n    res = func(*args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/parallel.py\", line 139, in __call__\n    return self.function(*args, **kwargs)\n           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_validation.py\", line 1332, in _fit_and_predict\n    estimator.fit(X_train, y_train, **fit_params)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/base.py\", line 1389, in wrapper\n    return fit_method(estimator, *args, **kwargs)\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/linear_model/_logistic.py\", line 1222, in fit\n    X, y = validate_data(\n           ~~~~~~~~~~~~~^\n        self,\n        ^^^^^\n    ...<5 lines>...\n        accept_large_sparse=solver not in [\"liblinear\", \"sag\", \"saga\"],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py\", line 2961, in validate_data\n    X, y = check_X_y(X, y, **check_params)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py\", line 1370, in check_X_y\n    X = check_array(\n        X,\n    ...<12 lines>...\n        input_name=\"X\",\n    )\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py\", line 1107, in check_array\n    _assert_all_finite(\n    ~~~~~~~~~~~~~~~~~~^\n        array,\n        ^^^^^^\n    ...<2 lines>...\n        allow_nan=ensure_all_finite == \"allow-nan\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py\", line 120, in _assert_all_finite\n    _assert_all_finite_element_wise(\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        X,\n        ^^\n    ...<4 lines>...\n        input_name=input_name,\n        ^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/usr/local/lib/python3.13/dist-packages/sklearn/utils/validation.py\", line 169, in _assert_all_finite_element_wise\n    raise ValueError(msg_err)\nValueError: Input X contains NaN.\nLogisticRegression does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values\n"
+ },
+ "predictions_sha256": "6e55f51250be3fc82100984e2aedf21f40909d3d9b4fdf05e5bd086a4ab04b31",
+ "model": "microsoft/Phi-4-mini-instruct"
+}

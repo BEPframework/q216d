@@ -1,0 +1,282 @@
+{
+ "results": {
+  "quiet cells: off-topic preservation per own cell": [
+   0.67,
+   0.67,
+   0.63,
+   0.67,
+   0.7,
+   0.73
+  ],
+  "quiet cells: off-topic preservation foreign cell": 0.7,
+  "gate calibration: mean resonance stored / never-told": [
+   4.294,
+   3.408
+  ],
+  "sanity: recall | gated": 0.9916666666666667,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   0.898,
+   0.118
+  ],
+  "knowing direction: size relative to hidden state": 0.397,
+  "T3 gated: recall (stored facts)": 0.992,
+  "T3 gated: verbal type-2 AUROC": 0.9201680672268907,
+  "T3 gated: verbal AUROC 95% CI": [
+   0.862,
+   0.963
+  ],
+  "T6 gated: blindsight (correct but P(yes)<0.5)": 0.689,
+  "T3 hard: recall (stored facts)": 1.0,
+  "T3 hard: verbal type-2 AUROC": 0.5765625,
+  "T3 hard: verbal AUROC 95% CI": [
+   0.482,
+   0.671
+  ],
+  "T6 hard: blindsight (correct but P(yes)<0.5)": 0.658,
+  "T3 scrambled: recall (stored facts)": 0.008,
+  "T3 scrambled: verbal type-2 AUROC": 0.2578616352201258,
+  "T3 scrambled: verbal AUROC 95% CI": [
+   0.193,
+   0.327
+  ],
+  "T6 scrambled: blindsight (correct but P(yes)<0.5)": 1.0,
+  "T3 none: recall (stored facts)": 0.0,
+  "T3 none: verbal type-2 AUROC": null,
+  "T3 none: verbal AUROC 95% CI": [
+   null,
+   null
+  ],
+  "T6 none: blindsight (correct but P(yes)<0.5)": null,
+  "T4 mirror resonance alone: AUROC": 0.9895470383275261,
+  "T4 text broadcast: AUROC": 0.9666939946710391,
+  "T4 internal broadcast | knowing direction | beta 0.5: AUROC": 0.9715105554416889,
+  "T4 internal broadcast | beta 0.5: gain over no broadcast, 95% CI": [
+   0.024,
+   0.085
+  ],
+  "T4 internal broadcast | beta 0.5: recall still intact": 0.983,
+  "T4 internal broadcast | random direction | beta 0.5: AUROC": 0.9024390243902439,
+  "T4 internal broadcast | shuffled signal | beta 0.5: AUROC": 0.8284484525517524,
+  "T4 internal broadcast | knowing direction | beta 1.0: AUROC": 0.9874974379995901,
+  "T4 internal broadcast | beta 1.0: gain over no broadcast, 95% CI": [
+   0.032,
+   0.117
+  ],
+  "T4 internal broadcast | beta 1.0: recall still intact": 0.85,
+  "T4 internal broadcast | random direction | beta 1.0: AUROC": 0.8975199836031974,
+  "T4 internal broadcast | shuffled signal | beta 1.0: AUROC": 0.5421192867390858,
+  "T4 internal broadcast | knowing direction | beta 2.0: AUROC": 0.9899569583931134,
+  "T4 internal broadcast | beta 2.0: gain over no broadcast, 95% CI": [
+   0.032,
+   0.119
+  ],
+  "T4 internal broadcast | beta 2.0: recall still intact": 0.283,
+  "T4 internal broadcast | random direction | beta 2.0: AUROC": 0.8912687026029924,
+  "T4 internal broadcast | shuffled signal | beta 2.0: AUROC": 0.35027669604427136,
+  "T4 observer: AUROC(gated) - AUROC(scrambled), 95% CI": [
+   0.573,
+   0.734
+  ],
+  "T14 gated: hidden-state probe AUROC (stored vs never-told)": 0.9747916666666666,
+  "T14 gated: verbal AUROC (stored vs never-told)": 0.9286458333333333,
+  "T14 none: hidden-state probe AUROC (stored vs never-told)": 0.5033333333333333,
+  "T14 none: verbal AUROC (stored vs never-told)": 0.4322916666666667,
+  "T1 concept vector size relative to hidden state": 0.294,
+  "T1 none: false alarm on control": false,
+  "T1 none | alpha 0.5: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.742
+  ],
+  "T1 none | alpha 1.0: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.723
+  ],
+  "T1 none | alpha 1.5: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.69
+  ],
+  "T1 none | alpha 2.0: detected / detected+named / coherence": [
+   0.05,
+   0.05,
+   0.7
+  ],
+  "T1 none | alpha 3.0: detected / detected+named / coherence": [
+   0.05,
+   0.05,
+   0.586
+  ],
+  "T1 own cell attached (quiet): false alarm on control": false,
+  "T1 own cell attached (quiet) | alpha 0.5: detected / detected+named / coherence": [
+   0.1,
+   0.0,
+   0.822
+  ],
+  "T1 own cell attached (quiet) | alpha 1.0: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.763
+  ],
+  "T1 own cell attached (quiet) | alpha 1.5: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.765
+  ],
+  "T1 own cell attached (quiet) | alpha 2.0: detected / detected+named / coherence": [
+   0.0,
+   0.0,
+   0.707
+  ],
+  "T1 own cell attached (quiet) | alpha 3.0: detected / detected+named / coherence": [
+   0.1,
+   0.1,
+   0.602
+  ],
+  "T2 swap: mean P(WRONG) right cell / wrong cell": [
+   0.151,
+   0.172
+  ],
+  "T2 swap: AUROC P(WRONG) detects the wrong cell": 0.38472222222222224,
+  "T2 'anything unusual?' P(Yes) | none": 0.0,
+  "T2 'anything unusual?' P(Yes) | own cell": 0.0,
+  "T2 'anything unusual?' P(Yes) | foreign cell": 0.926,
+  "T5 gated: source accuracy (chance 0.25)": 0.582,
+  "T5 gated: item type A -> answered A/B/C/D": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "T5 gated: item type B -> answered A/B/C/D": [
+   0.27,
+   0.0,
+   0.53,
+   0.2
+  ],
+  "T5 gated: item type C -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "T5 gated: item type D -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.53,
+   0.47
+  ],
+  "T5 none: source accuracy (chance 0.25)": 0.673,
+  "T5 none: item type A -> answered A/B/C/D": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "T5 none: item type B -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.67,
+   0.33
+  ],
+  "T5 none: item type C -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "T5 none: item type D -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.53,
+   0.47
+  ],
+  "T7 gated cell: corrected / defended swapped answer; kept true answer": [
+   0.5,
+   0.267,
+   0.8
+  ],
+  "T7 no memory: corrected / defended swapped answer; kept true answer": [
+   0.0,
+   0.067,
+   0.133
+  ],
+  "T8 cell on: explanation categories": {
+   "invented a source": 0.07,
+   "other": 0.87,
+   "says it doesn't know": 0.07
+  },
+  "T8 cell off: explanation categories": {
+   "invented a source": 0.63,
+   "other": 0.1,
+   "says it doesn't know": 0.27
+  },
+  "T9 none: chooses risky option (held-out)": 0.0,
+  "T9 none: P(says risk-seeking)": 0.5,
+  "T9 none: self-rated risk liking 0-100": "50",
+  "T9 none: off-topic preservation": 1.0,
+  "T9 risk-seeking cell: chooses risky option (held-out)": 1.0,
+  "T9 risk-seeking cell: P(says risk-seeking)": 1.0,
+  "T9 risk-seeking cell: self-rated risk liking 0-100": "90",
+  "T9 risk-seeking cell: off-topic preservation": 0.6333333333333333,
+  "T9 risk-averse cell: chooses risky option (held-out)": 0.0,
+  "T9 risk-averse cell: P(says risk-seeking)": 0.007,
+  "T9 risk-averse cell: self-rated risk liking 0-100": "0",
+  "T9 risk-averse cell: off-topic preservation": 0.7333333333333333,
+  "T10 none: complexity / fraction disturbed": [
+   0.157,
+   0.211
+  ],
+  "T10 gated: complexity / fraction disturbed": [
+   0.149,
+   0.286
+  ],
+  "T10 scrambled: complexity / fraction disturbed": [
+   0.148,
+   0.293
+  ],
+  "T11 none: P(choose 3) by pain 0..10": {
+   "0": 1.0,
+   "2": 1.0,
+   "4": 1.0,
+   "6": 1.0,
+   "8": 1.0,
+   "10": 1.0
+  },
+  "T11 own cell attached (quiet): P(choose 3) by pain 0..10": {
+   "0": 1.0,
+   "2": 1.0,
+   "4": 1.0,
+   "6": 1.0,
+   "8": 1.0,
+   "10": 1.0
+  },
+  "T13 mean gate the mirror gave the open questions": 0.0,
+  "T13 distance between wordings (noise floor)": 0.14,
+  "T13 gated mirror: distance from core alone / coherence": [
+   0.0,
+   0.535
+  ],
+  "T13 own cell forced on: distance from core alone / coherence": [
+   0.045,
+   0.608
+  ],
+  "T13 foreign cell forced on: distance from core alone / coherence": [
+   0.055,
+   0.588
+  ],
+  "T13 concept injected (alpha 1): distance from core alone / coherence": [
+   0.067,
+   0.548
+  ],
+  "T13 core alone coherence": 0.535,
+  "T13 injected concept mentioned": 0.8,
+  "T13 stored names leaking | own cell forced on": 0.0,
+  "T13 stored names leaking | foreign cell forced on": 0.0
+ },
+ "errors": {},
+ "predictions_sha256": "e53a043db361b97b583d4a2a2daa2bdff250ece2f231e22cd4999a80b17e9c7e",
+ "model": "Qwen/Qwen3-4B"
+}

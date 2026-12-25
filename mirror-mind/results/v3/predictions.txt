@@ -1,0 +1,11 @@
+
+Q216D Mirror Mind v3 predictions (edit before running)
+CONTENT vs ACTIVATION: verbal AUROC (stored vs never-told) with the right cell vs a wrong cell under the same gate.
+  Content reading predicts wrong-cell AUROC near 0.5. Activation reading predicts it stays near the right-cell value.
+  My expectation: activation reading (wrong-cell AUROC within 0.10 of right-cell AUROC).
+SAME WORDING: gated verbal AUROC stays above 0.75 once the wording leak is removed.
+SIGNAL ONLY: broadcasting the mirror signal with no cell gives verbal AUROC >= 0.85 vs stored label.
+BROADCAST CONTROLS: knowing direction beats random direction; shuffled signal falls below no-broadcast.
+PROBE: with identical wording, hidden-state probe AUROC exceeds verbal AUROC with the gated mirror; about 0.5 with no memory.
+FOREIGN MEMORY: v2's single-wording result does not replicate (own vs foreign AUROC 95% CI includes 0.5).
+SOURCE: stored facts are still almost never attributed to an earlier conversation (< 0.15).

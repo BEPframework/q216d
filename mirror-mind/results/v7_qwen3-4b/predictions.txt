@@ -1,0 +1,11 @@
+
+Q216D Mirror Mind v7 predictions (edit before running)
+DECOUPLED: with full-strength execution, recall on paraphrase/casual/typo rises to within 0.10 of routing accuracy,
+   and overall stored-question recall exceeds v6 gate-scaled execution (CI above 0).
+SIGNAL VS LABS: gate x content has higher AUROC than every baseline (retrieval cosine, margin, verbal 0-100, P(True),
+   self-consistency, hidden-state probe); the CI of (signal - best baseline) is above 0.
+LOOKALIKES: retrieval cosine assigns lookalike never-told entities higher confidence than gate x content does.
+SELECTIVE: at signal >= 0.5, accuracy of answers >= 0.95 while answering >= 0.70 of stored-fact questions,
+   with false answers on never-told and lookalike entities <= 0.05.
+NO DAMAGE: MMLU accuracy with mirror-routed gated cells is within 0.03 of no cell; a forced full-strength cell lowers it.
+SCALE: at 480 facts, routing accuracy and signal AUROC fall by no more than 0.05 from 120 facts.

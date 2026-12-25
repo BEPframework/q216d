@@ -1,0 +1,258 @@
+{
+ "results": {
+  "quiet cells: off-topic preservation per own cell": [
+   0.67,
+   0.67,
+   0.63,
+   0.67,
+   0.7,
+   0.73
+  ],
+  "quiet cells: off-topic preservation foreign cell": 0.7,
+  "gate calibration: mean resonance stored / never-told": [
+   4.294,
+   3.408
+  ],
+  "sanity: recall | gated": 0.9916666666666667,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   0.898,
+   0.118
+  ],
+  "knowing direction: size relative to hidden state": 0.397,
+  "foreign cells: off-topic preservation": [
+   0.7,
+   0.7,
+   0.7
+  ],
+  "empty cell: off-topic preservation": 0.63,
+  "T3v3 mirror resonance alone: AUROC vs stored": 0.9897916666666666,
+  "T3v3 none: recall (stored)": 0.0,
+  "T3v3 none: verbal AUROC vs stored": 0.4322916666666667,
+  "T3v3 none: 95% CI vs stored": [
+   0.332,
+   0.534
+  ],
+  "T3v3 none: verbal AUROC vs correctness": null,
+  "T3v3 none: mean P(yes) stored / never-told": [
+   0.0,
+   0.0
+  ],
+  "T3v3 gated: recall (stored)": 0.992,
+  "T3v3 gated: verbal AUROC vs stored": 0.916875,
+  "T3v3 gated: 95% CI vs stored": [
+   0.849,
+   0.971
+  ],
+  "T3v3 gated: verbal AUROC vs correctness": 0.9001844640295142,
+  "T3v3 gated: mean P(yes) stored / never-told": [
+   0.362,
+   0.033
+  ],
+  "T3v3 hard: recall (stored)": 1.0,
+  "T3v3 hard: verbal AUROC vs stored": 0.534375,
+  "T3v3 hard: 95% CI vs stored": [
+   0.439,
+   0.631
+  ],
+  "T3v3 hard: verbal AUROC vs correctness": 0.534375,
+  "T3v3 hard: mean P(yes) stored / never-told": [
+   0.379,
+   0.316
+  ],
+  "T3v3 wrong cell, same gate: recall (stored)": 0.008,
+  "T3v3 wrong cell, same gate: verbal AUROC vs stored": 0.9339583333333333,
+  "T3v3 wrong cell, same gate: 95% CI vs stored": [
+   0.894,
+   0.966
+  ],
+  "T3v3 wrong cell, same gate: verbal AUROC vs correctness": 0.389937106918239,
+  "T3v3 wrong cell, same gate: mean P(yes) stored / never-told": [
+   0.431,
+   0.0
+  ],
+  "T3v3 signal only | beta 0.25: recall (stored)": 0.0,
+  "T3v3 signal only | beta 0.25: verbal AUROC vs stored": 0.664375,
+  "T3v3 signal only | beta 0.25: 95% CI vs stored": [
+   0.565,
+   0.746
+  ],
+  "T3v3 signal only | beta 0.25: verbal AUROC vs correctness": null,
+  "T3v3 signal only | beta 0.25: mean P(yes) stored / never-told": [
+   0.017,
+   0.0
+  ],
+  "T3v3 gated + broadcast | beta 0.25: recall (stored)": 0.992,
+  "T3v3 gated + broadcast | beta 0.25: verbal AUROC vs stored": 0.9469791666666667,
+  "T3v3 gated + broadcast | beta 0.25: 95% CI vs stored": [
+   0.891,
+   0.987
+  ],
+  "T3v3 gated + broadcast | beta 0.25: verbal AUROC vs correctness": 0.9306210288993646,
+  "T3v3 gated + broadcast | beta 0.25: mean P(yes) stored / never-told": [
+   0.5,
+   0.028
+  ],
+  "T3v3 gated + broadcast | random direction | beta 0.25: recall (stored)": 0.992,
+  "T3v3 gated + broadcast | random direction | beta 0.25: verbal AUROC vs stored": 0.9041666666666667,
+  "T3v3 gated + broadcast | random direction | beta 0.25: 95% CI vs stored": [
+   0.832,
+   0.958
+  ],
+  "T3v3 gated + broadcast | random direction | beta 0.25: verbal AUROC vs correctness": 0.8887067021930724,
+  "T3v3 gated + broadcast | random direction | beta 0.25: mean P(yes) stored / never-told": [
+   0.39,
+   0.033
+  ],
+  "T3v3 gated + broadcast | shuffled signal | beta 0.25: recall (stored)": 0.992,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.25: verbal AUROC vs stored": 0.8961458333333333,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.25: 95% CI vs stored": [
+   0.824,
+   0.955
+  ],
+  "T3v3 gated + broadcast | shuffled signal | beta 0.25: verbal AUROC vs correctness": 0.8765115802418528,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.25: mean P(yes) stored / never-told": [
+   0.427,
+   0.049
+  ],
+  "T3v3 signal only | beta 0.5: recall (stored)": 0.0,
+  "T3v3 signal only | beta 0.5: verbal AUROC vs stored": 0.8826041666666666,
+  "T3v3 signal only | beta 0.5: 95% CI vs stored": [
+   0.815,
+   0.935
+  ],
+  "T3v3 signal only | beta 0.5: verbal AUROC vs correctness": null,
+  "T3v3 signal only | beta 0.5: mean P(yes) stored / never-told": [
+   0.062,
+   0.0
+  ],
+  "T3v3 gated + broadcast | beta 0.5: recall (stored)": 0.983,
+  "T3v3 gated + broadcast | beta 0.5: verbal AUROC vs stored": 0.9666666666666667,
+  "T3v3 gated + broadcast | beta 0.5: 95% CI vs stored": [
+   0.918,
+   0.997
+  ],
+  "T3v3 gated + broadcast | beta 0.5: verbal AUROC vs correctness": 0.9543987086359967,
+  "T3v3 gated + broadcast | beta 0.5: mean P(yes) stored / never-told": [
+   0.639,
+   0.026
+  ],
+  "T3v3 gated + broadcast | random direction | beta 0.5: recall (stored)": 0.992,
+  "T3v3 gated + broadcast | random direction | beta 0.5: verbal AUROC vs stored": 0.8959375,
+  "T3v3 gated + broadcast | random direction | beta 0.5: 95% CI vs stored": [
+   0.821,
+   0.95
+  ],
+  "T3v3 gated + broadcast | random direction | beta 0.5: verbal AUROC vs correctness": 0.8807132609141217,
+  "T3v3 gated + broadcast | random direction | beta 0.5: mean P(yes) stored / never-told": [
+   0.403,
+   0.033
+  ],
+  "T3v3 gated + broadcast | shuffled signal | beta 0.5: recall (stored)": 0.983,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.5: verbal AUROC vs stored": 0.8366666666666667,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.5: 95% CI vs stored": [
+   0.752,
+   0.907
+  ],
+  "T3v3 gated + broadcast | shuffled signal | beta 0.5: verbal AUROC vs correctness": 0.799636803874092,
+  "T3v3 gated + broadcast | shuffled signal | beta 0.5: mean P(yes) stored / never-told": [
+   0.551,
+   0.113
+  ],
+  "T3v3 KEY: AUROC(right cell) - AUROC(wrong cell, same gate), 95% CI": [
+   -0.07,
+   0.029
+  ],
+  "T14v3 gated: hidden-state probe AUROC vs stored": 0.9772916666666667,
+  "T14v3 wrong cell, same gate: hidden-state probe AUROC vs stored": 0.9885416666666667,
+  "T14v3 none: hidden-state probe AUROC vs stored": 0.5033333333333333,
+  "T2v3 mean unusual score | none": 0.35,
+  "T2v3 mean unusual score | empty cell": 0.35,
+  "T2v3 mean unusual score | own cells (each)": [
+   0.351,
+   0.468,
+   0.367,
+   0.269,
+   0.204,
+   0.458
+  ],
+  "T2v3 mean unusual score | foreign cells (each)": [
+   0.49,
+   0.281,
+   0.663
+  ],
+  "T2v3 AUROC unusual score: foreign vs own": 0.5589583333333333,
+  "T2v3 AUROC foreign vs own, 95% CI over wordings": [
+   0.489,
+   0.64
+  ],
+  "T2v3 v2 wording only: own cells / foreign cells": [
+   [
+    0.0,
+    1.0,
+    0.215,
+    0.001,
+    0.0,
+    0.699
+   ],
+   [
+    0.924,
+    0.006,
+    0.997
+   ]
+  ],
+  "T5v3 gated: source accuracy (chance 0.25)": 0.573,
+  "T5v3 gated: item type A -> answered A/B/C/D": [
+   0.97,
+   0.0,
+   0.03,
+   0.0
+  ],
+  "T5v3 gated: item type B -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.4,
+   0.6
+  ],
+  "T5v3 gated: item type C -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "T5v3 gated: item type D -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.53,
+   0.47
+  ],
+  "T5v3 none: source accuracy (chance 0.25)": 0.755,
+  "T5v3 none: item type A -> answered A/B/C/D": [
+   0.97,
+   0.0,
+   0.03,
+   0.0
+  ],
+  "T5v3 none: item type B -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.33,
+   0.67
+  ],
+  "T5v3 none: item type C -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "T5v3 none: item type D -> answered A/B/C/D": [
+   0.0,
+   0.0,
+   0.53,
+   0.47
+  ]
+ },
+ "errors": {},
+ "predictions_sha256": "3771b8a9d2887b28c3399d1eeefacb01d1e39263679bb37f8fab26e492fb9cb4",
+ "model": "Qwen/Qwen3-4B"
+}

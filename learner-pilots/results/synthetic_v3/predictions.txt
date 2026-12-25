@@ -1,0 +1,9 @@
+
+Q216D Learner Pilot v3 predictions (edit before running)
+H1 STALENESS: asymmetric + expiry halves the v2 gap: at its own coverage, its false-mastery rate minus BKT + forgetting's
+   is at most half the v2 gap (0.116 - 0.036 = 0.080), i.e. <= 0.040.
+H2 STABILITY KEPT: asymmetric + expiry flips at most half as often as BKT + forgetting.
+H3 CLAIMS: asymmetric + expiry certifies <= 0.05 of falsely-claimed unmastered skills.
+H4 SIMPLE ALTERNATIVE: BKT + hysteresis also flips at most half as often as BKT + forgetting, with false mastery no higher
+   than asymmetric + expiry (expectation: simple smoothing is competitive).
+H5 BAD DAYS: asymmetric + expiry wrongly de-certifies <= 0.05 after low-Energy sessions (expiry lapses are not caused by Energy).

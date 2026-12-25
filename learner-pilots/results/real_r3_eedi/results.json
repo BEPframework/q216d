@@ -1,0 +1,183 @@
+{
+ "results": {
+  "data source": "Lucy9999/NIPS34",
+  "students with >= 150 answers": 32255,
+  "students train / test": [
+   1080,
+   1080
+  ],
+  "answers used": 672401,
+  "share of answers with a confidence rating": 0.3731,
+  "share of rated answers that are high confidence": 0.7516,
+  "C0 accuracy high-confidence vs other rated": [
+   0.7816,
+   0.4582
+  ],
+  "sessions per student (median)": 24.0,
+  "share of labeled skill-states that are mastered": 0.5957,
+  "share of overconfident states among labeled states": 0.017,
+  "fitted Elo": {
+   "k_student": 0.2,
+   "k_skill": 0.4,
+   "decay": 0.03,
+   "anneal": 0.05
+  },
+  "Elo parameters at a grid edge": [
+   "k_student",
+   "k_skill"
+  ],
+  "next-answer AUROC, Elo ignore (test)": 0.8103,
+  "next-answer AUROC, Elo credulous (test)": 0.7382,
+  "next-answer AUROC, Elo weak (test)": 0.7906,
+  "shared training coverage target (Elo at 0.80)": 0.1388,
+  "test": {
+   "Hysteresis, ignores confidence (baseline)": {
+    "tuned on training students": {
+     "grant": 0.8,
+     "revoke": 0.7,
+     "train_false_mastery": 0.1564,
+     "train_coverage": 0.1558,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.1493,
+    "coverage of later-confirmed skills": 0.175,
+    "OVERCONFIDENT states certified (claimed sure, then failed)": 0.2436,
+    "confident-and-later-proven states certified": 0.6671,
+    "certificate flips per student": 44.87,
+    "revoked a later-proven skill after BAD session": 0.1782
+   },
+   "Hysteresis, credulous confidence": {
+    "tuned on training students": {
+     "grant": 0.85,
+     "revoke": 0.75,
+     "train_false_mastery": 0.2007,
+     "train_coverage": 0.1467,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.1842,
+    "coverage of later-confirmed skills": 0.1592,
+    "OVERCONFIDENT states certified (claimed sure, then failed)": 0.8104,
+    "confident-and-later-proven states certified": 0.9395,
+    "certificate flips per student": 57.75,
+    "revoked a later-proven skill after BAD session": 0.2534
+   },
+   "Hysteresis, confidence as weak evidence": {
+    "tuned on training students": {
+     "grant": 0.85,
+     "revoke": 0.65,
+     "train_false_mastery": 0.1528,
+     "train_coverage": 0.1402,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.1425,
+    "coverage of later-confirmed skills": 0.1577,
+    "OVERCONFIDENT states certified (claimed sure, then failed)": 0.3529,
+    "confident-and-later-proven states certified": 0.7484,
+    "certificate flips per student": 30.9,
+    "revoked a later-proven skill after BAD session": 0.102
+   },
+   "Q216D hybrid, ignores confidence": {
+    "tuned on training students": {
+     "tau_up": 1.0,
+     "tau_down": 0.6,
+     "expire_days": null,
+     "train_false_mastery": 0.1915,
+     "train_coverage": 0.103,
+     "reached_target": false
+    },
+    "false mastery (certified, then failed later)": 0.1956,
+    "coverage of later-confirmed skills": 0.1087,
+    "OVERCONFIDENT states certified (claimed sure, then failed)": 0.195,
+    "confident-and-later-proven states certified": 0.4303,
+    "certificate flips per student": 16.62,
+    "revoked a later-proven skill after BAD session": 0.0
+   },
+   "Q216D hybrid + confidence as untrusted channel": {
+    "tuned on training students": {
+     "tau_up": 1.0,
+     "tau_down": 0.6,
+     "expire_days": null,
+     "train_false_mastery": 0.2011,
+     "train_coverage": 0.1222,
+     "reached_target": false
+    },
+    "false mastery (certified, then failed later)": 0.1923,
+    "coverage of later-confirmed skills": 0.1278,
+    "OVERCONFIDENT states certified (claimed sure, then failed)": 0.2723,
+    "confident-and-later-proven states certified": 0.5978,
+    "certificate flips per student": 19.17,
+    "revoked a later-proven skill after BAD session": 0.0
+   },
+   "COMPARISONS (point estimate, 95% bootstrap CI over test students)": {
+    "C1 overconfident certified ratio credulous / baseline": 3.326,
+    "C2 overconfident certified: hybrid+conf - baseline": [
+     0.0286,
+     [
+      0.0014,
+      0.056
+     ]
+    ],
+    "C3 overconfident certified: hybrid+conf - weak-evidence": [
+     -0.0806,
+     [
+      -0.1058,
+      -0.0567
+     ]
+    ],
+    "C4 false mastery: hybrid+conf - hybrid": [
+     -0.0033,
+     [
+      -0.0089,
+      0.0024
+     ]
+    ],
+    "C5 false mastery: hybrid+conf - baseline": [
+     0.043,
+     [
+      0.0193,
+      0.0739
+     ]
+    ],
+    "false mastery: weak-evidence - baseline": [
+     -0.0068,
+     [
+      -0.0125,
+      -0.001
+     ]
+    ],
+    "coverage: hybrid+conf - baseline": [
+     -0.0473,
+     [
+      -0.0554,
+      -0.0381
+     ]
+    ],
+    "coverage: hybrid+conf - hybrid": [
+     0.019,
+     [
+      0.0164,
+      0.0219
+     ]
+    ],
+    "flips: hybrid+conf - baseline": [
+     -25.6972,
+     [
+      -28.2372,
+      -23.1939
+     ]
+    ],
+    "bad-session revocations: hybrid+conf - baseline": [
+     -0.1782,
+     [
+      -0.2088,
+      -0.1478
+     ]
+    ]
+   }
+  },
+  "runtime seconds": 451.9
+ },
+ "predictions_sha256": "5dad26c797ab8b80afbef839a9aa9cfb5dca57454f138cce683fd8e507d56207",
+ "quick": false,
+ "smoke": false
+}

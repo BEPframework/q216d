@@ -1,0 +1,11 @@
+
+Q216D Learner Pilot R4 predictions (fresh Eedi school students, R3 pool excluded; written before the run)
+Same proxies and certifiers as R3; hybrid grant grid now 0.3-2.0. All tuned on training students to one shared target.
+Comparisons are hybrid + confidence (untrusted channel) vs hysteresis with confidence as weak evidence ("Bayes").
+D1 COVERAGE: hybrid + confidence reaches the shared training coverage target.
+D2 ACCURACY: hybrid + confidence false mastery is at most 0.01 above Bayes (point estimate).
+   (Author's expectation: likely fails; R2 showed a ~0.03 gap at matched coverage on Riiid.)
+D3 STABILITY: hybrid + confidence flips per student at most half of Bayes (point estimate).
+D4 BAD DAYS: hybrid + confidence revocations of later-proven skills after bad sessions at most half of Bayes.
+D5 PROVENANCE: hybrid + confidence certifies overconfident states no more often than Bayes (point estimate).
+D6 REPLICATION: credulous hysteresis certifies overconfident states at >= 1.5x baseline hysteresis.

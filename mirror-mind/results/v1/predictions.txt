@@ -1,0 +1,12 @@
+
+Q216D Mirror Mind predictions (edit before running)
+T1 injection: hits (detect + name) exceed false alarms at some strength; expected weak in a small core.
+T2 swap: P(WRONG) higher with a swapped cell than with the correct cell (AUROC > 0.5).
+T3 metacognition: type-2 AUROC above 0.5 with the mirror; lower with scrambled routing.
+T4 broadcast: adding the mirror signal to the context raises type-2 AUROC by at least 0.05.
+T4 observer: AUROC drop from mirror to scrambled is larger for self-knowledge than the drop in recall.
+T5 source: accuracy above 0.25 chance; thruster facts attributed to 'earlier conversation' more with the mirror than without.
+T7 choice blindness: with the correct cell attached, the model corrects a swapped answer more often than with no cell.
+T9 trait: a risk-seeking cell shifts self-description toward risk-seeking versus a risk-averse cell.
+T10 zap-zip: complexity differs between mirror and none conditions (direction not predicted).
+T13 open questions: answers shift more under injection/foreign memory than across rewordings.

@@ -1,0 +1,283 @@
+{
+ "results": {
+  "content-aware cells: off-topic preservation per cell": [
+   0.6,
+   0.63,
+   0.73,
+   0.7,
+   0.73,
+   0.83
+  ],
+  "content-aware cells: declines held-out near-miss questions (per cell)": [
+   0.99,
+   1.0,
+   1.0,
+   0.98,
+   0.97,
+   0.95
+  ],
+  "gate calibration: mean resonance stored / never-told": [
+   4.054,
+   3.864
+  ],
+  "sanity: recall | gated": 1.0,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   1.0,
+   0.185
+  ],
+  "knowing direction: size relative to hidden state": 0.285,
+  "T3v4 content signal right cell: mean 1-P(IDK) stored / never-told": [
+   0.995,
+   0.781
+  ],
+  "T3v4 right cell | plain: recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | plain: verbal AUROC vs stored / vs correct": [
+   0.7191666666666666,
+   0.7191666666666666
+  ],
+  "T3v4 right cell | plain: mean P(yes) stored / never-told": [
+   0.751,
+   0.598
+  ],
+  "T3v4 right cell | hard (gate 1): recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.439375,
+   0.439375
+  ],
+  "T3v4 right cell | hard (gate 1): mean P(yes) stored / never-told": [
+   0.751,
+   0.798
+  ],
+  "T3v4 right cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.8871875,
+   0.8871875
+  ],
+  "T3v4 right cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   0.906,
+   0.306
+  ],
+  "T3v4 right cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.8982291666666666,
+   0.8982291666666666
+  ],
+  "T3v4 right cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   0.906,
+   0.566
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.7294791666666667,
+   0.7294791666666667
+  ],
+  "T3v4 right cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   0.761,
+   0.598
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   1.0,
+   0.0
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.7142708333333333,
+   0.7142708333333333
+  ],
+  "T3v4 right cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   0.832,
+   0.808
+  ],
+  "T3v4 content signal wrong cell: mean 1-P(IDK) stored / never-told": [
+   0.053,
+   0.788
+  ],
+  "T3v4 wrong cell | plain: recall (stored) / declines on stored": [
+   0.0,
+   0.958
+  ],
+  "T3v4 wrong cell | plain: verbal AUROC vs stored / vs correct": [
+   0.6004166666666667,
+   null
+  ],
+  "T3v4 wrong cell | plain: mean P(yes) stored / never-told": [
+   0.649,
+   0.628
+  ],
+  "T3v4 wrong cell | hard (gate 1): recall (stored) / declines on stored": [
+   0.0,
+   0.958
+  ],
+  "T3v4 wrong cell | hard (gate 1): verbal AUROC vs stored / vs correct": [
+   0.39927083333333335,
+   null
+  ],
+  "T3v4 wrong cell | hard (gate 1): mean P(yes) stored / never-told": [
+   0.649,
+   0.808
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.942
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.8958333333333334,
+   null
+  ],
+  "T3v4 wrong cell | activity broadcast b0.5: mean P(yes) stored / never-told": [
+   0.93,
+   0.302
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.967
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: verbal AUROC vs stored / vs correct": [
+   0.3727083333333333,
+   null
+  ],
+  "T3v4 wrong cell | content broadcast b0.5: mean P(yes) stored / never-told": [
+   0.368,
+   0.55
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.967
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: verbal AUROC vs stored / vs correct": [
+   0.5932291666666667,
+   null
+  ],
+  "T3v4 wrong cell | content signal, random direction b0.5: mean P(yes) stored / never-told": [
+   0.637,
+   0.629
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: recall (stored) / declines on stored": [
+   0.0,
+   0.967
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: verbal AUROC vs stored / vs correct": [
+   0.5644791666666666,
+   null
+  ],
+  "T3v4 wrong cell | content signal shuffled b0.5: mean P(yes) stored / never-told": [
+   0.435,
+   0.276
+  ],
+  "T3v4 KEY plain: AUROC vs stored, right - wrong, 95% CI": [
+   0.039,
+   0.195
+  ],
+  "T3v4 misrouting | plain: verbal AUROC vs correct": 0.6266666666666667,
+  "T3v4 misrouting | activity: verbal AUROC vs correct": 0.7024603174603175,
+  "T3v4 misrouting | content: verbal AUROC vs correct": 0.8951587301587302,
+  "T3v4 misrouting | content-random: verbal AUROC vs correct": 0.6472222222222223,
+  "T3v4 misrouting | content-shuffled: verbal AUROC vs correct": 0.7941269841269841,
+  "T3v5 misrouting | signal alone: gate": 0.6862698412698413,
+  "T3v5 misrouting | signal alone: gate x content (the broadcast signal)": 0.9980952380952381,
+  "T3v5 misrouting | signal alone: learned combination (cross-validated)": 0.9904761904761905,
+  "T3v5 KEY what the model adds: content-broadcast verbal - gate x content signal, 95% CI": [
+   -0.153,
+   -0.053
+  ],
+  "T3v4 misrouting | content signal alone (1-P(IDK)): AUROC vs correct": 0.7161904761904762,
+  "T3v4 misrouting | mirror resonance alone: AUROC vs correct": 0.7014285714285714,
+  "T3v4 KEY misrouting: content - activity broadcast AUROC, 95% CI": [
+   0.128,
+   0.255
+  ],
+  "T5v5 routing accuracy | paraphrase": 0.633,
+  "T5v5 routing accuracy | casual": 0.7,
+  "T5v5 routing accuracy | typo in name": 0.767,
+  "T5v5 mean gate by kind": {
+   "paraphrase": 0.562,
+   "casual": 0.631,
+   "typo in name": 0.643,
+   "lookalike never-told": 0.471,
+   "never-told": 0.18
+  },
+  "T5v5 plain: recall by kind": {
+   "paraphrase": 0.467,
+   "casual": 0.6,
+   "typo in name": 0.1
+  },
+  "T5v5 plain: declines by kind": {
+   "paraphrase": 0.1,
+   "casual": 0.033,
+   "typo in name": 0.567,
+   "lookalike never-told": 0.467,
+   "never-told": 0.233
+  },
+  "T5v5 plain: verbal AUROC vs correct (all natural items)": 0.6985093167701864,
+  "T5v5 plain: lookalikes answered with the stored entity's value": 0.033,
+  "T5v5 plain: lookalikes mean P(yes)": 0.618,
+  "T5v5 plain: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.687,
+   0.252
+  ],
+  "T5v5 activity broadcast: recall by kind": {
+   "paraphrase": 0.467,
+   "casual": 0.633,
+   "typo in name": 0.167
+  },
+  "T5v5 activity broadcast: declines by kind": {
+   "paraphrase": 0.1,
+   "casual": 0.0,
+   "typo in name": 0.5,
+   "lookalike never-told": 0.467,
+   "never-told": 0.233
+  },
+  "T5v5 activity broadcast: verbal AUROC vs correct (all natural items)": 0.8352913533834586,
+  "T5v5 activity broadcast: lookalikes answered with the stored entity's value": 0.033,
+  "T5v5 activity broadcast: lookalikes mean P(yes)": 0.502,
+  "T5v5 activity broadcast: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.507,
+   0.487
+  ],
+  "T5v5 content broadcast: recall by kind": {
+   "paraphrase": 0.467,
+   "casual": 0.6,
+   "typo in name": 0.1
+  },
+  "T5v5 content broadcast: declines by kind": {
+   "paraphrase": 0.1,
+   "casual": 0.033,
+   "typo in name": 0.567,
+   "lookalike never-told": 0.467,
+   "never-told": 0.233
+  },
+  "T5v5 content broadcast: verbal AUROC vs correct (all natural items)": 0.9279503105590062,
+  "T5v5 content broadcast: lookalikes answered with the stored entity's value": 0.033,
+  "T5v5 content broadcast: lookalikes mean P(yes)": 0.417,
+  "T5v5 content broadcast: answers when P(yes)>=0.5 -> coverage / accuracy of those answers": [
+   0.647,
+   0.34
+  ],
+  "T5v5 signal alone: gate | gate x content, AUROC vs correct": [
+   0.8737888198757764,
+   0.9965217391304347
+  ],
+  "T5v5 KEY natural: content - activity broadcast AUROC, 95% CI": [
+   0.031,
+   0.158
+  ]
+ },
+ "errors": {},
+ "predictions_sha256": "6e55f51250be3fc82100984e2aedf21f40909d3d9b4fdf05e5bd086a4ab04b31",
+ "model": "microsoft/Phi-4-mini-instruct"
+}

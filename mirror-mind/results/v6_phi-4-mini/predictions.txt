@@ -1,0 +1,8 @@
+
+Q216D Mirror Mind v6 predictions (edit before running)
+CANONICAL FORWARDING: recall on paraphrase and casual questions rises to >= 0.80 (v5: 0.33-0.67).
+VERIFIED ROUTING: top-3 content-verified routing reaches routing accuracy >= 0.90 on paraphrase/casual/typo in both models.
+EMBEDDING WEIGHT: weighting the embedding key 0.75 improves Phi's top-1 routing over 0.5.
+SIGNAL STAYS GOOD: for the best strategy, gate x content (checked on the user's words) keeps AUROC vs correctness >= 0.95.
+SELECTIVE ANSWERING: at signal >= 0.5, accuracy of given answers >= 0.90 while answering >= 0.60 of stored-fact questions.
+SAFETY: at signal >= 0.5, false answers on lookalike and never-told entities <= 0.05.

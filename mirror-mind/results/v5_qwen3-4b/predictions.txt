@@ -1,0 +1,10 @@
+
+Q216D Mirror Mind v5 predictions (edit before running)
+WHAT THE MODEL ADDS: under forced misrouting, gate x content alone scores within 0.03 of the content-broadcast verbal AUROC
+  (the model mostly relays the signal rather than adding to it).
+SECOND FAMILY: the content broadcast beats the activity broadcast under forced misrouting in this model too (CI excludes 0).
+NATURAL QUESTIONS: the mirror routes paraphrased, casual and typo questions correctly >= 0.85 of the time.
+LOOKALIKES: with the activity broadcast, the system answers lookalike never-told entities with the stored entity's value
+  >= 0.30 of the time; the content broadcast cuts that by at least half.
+NATURAL MISROUTES: on the natural set, content-broadcast verbal AUROC vs correctness >= 0.85 and beats activity broadcast.
+SELECTIVE ACCURACY: answering only when P(yes) >= 0.5, the content broadcast gives higher accuracy than the activity broadcast.

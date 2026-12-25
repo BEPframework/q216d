@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Q216D research code: engine, architecture tests, honesty rules and formal proofs"
+title: "Q216D research code: engine, memory benchmark, architecture tests, honesty rules and formal proofs"
 type: software
 authors:
   - family-names: Quiroz
     given-names: Nicolas Brian
     orcid: "https://orcid.org/0009-0003-8431-0048"
     affiliation: "Independent Researcher"
-version: "0.2.0"
-doi: 10.5281/zenodo.25588837
+version: "0.3.0"
 license: MIT
 repository-code: "https://github.com/BEPframework/q216d"
 keywords:
@@ -27,6 +26,10 @@ keywords:
   - authority bias
   - negative results
   - open science
+  - AI memory
+  - memory poisoning
+  - provenance
+  - benchmark
 references:
   - type: article
     title: "Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines"

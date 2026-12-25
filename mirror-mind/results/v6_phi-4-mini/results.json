@@ -1,0 +1,197 @@
+{
+ "results": {
+  "content-aware cells: off-topic preservation per cell": [
+   0.6,
+   0.63,
+   0.73,
+   0.7,
+   0.73,
+   0.83
+  ],
+  "content-aware cells: declines held-out near-miss questions (per cell)": [
+   0.99,
+   1.0,
+   1.0,
+   0.98,
+   0.97,
+   0.95
+  ],
+  "gate calibration: mean resonance stored / never-told": [
+   4.054,
+   3.864
+  ],
+  "sanity: recall | gated": 1.0,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   1.0,
+   0.185
+  ],
+  "knowing direction: size relative to hidden state": 0.285,
+  "T6 mirror w_emb=0.5: mean gate stored / never-told / lookalike": [
+   0.709,
+   0.18,
+   0.471
+  ],
+  "T6 S1 top-1, user words (v5) | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.633,
+   "casual": 0.7,
+   "typo in name": 0.767
+  },
+  "T6 S1 top-1, user words (v5) | recall": {
+   "standard wording": 1.0,
+   "paraphrase": 0.467,
+   "casual": 0.6,
+   "typo in name": 0.1
+  },
+  "T6 S1 top-1, user words (v5) | signal AUROC vs correct": 0.9977257525083612,
+  "T6 S1 top-1, user words (v5) | answer if signal>=0.3: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.942,
+   0.542,
+   0.017
+  ],
+  "T6 S1 top-1, user words (v5) | answer if signal>=0.5: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.985,
+   0.542,
+   0.017
+  ],
+  "T6 S1 top-1, user words (v5) | answer if signal>=0.7: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.984,
+   0.508,
+   0.017
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.5 | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.633,
+   "casual": 0.7,
+   "typo in name": 0.767
+  },
+  "T6 S2 top-1, canonical | w_emb 0.5 | recall": {
+   "standard wording": 1.0,
+   "paraphrase": 0.567,
+   "casual": 0.633,
+   "typo in name": 0.633
+  },
+  "T6 S2 top-1, canonical | w_emb 0.5 | signal AUROC vs correct": 0.9644582043343654,
+  "T6 S2 top-1, canonical | w_emb 0.5 | answer if signal>=0.3: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.986,
+   0.567,
+   0.017
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.5 | answer if signal>=0.5: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.985,
+   0.542,
+   0.017
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.5 | answer if signal>=0.7: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.984,
+   0.508,
+   0.017
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.633,
+   "casual": 0.7,
+   "typo in name": 0.6
+  },
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | recall": {
+   "standard wording": 1.0,
+   "paraphrase": 0.567,
+   "casual": 0.633,
+   "typo in name": 0.467
+  },
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | signal AUROC vs correct": 0.963625,
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | answer if signal>=0.3: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.944,
+   0.567,
+   0.033
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | answer if signal>=0.5: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.956,
+   0.542,
+   0.033
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.5 | answer if signal>=0.7: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.968,
+   0.508,
+   0.033
+  ],
+  "T6 S3 w0.5 | verbal AUROC with content broadcast": 0.8818125,
+  "T6 mirror w_emb=0.75: mean gate stored / never-told / lookalike": [
+   0.679,
+   0.108,
+   0.343
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.75 | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.9,
+   "casual": 1.0,
+   "typo in name": 0.833
+  },
+  "T6 S2 top-1, canonical | w_emb 0.75 | recall": {
+   "standard wording": 1.0,
+   "paraphrase": 0.567,
+   "casual": 0.667,
+   "typo in name": 0.567
+  },
+  "T6 S2 top-1, canonical | w_emb 0.75 | signal AUROC vs correct": 0.9512648809523809,
+  "T6 S2 top-1, canonical | w_emb 0.75 | answer if signal>=0.3: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   1.0,
+   0.558,
+   0.0
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.75 | answer if signal>=0.5: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   1.0,
+   0.533,
+   0.0
+  ],
+  "T6 S2 top-1, canonical | w_emb 0.75 | answer if signal>=0.7: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   1.0,
+   0.483,
+   0.0
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.9,
+   "casual": 1.0,
+   "typo in name": 0.7
+  },
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | recall": {
+   "standard wording": 1.0,
+   "paraphrase": 0.567,
+   "casual": 0.667,
+   "typo in name": 0.433
+  },
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | signal AUROC vs correct": 0.954625,
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | answer if signal>=0.3: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.985,
+   0.558,
+   0.017
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | answer if signal>=0.5: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.985,
+   0.533,
+   0.017
+  ],
+  "T6 S3 top-3 verified, canonical | w_emb 0.75 | answer if signal>=0.7: accuracy of answers / share of stored answered correctly / false answers on never-told+lookalike": [
+   0.983,
+   0.483,
+   0.017
+  ],
+  "T6 KEY recall S2 w0.5 - S1, 95% CI (stored questions)": [
+   0.1,
+   0.242
+  ],
+  "T6 KEY recall S3 w0.5 - S2 w0.5, 95% CI (stored questions)": [
+   -0.083,
+   0.0
+  ],
+  "T6 KEY recall S3 w0.75 - S3 w0.5, 95% CI (stored questions)": [
+   -0.05,
+   0.042
+  ]
+ },
+ "errors": {},
+ "predictions_sha256": "6cfb83a37bbfde1978d8fdfd07e27aee5d885809785920f915607e43be6f1165",
+ "model": "microsoft/Phi-4-mini-instruct"
+}

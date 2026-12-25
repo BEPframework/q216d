@@ -1,0 +1,324 @@
+{
+ "results": {
+  "weekly | fitted BKT + forgetting": {
+   "init": 0.02,
+   "learn": 0.05,
+   "slip": 0.15,
+   "guess": 0.2,
+   "forget": 0.005
+  },
+  "weekly | fitted parameters at a grid edge": [
+   "init"
+  ],
+  "sparse | fitted BKT + forgetting": {
+   "init": 0.05,
+   "learn": 0.02,
+   "slip": 0.25,
+   "guess": 0.2,
+   "forget": 0.005
+  },
+  "sparse | fitted parameters at a grid edge": [
+   "learn",
+   "slip"
+  ],
+  "by schedule": {
+   "weekly": {
+    "BKT + forgetting": {
+     "tuned on training learners": {
+      "threshold": 0.925,
+      "train_false_mastery": 0.0191,
+      "train_coverage": 0.6932,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0191,
+     "coverage of truly mastered": 0.6993,
+     "certification flips per learner": 15.53,
+     "wrongful de-certification after low-Energy session": 0.0704,
+     "falsely-claimed unmastered skills certified": 0.0232,
+     "tracking AUROC vs true mastery": 0.9551,
+     "next-answer AUROC": 0.7923,
+     "delayed test AUROC": 0.9193
+    },
+    "BKT credulous (believes self-claims)": {
+     "tuned on training learners": {
+      "threshold": 0.925,
+      "train_false_mastery": 0.0357,
+      "train_coverage": 0.7006,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0351,
+     "coverage of truly mastered": 0.7084,
+     "certification flips per learner": 17.86,
+     "wrongful de-certification after low-Energy session": 0.0725,
+     "falsely-claimed unmastered skills certified": 0.2654,
+     "tracking AUROC vs true mastery": 0.9498,
+     "next-answer AUROC": 0.7879,
+     "delayed test AUROC": 0.9142
+    },
+    "BKT + hysteresis": {
+     "tuned on training learners": {
+      "grant": 0.95,
+      "revoke": 0.85,
+      "train_false_mastery": 0.0195,
+      "train_coverage": 0.6989,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0201,
+     "coverage of truly mastered": 0.7057,
+     "certification flips per learner": 13.07,
+     "wrongful de-certification after low-Energy session": 0.0478,
+     "falsely-claimed unmastered skills certified": 0.0279,
+     "tracking AUROC vs true mastery": 0.9551,
+     "next-answer AUROC": 0.7923,
+     "delayed test AUROC": 0.9193
+    },
+    "Hybrid": {
+     "tuned on training learners": {
+      "tau_up": 1.2,
+      "tau_down": 0.3,
+      "expire": null,
+      "train_false_mastery": 0.0302,
+      "train_coverage": 0.6737,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0289,
+     "coverage of truly mastered": 0.683,
+     "certification flips per learner": 10.99,
+     "wrongful de-certification after low-Energy session": 0.015,
+     "falsely-claimed unmastered skills certified": 0.0481,
+     "tracking AUROC vs true mastery": 0.9542,
+     "next-answer AUROC": 0.7923,
+     "delayed test AUROC": 0.9255
+    },
+    "Hybrid + Energy (same settings)": {
+     "tuned on training learners": {
+      "same_as": "Hybrid"
+     },
+     "false mastery (share of certified that are wrong)": 0.032,
+     "coverage of truly mastered": 0.703,
+     "certification flips per learner": 10.85,
+     "wrongful de-certification after low-Energy session": 0.006,
+     "falsely-claimed unmastered skills certified": 0.0582,
+     "tracking AUROC vs true mastery": 0.9567,
+     "next-answer AUROC": 0.7924,
+     "delayed test AUROC": 0.9231
+    },
+    "COMPARISONS (point estimate, 95% bootstrap CI over test learners)": {
+     "false mastery: Hybrid - BKT": [
+      0.0098,
+      [
+       0.0073,
+       0.0128
+      ]
+     ],
+     "false mastery: Hysteresis - Hybrid": [
+      -0.0088,
+      [
+       -0.0117,
+       -0.0063
+      ]
+     ],
+     "false mastery: Hybrid+Energy - BKT": [
+      0.0129,
+      [
+       0.0099,
+       0.0161
+      ]
+     ],
+     "coverage: Hybrid - BKT": [
+      -0.0163,
+      [
+       -0.0226,
+       -0.0102
+      ]
+     ],
+     "coverage: Hybrid - Hysteresis": [
+      -0.0227,
+      [
+       -0.0287,
+       -0.0168
+      ]
+     ],
+     "flips per learner: Hybrid - BKT": [
+      -4.535,
+      [
+       -5.075,
+       -4.015
+      ]
+     ],
+     "flips per learner: Hybrid - Hysteresis": [
+      -2.075,
+      [
+       -2.4451,
+       -1.735
+      ]
+     ],
+     "wrongful de-certification: Hybrid - BKT": [
+      -0.0554,
+      [
+       -0.0628,
+       -0.0478
+      ]
+     ],
+     "wrongful de-certification: Hybrid - Hysteresis": [
+      -0.0328,
+      [
+       -0.0388,
+       -0.0267
+      ]
+     ]
+    }
+   },
+   "sparse": {
+    "BKT + forgetting": {
+     "tuned on training learners": {
+      "threshold": 0.825,
+      "train_false_mastery": 0.1103,
+      "train_coverage": 0.4103,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0927,
+     "coverage of truly mastered": 0.4472,
+     "certification flips per learner": 6.25,
+     "wrongful de-certification after low-Energy session": 0.0287,
+     "falsely-claimed unmastered skills certified": 0.0227,
+     "tracking AUROC vs true mastery": 0.9009,
+     "next-answer AUROC": 0.7013,
+     "delayed test AUROC": 0.883
+    },
+    "BKT credulous (believes self-claims)": {
+     "tuned on training learners": {
+      "threshold": 0.725,
+      "train_false_mastery": 0.2345,
+      "train_coverage": 0.5049,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.223,
+     "coverage of truly mastered": 0.5396,
+     "certification flips per learner": 10.73,
+     "wrongful de-certification after low-Energy session": 0.0377,
+     "falsely-claimed unmastered skills certified": 0.5594,
+     "tracking AUROC vs true mastery": 0.8783,
+     "next-answer AUROC": 0.6882,
+     "delayed test AUROC": 0.8756
+    },
+    "BKT + hysteresis": {
+     "tuned on training learners": {
+      "grant": 0.85,
+      "revoke": 0.65,
+      "train_false_mastery": 0.1101,
+      "train_coverage": 0.4083,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.0944,
+     "coverage of truly mastered": 0.445,
+     "certification flips per learner": 5.41,
+     "wrongful de-certification after low-Energy session": 0.0197,
+     "falsely-claimed unmastered skills certified": 0.0227,
+     "tracking AUROC vs true mastery": 0.9009,
+     "next-answer AUROC": 0.7013,
+     "delayed test AUROC": 0.883
+    },
+    "Hybrid": {
+     "tuned on training learners": {
+      "tau_up": 0.6,
+      "tau_down": 0.3,
+      "expire": 10,
+      "train_false_mastery": 0.1282,
+      "train_coverage": 0.4293,
+      "reached_target": true
+     },
+     "false mastery (share of certified that are wrong)": 0.1126,
+     "coverage of truly mastered": 0.4586,
+     "certification flips per learner": 18.23,
+     "wrongful de-certification after low-Energy session": 0.1515,
+     "falsely-claimed unmastered skills certified": 0.0396,
+     "tracking AUROC vs true mastery": 0.9,
+     "next-answer AUROC": 0.7013,
+     "delayed test AUROC": 0.8816
+    },
+    "Hybrid + Energy (same settings)": {
+     "tuned on training learners": {
+      "same_as": "Hybrid"
+     },
+     "false mastery (share of certified that are wrong)": 0.1174,
+     "coverage of truly mastered": 0.4687,
+     "certification flips per learner": 18.75,
+     "wrongful de-certification after low-Energy session": 0.1496,
+     "falsely-claimed unmastered skills certified": 0.0421,
+     "tracking AUROC vs true mastery": 0.9015,
+     "next-answer AUROC": 0.7007,
+     "delayed test AUROC": 0.884
+    },
+    "COMPARISONS (point estimate, 95% bootstrap CI over test learners)": {
+     "false mastery: Hybrid - BKT": [
+      0.0198,
+      [
+       0.0102,
+       0.0305
+      ]
+     ],
+     "false mastery: Hysteresis - Hybrid": [
+      -0.0182,
+      [
+       -0.0283,
+       -0.0087
+      ]
+     ],
+     "false mastery: Hybrid+Energy - BKT": [
+      0.0246,
+      [
+       0.0148,
+       0.0347
+      ]
+     ],
+     "coverage: Hybrid - BKT": [
+      0.0113,
+      [
+       0.0012,
+       0.022
+      ]
+     ],
+     "coverage: Hybrid - Hysteresis": [
+      0.0136,
+      [
+       0.0035,
+       0.0249
+      ]
+     ],
+     "flips per learner: Hybrid - BKT": [
+      11.985,
+      [
+       10.56,
+       13.48
+      ]
+     ],
+     "flips per learner: Hybrid - Hysteresis": [
+      12.83,
+      [
+       11.3447,
+       14.4352
+      ]
+     ],
+     "wrongful de-certification: Hybrid - BKT": [
+      0.1228,
+      [
+       0.1037,
+       0.1402
+      ]
+     ],
+     "wrongful de-certification: Hybrid - Hysteresis": [
+      0.1318,
+      [
+       0.1148,
+       0.1488
+      ]
+     ]
+    }
+   }
+  },
+  "runtime seconds": 236.8
+ },
+ "predictions_sha256": "137373de15fcee3ff99d0648aa268130069f9c039fb00c21110665707430cde1",
+ "quick": false
+}

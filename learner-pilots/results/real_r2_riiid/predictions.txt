@@ -1,0 +1,12 @@
+
+Q216D Learner Pilot R2 predictions (real Riiid learners, new user sample; written before the run)
+Base = Elo-style tracing with question difficulty (difficulties from non-test students only).
+Same proxies as R1: mastered = >=3 of next 4 answers on the skill correct; bad session = >=6 answers and accuracy
+>=0.20 below the student's norm. All certifiers tuned on training students to one shared training coverage target.
+P1 BASE: Elo next-answer AUROC on test students >= 0.70 and higher than BKT's.
+P2 BETTER BASE: Elo-threshold false mastery is lower than BKT-threshold false mastery (point estimate).
+P3 STABILITY KEPT: Hybrid(Elo) flips per student at most half of Elo-threshold's, and its revocations of later-proven
+   skills after bad sessions at most half of Elo-threshold's (95% CI of the difference below 0).
+P4 COST: Hybrid(Elo) false mastery minus Elo-threshold's is at most 0.02 (point estimate).
+P5 VS HYSTERESIS: Hybrid(Elo) bad-session revocations are lower than Elo + hysteresis (95% CI below 0).
+P6 RESPONSE-TIME ENERGY: Hybrid(Elo) + Energy has fewer bad-session revocations than Hybrid(Elo) (95% CI below 0).

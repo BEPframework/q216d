@@ -1,0 +1,13 @@
+
+Q216D Learner Pilot R1 predictions (real Riiid learners; written before the run)
+Basis: simulated v4 (weekly practice). Proxies: mastery = >=3 of next 4 answers on the skill correct;
+bad session = >=6 answers and accuracy >=0.20 below the student's overall accuracy.
+All certifiers tuned on training students to the same training coverage.
+R1 BAD DAYS: hybrid de-certifies later-confirmed skills after bad sessions at most half as often as BKT
+   (point estimate), and the 95% CI of the difference is below 0.
+R2 STABILITY: hybrid flips per student are lower than BKT's (95% CI below 0).
+R3 COST: hybrid false mastery is higher than BKT's by at most 0.02 (point estimate <= 0.02).
+R4 VS HYSTERESIS: hybrid de-certifies after bad sessions less often than hysteresis (95% CI below 0).
+R5 SPECIFICITY: hybrid's reduction in de-certification of later-confirmed skills is larger after bad sessions than after
+   normal sessions (ratio hybrid/BKT lower for bad sessions).
+R6 ENERGY: hybrid + Energy de-certifies after bad sessions less often than hybrid (point estimate).

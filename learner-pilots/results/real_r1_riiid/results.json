@@ -1,0 +1,156 @@
+{
+ "results": {
+  "users train / test": [
+   1997,
+   1997
+  ],
+  "answers used": 2575137,
+  "sessions per user (median)": 28.0,
+  "share of sessions that are bad": 0.0611,
+  "share of labeled skill-states that are mastered": 0.5443,
+  "fitted BKT + forgetting": {
+   "init": 0.3,
+   "learn": 0.05,
+   "slip": 0.2,
+   "guess": 0.5,
+   "forget": 0.005
+  },
+  "fitted parameters at a grid edge": [
+   "guess"
+  ],
+  "next-answer AUROC, BKT plain (test)": 0.5888,
+  "next-answer AUROC, BKT energy (test)": 0.5883,
+  "training coverage target (BKT at 0.80)": 0.1412,
+  "test": {
+   "BKT + forgetting": {
+    "tuned on training students": {
+     "threshold": 0.775,
+     "train_false_mastery": 0.2929,
+     "train_coverage": 0.1564,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.2896,
+    "coverage of later-confirmed skills": 0.1608,
+    "certificate flips per student": 32.78,
+    "de-certification of later-confirmed skills after BAD sessions": 0.0643,
+    "de-certification of later-confirmed skills after NORMAL sessions": 0.0415
+   },
+   "BKT + forgetting + Energy (same threshold)": {
+    "tuned on training students": {},
+    "false mastery (certified, then failed later)": 0.2908,
+    "coverage of later-confirmed skills": 0.1622,
+    "certificate flips per student": 33.05,
+    "de-certification of later-confirmed skills after BAD sessions": 0.0616,
+    "de-certification of later-confirmed skills after NORMAL sessions": 0.0413
+   },
+   "BKT + hysteresis": {
+    "tuned on training students": {
+     "grant": 0.85,
+     "revoke": 0.65,
+     "train_false_mastery": 0.2888,
+     "train_coverage": 0.1422,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.284,
+    "coverage of later-confirmed skills": 0.1476,
+    "certificate flips per student": 15.62,
+    "de-certification of later-confirmed skills after BAD sessions": 0.0319,
+    "de-certification of later-confirmed skills after NORMAL sessions": 0.0132
+   },
+   "Hybrid": {
+    "tuned on training students": {
+     "tau_up": 1.5,
+     "tau_down": 0.3,
+     "expire_days": null,
+     "train_false_mastery": 0.3053,
+     "train_coverage": 0.1448,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.3029,
+    "coverage of later-confirmed skills": 0.1494,
+    "certificate flips per student": 11.86,
+    "de-certification of later-confirmed skills after BAD sessions": 0.0111,
+    "de-certification of later-confirmed skills after NORMAL sessions": 0.0054
+   },
+   "Hybrid + Energy (same settings)": {
+    "tuned on training students": {},
+    "false mastery (certified, then failed later)": 0.3034,
+    "coverage of later-confirmed skills": 0.1509,
+    "certificate flips per student": 11.99,
+    "de-certification of later-confirmed skills after BAD sessions": 0.0102,
+    "de-certification of later-confirmed skills after NORMAL sessions": 0.0053
+   },
+   "COMPARISONS (point estimate, 95% bootstrap CI over test students)": {
+    "false mastery: Hybrid - BKT": [
+     0.0133,
+     [
+      0.0082,
+      0.0185
+     ]
+    ],
+    "false mastery: Hysteresis - Hybrid": [
+     -0.0189,
+     [
+      -0.0237,
+      -0.0141
+     ]
+    ],
+    "coverage: Hybrid - BKT": [
+     -0.0114,
+     [
+      -0.0143,
+      -0.0084
+     ]
+    ],
+    "flips: Hybrid - BKT": [
+     -20.9139,
+     [
+      -21.8389,
+      -19.9464
+     ]
+    ],
+    "flips: Hybrid - Hysteresis": [
+     -3.7566,
+     [
+      -3.989,
+      -3.5318
+     ]
+    ],
+    "bad-session de-cert: Hybrid - BKT": [
+     -0.0533,
+     [
+      -0.0608,
+      -0.0465
+     ]
+    ],
+    "bad-session de-cert: Hybrid - Hysteresis": [
+     -0.0209,
+     [
+      -0.0267,
+      -0.0156
+     ]
+    ],
+    "bad-session de-cert: Hybrid+Energy - Hybrid": [
+     -0.0008,
+     [
+      -0.0016,
+      -0.0001
+     ]
+    ],
+    "normal-session de-cert: Hybrid - BKT": [
+     -0.0361,
+     [
+      -0.0382,
+      -0.0341
+     ]
+    ],
+    "ratio Hybrid/BKT, bad sessions": 0.172,
+    "ratio Hybrid/BKT, normal sessions": 0.131
+   }
+  },
+  "runtime seconds": 3503.4
+ },
+ "predictions_sha256": "c992391d0c7c4e2ed10a8e64e8bf6e545c70006290bb10e59f253c1c16873528",
+ "quick": false,
+ "smoke": false
+}

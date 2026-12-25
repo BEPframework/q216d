@@ -1,0 +1,14 @@
+
+Q216D Learner Pilot R3 predictions (real Eedi school students; written before the run)
+High confidence = rating >= 75. Overconfident state = high confidence on the skill within 14 days, and the student then
+fails (fewer than 3 of the next 4 answers on that skill correct). All certifiers on the same Elo estimator, tuned on
+training students to one shared training coverage target. 95% bootstrap CIs over test students.
+C0 SANITY: high-confidence answers are correct at least 10 points more often than other rated answers.
+C1 CREDULITY HARMS: credulous hysteresis certifies overconfident states at >= 1.5x the rate of baseline hysteresis.
+C2 PROVENANCE IS SAFE: hybrid + confidence certifies overconfident states at most 0.02 more often than baseline hysteresis.
+C3 Q216D USES CONFIDENCE BETTER THAN BAYES: hybrid + confidence certifies overconfident states less often than
+   weak-evidence hysteresis (point estimate).
+C4 CONFIDENCE ADDS VALUE INSIDE Q216D: hybrid + confidence has lower false mastery than hybrid ignoring confidence
+   (point estimate).
+C5 DISTINCT ADVANTAGE OVER HYSTERESIS: hybrid + confidence false mastery lower than baseline hysteresis (95% CI below 0).
+   (Author's expectation before the run: likely fails, given R2.)

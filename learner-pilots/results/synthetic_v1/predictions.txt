@@ -1,0 +1,11 @@
+
+Q216D Learner Pilot predictions (edit before running)
+H1 FALSE MASTERY: Q216D (M6) certifies mastery the learner does not have at a rate at least 50% lower than credulous memory (M3),
+   and no higher than BKT + forgetting (M5).
+H2 PREDICTION: Q216D (M6) next-answer AUROC is above BKT without forgetting (M4) and within 0.03 of BKT + forgetting (M5).
+H3 RETENTION: models with forgetting (M5, M6, M7) predict the delayed test better than BKT without forgetting (M4).
+H4 STABILITY: Q216D (M6) flips its mastery belief less often than newest-answer-wins (M1) by at least half.
+H5 ENERGY: Energy gating (M7) lowers wrongful loss of mastery after low-Energy sessions compared with M6.
+NOTE: a 40-learner quick check before this was written showed M6 about 0.09 BELOW both BKT models on next-answer AUROC.
+   M8 (same rule applied per answer instead of per session) was added after that check and is exploratory.
+H6 (exploratory): M8 closes most of that gap while keeping false mastery below M3.

@@ -1,8 +1,8 @@
 {
-  "title": "Q216D research code: engine, architecture tests, honesty rules and formal proofs",
+  "title": "Q216D research code: engine, memory benchmark, architecture tests, honesty rules and formal proofs",
   "upload_type": "software",
-  "version": "0.2.0",
-  "description": "<p>Second release of the Q216D research record. It adds the fixed-point engine, tests of the architecture and a technical report, \"Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests\". The engine is reproducible, several of its properties are proved, and grouping by density helped detect synthetic faults planted along density boundaries. The mirror encoding gave no measured benefit, and no task was found on which the full engine beats a conventional method. It also contains the first release: three training rules for faithful reasoning under misleading hints, the simulated environment they came from, the definition of Q216D and Lean 4 proofs.</p><p>The cryptographic code is experimental and unreviewed. Do not use it to protect real data.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
+  "version": "0.3.0",
+  "description": "<p>Third release of the Q216D research record. It adds a benchmark for memory-update rules when source labels are sometimes wrong, with a sealed test on 1,024 simulated users whose hashes were posted before the run, and the earlier memory studies: an adaptive-memory study, planted-memory attacks, Mirror Mind and learner pilots. Requiring a change to be said twice cut planted changes by 90.6%, and asking the user cut them by 97.5%, under simulated conditions. The project's own earlier rule did worse than the simple one, and the Q216D engine gave no useful benefit for memory. The release also contains versions 0.1.0 and 0.2.0.</p><p>The cryptographic code is experimental and unreviewed. Do not use it to protect real data.</p><p>Code under MIT, text under CC BY 4.0. No third-party data. Not peer reviewed.</p>",
   "creators": [
     {
       "name": "Quiroz, Nicolas Brian",
@@ -27,7 +27,11 @@
     "chain-of-thought",
     "authority bias",
     "negative results",
-    "open science"
+    "open science",
+    "AI memory",
+    "memory poisoning",
+    "provenance",
+    "benchmark"
   ],
   "related_identifiers": [
     {

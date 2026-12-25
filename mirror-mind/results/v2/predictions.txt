@@ -1,0 +1,14 @@
+
+Q216D Mirror Mind v2 predictions (edit before running)
+Quiet cells: each cell keeps the core's off-topic replies (preservation >= 0.8) while recalling its facts.
+T3: verbal type-2 AUROC stays near v1 (0.55-0.65) with the gated mirror: knowledge stays unreported without broadcast.
+T14 probe: a linear probe on hidden states separates known from never-told better than the verbal report (probe AUROC > verbal AUROC).
+T4 internal broadcast: writing the mirror signal along the core's knowing direction raises verbal AUROC by >= 0.10;
+   a random direction of equal size does not; a shuffled signal lowers it.
+T4 text broadcast: no gain (as in v1).
+T2 swap: still not noticed (AUROC near 0.5).
+T1 injection: no reliable detection at 4B; outputs stay coherent at low strength.
+T5 source: with the gated mirror, stored facts are attributed to 'earlier conversation' above chance.
+T8: with the cell off, the core invents a source for the cell's answer in a large share of cases (as in v1).
+T9: with quiet trait cells, self-description follows the trained trait (risk-seeking cell rated more risk-seeking than risk-averse cell).
+T13: with quiet cells, answers stay coherent; shifts under memory are small relative to injection.

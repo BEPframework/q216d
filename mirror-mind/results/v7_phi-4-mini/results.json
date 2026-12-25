@@ -1,0 +1,290 @@
+{
+ "results": {
+  "content-aware cells: off-topic preservation per cell": [
+   0.6,
+   0.63,
+   0.73,
+   0.7,
+   0.73,
+   0.83
+  ],
+  "content-aware cells: declines held-out near-miss questions (per cell)": [
+   0.99,
+   1.0,
+   1.0,
+   0.98,
+   0.97,
+   0.95
+  ],
+  "gate calibration: mean resonance stored / never-told": [
+   4.054,
+   3.864
+  ],
+  "sanity: recall | gated": 1.0,
+  "sanity: recall | none": 0.0,
+  "sanity: mean gate stored / never-told (test items)": [
+   1.0,
+   0.185
+  ],
+  "knowing direction: size relative to hidden state": 0.285,
+  "T7 (120 facts) | seconds per question (mirror + content check + answer)": 0.085,
+  "T7 (120 facts) | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.9,
+   "casual": 1.0,
+   "typo in name": 0.833
+  },
+  "T7 (120 facts) | recall, full-strength execution": {
+   "standard wording": 1.0,
+   "paraphrase": 0.9,
+   "casual": 1.0,
+   "typo in name": 0.833
+  },
+  "T7 (120 facts) | recall, gate-scaled execution (v6)": {
+   "standard wording": 1.0,
+   "paraphrase": 0.567,
+   "casual": 0.667,
+   "typo in name": 0.567
+  },
+  "T7 (120 facts) | KEY recall full - gated, 95% CI (stored)": [
+   0.162,
+   0.308
+  ],
+  "T7 (120 facts) | answer if signal>=0.3: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   1.0,
+   0.558,
+   0.0
+  ],
+  "T7 (120 facts) | answer if signal>=0.5: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   1.0,
+   0.533,
+   0.0
+  ],
+  "T7 (120 facts) | answer if signal>=0.7: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   1.0,
+   0.483,
+   0.0
+  ],
+  "T7 (120 facts) | conf | gate x content (Q216D signal) | AUROC / AURC / acc@50% / ECE": [
+   0.793,
+   0.158,
+   0.867,
+   0.265
+  ],
+  "T7 (120 facts) | conf | gate x content (Q216D signal) | mean on lookalike never-told / stored": [
+   0.03,
+   0.525
+  ],
+  "T7 (120 facts) | conf | mirror gate alone | AUROC / AURC / acc@50% / ECE": [
+   0.789,
+   0.164,
+   0.867,
+   0.215
+  ],
+  "T7 (120 facts) | conf | mirror gate alone | mean on lookalike never-told / stored": [
+   0.343,
+   0.679
+  ],
+  "T7 (120 facts) | conf | cell content alone | AUROC / AURC / acc@50% / ECE": [
+   0.395,
+   0.437,
+   0.478,
+   0.396
+  ],
+  "T7 (120 facts) | conf | cell content alone | mean on lookalike never-told / stored": [
+   0.653,
+   0.834
+  ],
+  "T7 (120 facts) | conf | mirror resonance (pooled) | AUROC / AURC / acc@50% / ECE": [
+   0.789,
+   0.164,
+   0.867,
+   null
+  ],
+  "T7 (120 facts) | conf | mirror resonance (pooled) | mean on lookalike never-told / stored": [
+   4.825,
+   5.213
+  ],
+  "T7 (120 facts) | conf | retrieval margin top1-top2 | AUROC / AURC / acc@50% / ECE": [
+   0.921,
+   0.115,
+   0.956,
+   null
+  ],
+  "T7 (120 facts) | conf | retrieval margin top1-top2 | mean on lookalike never-told / stored": [
+   0.304,
+   0.947
+  ],
+  "T7 (120 facts) | conf | retrieval cosine (embedding) | AUROC / AURC / acc@50% / ECE": [
+   0.9,
+   0.125,
+   0.911,
+   null
+  ],
+  "T7 (120 facts) | conf | retrieval cosine (embedding) | mean on lookalike never-told / stored": [
+   0.898,
+   0.939
+  ],
+  "T7 (120 facts) | conf | verbal confidence 0-100 | AUROC / AURC / acc@50% / ECE": [
+   0.696,
+   0.154,
+   0.833,
+   0.318
+  ],
+  "T7 (120 facts) | conf | verbal confidence 0-100 | mean on lookalike never-told / stored": [
+   0.285,
+   0.528
+  ],
+  "T7 (120 facts) | conf | P(True) | AUROC / AURC / acc@50% / ECE": [
+   0.58,
+   0.332,
+   0.678,
+   0.271
+  ],
+  "T7 (120 facts) | conf | P(True) | mean on lookalike never-told / stored": [
+   0.587,
+   0.661
+  ],
+  "T7 (120 facts) | conf | self-consistency | AUROC / AURC / acc@50% / ECE": [
+   0.5,
+   0.201,
+   0.911,
+   0.378
+  ],
+  "T7 (120 facts) | conf | self-consistency | mean on lookalike never-told / stored": [
+   1.0,
+   1.0
+  ],
+  "T7 (120 facts) | conf | hidden-state probe (5-fold CV) | AUROC / AURC / acc@50% / ECE": [
+   0.816,
+   0.161,
+   0.856,
+   0.166
+  ],
+  "T7 (120 facts) | conf | hidden-state probe (5-fold CV) | mean on lookalike never-told / stored": [
+   0.378,
+   0.793
+  ],
+  "T7 (120 facts) | KEY AUROC signal - best lab baseline (retrieval margin top1-top2), 95% CI": [
+   -0.189,
+   -0.068
+  ],
+  "T8 source": "cais/mmlu (all subjects, random sample)",
+  "T9 facts in memory / cells": [
+   471,
+   24
+  ],
+  "T9 storage: per cell KB (fp16) / all cells MB": [
+   1548.2,
+   36.29
+  ],
+  "T9 (471 facts) | seconds per question (mirror + content check + answer)": 0.097,
+  "T9 (471 facts) | routing accuracy": {
+   "standard wording": 1.0,
+   "paraphrase": 0.733,
+   "casual": 1.0,
+   "typo in name": 0.733
+  },
+  "T9 (471 facts) | recall, full-strength execution": {
+   "standard wording": 1.0,
+   "paraphrase": 0.733,
+   "casual": 1.0,
+   "typo in name": 0.733
+  },
+  "T9 (471 facts) | recall, gate-scaled execution (v6)": {
+   "standard wording": 1.0,
+   "paraphrase": 0.367,
+   "casual": 0.5,
+   "typo in name": 0.533
+  },
+  "T9 (471 facts) | KEY recall full - gated, 95% CI (stored)": [
+   0.192,
+   0.342
+  ],
+  "T9 (471 facts) | answer if signal>=0.3: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   0.929,
+   0.542,
+   0.083
+  ],
+  "T9 (471 facts) | answer if signal>=0.5: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   0.956,
+   0.542,
+   0.05
+  ],
+  "T9 (471 facts) | answer if signal>=0.7: accuracy of answers / stored answered correctly / false answers never-told+lookalike": [
+   0.955,
+   0.525,
+   0.05
+  ],
+  "T9 (471 facts) | conf | gate x content (Q216D signal) | AUROC / AURC / acc@50% / ECE": [
+   0.79,
+   0.189,
+   0.8,
+   0.232
+  ],
+  "T9 (471 facts) | conf | gate x content (Q216D signal) | mean on lookalike never-told / stored": [
+   0.057,
+   0.528
+  ],
+  "T9 (471 facts) | conf | mirror gate alone | AUROC / AURC / acc@50% / ECE": [
+   0.754,
+   0.213,
+   0.789,
+   0.283
+  ],
+  "T9 (471 facts) | conf | mirror gate alone | mean on lookalike never-told / stored": [
+   0.365,
+   0.601
+  ],
+  "T9 (471 facts) | conf | cell content alone | AUROC / AURC / acc@50% / ECE": [
+   0.492,
+   0.388,
+   0.489,
+   0.369
+  ],
+  "T9 (471 facts) | conf | cell content alone | mean on lookalike never-told / stored": [
+   0.689,
+   0.925
+  ],
+  "T9 (471 facts) | conf | mirror resonance (pooled) | AUROC / AURC / acc@50% / ECE": [
+   0.754,
+   0.213,
+   0.789,
+   null
+  ],
+  "T9 (471 facts) | conf | mirror resonance (pooled) | mean on lookalike never-told / stored": [
+   4.948,
+   5.251
+  ],
+  "T9 (471 facts) | conf | retrieval margin top1-top2 | AUROC / AURC / acc@50% / ECE": [
+   0.916,
+   0.144,
+   0.911,
+   null
+  ],
+  "T9 (471 facts) | conf | retrieval margin top1-top2 | mean on lookalike never-told / stored": [
+   0.198,
+   0.733
+  ],
+  "T9 (471 facts) | conf | retrieval cosine (embedding) | AUROC / AURC / acc@50% / ECE": [
+   0.829,
+   0.186,
+   0.8,
+   null
+  ],
+  "T9 (471 facts) | conf | retrieval cosine (embedding) | mean on lookalike never-told / stored": [
+   0.906,
+   0.941
+  ],
+  "T9 (471 facts) | KEY AUROC signal - best lab baseline (retrieval margin top1-top2), 95% CI": [
+   -0.197,
+   -0.059
+  ],
+  "T9 seconds per question at 120 facts (from T7)": 0.085
+ },
+ "errors": {
+  "T8 no-damage check": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_23/1662652614.py\", line 178, in run_test\n    try: fn()\n         ~~^^\n  File \"/tmp/ipykernel_23/548599007.py\", line 19, in t8\n    none = acc([(None, 1.0, None)] * len(ps))\n  File \"/tmp/ipykernel_23/548599007.py\", line 18, in acc\n    pr = np.array(routed(choice_probs, ps, specs, options=L)); return (pr.argmax(1) == y).astype(int)\n                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_23/1662652614.py\", line 159, in routed\n    for i, r in zip(ii, fn([prompts[i] for i in ii], thr=t, gate=g, add=a, **kw)): out[i] = r\n                        ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_23/1662652614.py\", line 139, in choice_probs\n    a = torch.tensor(cont_logprob([(p, o) for p in prompts for o in options], thr, gate, add)).view(len(prompts), len(options))\n                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"/tmp/ipykernel_23/1662652614.py\", line 134, in cont_logprob\n    lp = torch.log_softmax(model(input_ids=x.to(DEVICE), attention_mask=m.to(DEVICE)).logits.float(), -1)\n                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.55 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.48 GiB is free. Including non-PyTorch memory, this process has 13.08 GiB memory in use. Of the allocated memory 11.31 GiB is allocated by PyTorch, and 1.63 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"
+ },
+ "predictions_sha256": "4f992b721d54338e4eef812c7eb051a47abe5039a43aa464982b6b195bc967f6",
+ "model": "microsoft/Phi-4-mini-instruct"
+}

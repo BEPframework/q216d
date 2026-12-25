@@ -1,0 +1,186 @@
+{
+ "results": {
+  "questions with difficulty data (non-test students)": 13425,
+  "users train / test": [
+   1997,
+   1997
+  ],
+  "answers used": 2575137,
+  "sessions per user (median)": 28.0,
+  "share of sessions that are bad": 0.0611,
+  "share of labeled skill-states that are mastered": 0.5443,
+  "fitted Elo": {
+   "k_student": 0.05,
+   "k_skill": 0.05,
+   "decay": 0.01,
+   "anneal": 0.0
+  },
+  "Elo parameters at a grid edge": [
+   "k_skill",
+   "anneal"
+  ],
+  "next-answer AUROC, elo (test)": 0.7471,
+  "next-answer AUROC, elo_energy (test)": 0.7463,
+  "next-answer AUROC, bkt (test)": 0.5923,
+  "shared training coverage target (Elo at 0.80)": 0.1595,
+  "test": {
+   "BKT threshold (reference)": {
+    "tuned on training students": {
+     "threshold": 0.75,
+     "train_false_mastery": 0.3087,
+     "train_coverage": 0.1683,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.284,
+    "coverage of later-confirmed skills": 0.1731,
+    "certificate flips per student": 34.61,
+    "revoked a later-proven skill after BAD session": 0.0621,
+    "revoked a later-proven skill after NORMAL session": 0.0377
+   },
+   "Hybrid on BKT (reference)": {
+    "tuned on training students": {
+     "tau_up": 1.2,
+     "tau_down": 0.3,
+     "expire_days": null,
+     "train_false_mastery": 0.3237,
+     "train_coverage": 0.1629,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.2951,
+    "coverage of later-confirmed skills": 0.1697,
+    "certificate flips per student": 13.95,
+    "revoked a later-proven skill after BAD session": 0.0129,
+    "revoked a later-proven skill after NORMAL session": 0.0055
+   },
+   "Elo threshold": {
+    "tuned on training students": {
+     "threshold": 0.775,
+     "train_false_mastery": 0.2873,
+     "train_coverage": 0.2258,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.2734,
+    "coverage of later-confirmed skills": 0.2507,
+    "certificate flips per student": 108.48,
+    "revoked a later-proven skill after BAD session": 0.2587,
+    "revoked a later-proven skill after NORMAL session": 0.0565
+   },
+   "Elo + hysteresis": {
+    "tuned on training students": {
+     "grant": 0.8,
+     "revoke": 0.7,
+     "train_false_mastery": 0.2903,
+     "train_coverage": 0.2222,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.2726,
+    "coverage of later-confirmed skills": 0.2479,
+    "certificate flips per student": 26.96,
+    "revoked a later-proven skill after BAD session": 0.0198,
+    "revoked a later-proven skill after NORMAL session": 0.0014
+   },
+   "Hybrid(Elo)": {
+    "tuned on training students": {
+     "tau_up": 2.0,
+     "tau_down": 0.3,
+     "expire_days": 14,
+     "train_false_mastery": 0.3262,
+     "train_coverage": 0.1668,
+     "reached_target": true
+    },
+    "false mastery (certified, then failed later)": 0.3029,
+    "coverage of later-confirmed skills": 0.1702,
+    "certificate flips per student": 28.5,
+    "revoked a later-proven skill after BAD session": 0.0224,
+    "revoked a later-proven skill after NORMAL session": 0.0127
+   },
+   "Hybrid(Elo) + response-time Energy (same settings)": {
+    "tuned on training students": {},
+    "false mastery (certified, then failed later)": 0.3125,
+    "coverage of later-confirmed skills": 0.1847,
+    "certificate flips per student": 31.81,
+    "revoked a later-proven skill after BAD session": 0.0221,
+    "revoked a later-proven skill after NORMAL session": 0.0129
+   },
+   "Elo threshold + response-time Energy (same threshold)": {
+    "tuned on training students": {},
+    "false mastery (certified, then failed later)": 0.2837,
+    "coverage of later-confirmed skills": 0.2932,
+    "certificate flips per student": 113.9,
+    "revoked a later-proven skill after BAD session": 0.2161,
+    "revoked a later-proven skill after NORMAL session": 0.0486
+   },
+   "COMPARISONS (point estimate, 95% bootstrap CI over test students)": {
+    "false mastery: Elo threshold - BKT threshold": [
+     -0.0105,
+     [
+      -0.0203,
+      -0.0009
+     ]
+    ],
+    "false mastery: Hybrid(Elo) - Elo threshold": [
+     0.0295,
+     [
+      0.0203,
+      0.0387
+     ]
+    ],
+    "false mastery: Elo hysteresis - Hybrid(Elo)": [
+     -0.0304,
+     [
+      -0.0397,
+      -0.0206
+     ]
+    ],
+    "coverage: Hybrid(Elo) - Elo threshold": [
+     -0.0805,
+     [
+      -0.0922,
+      -0.0692
+     ]
+    ],
+    "flips: Hybrid(Elo) - Elo threshold": [
+     -79.982,
+     [
+      -84.139,
+      -75.684
+     ]
+    ],
+    "flips ratio Hybrid(Elo) / Elo threshold": 0.263,
+    "bad-session revocations: Hybrid(Elo) - Elo threshold": [
+     -0.2363,
+     [
+      -0.2574,
+      -0.2179
+     ]
+    ],
+    "bad-session revocations ratio Hybrid(Elo) / Elo threshold": 0.087,
+    "bad-session revocations: Hybrid(Elo) - Elo hysteresis": [
+     0.0026,
+     [
+      -0.0057,
+      0.0106
+     ]
+    ],
+    "bad-session revocations: Hybrid(Elo)+Energy - Hybrid(Elo)": [
+     -0.0002,
+     [
+      -0.0012,
+      0.0007
+     ]
+    ],
+    "normal-session revocations: Hybrid(Elo) - Elo threshold": [
+     -0.0438,
+     [
+      -0.0485,
+      -0.0394
+     ]
+    ]
+   }
+  },
+  "runtime seconds": 783.8
+ },
+ "predictions_sha256": "94c0f0ad2dab89279435ac88ff39c129a6614f6a40d96ea568c7a6ccf57dfe7e",
+ "quick": false,
+ "smoke": false
+}

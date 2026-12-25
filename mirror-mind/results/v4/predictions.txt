@@ -1,0 +1,9 @@
+
+Q216D Mirror Mind v4 predictions (edit before running)
+CELLS: content-aware cells keep gated recall >= 0.95 and decline held-out near-miss questions >= 0.80 of the time.
+WRONG CELL DECLINES: a wrong cell answers 'I don't know.' to stored-fact questions >= 0.70 of the time.
+KEY (plain report): with content-aware cells, verbal AUROC vs stored falls for the wrong cell; right minus wrong >= 0.15 (CI excludes 0).
+CONTENT SIGNAL: 1 - P(IDK) separates correct from incorrect answers with AUROC >= 0.90 when right and wrong cells are pooled.
+ACTIVITY BROADCAST: under misrouting, verbal confidence stays high for wrong-cell items (AUROC vs correctness < 0.75).
+CONTENT BROADCAST: under misrouting, verbal AUROC vs correctness >= 0.85 and beats the activity broadcast (CI excludes 0).
+CONTROLS: random direction and shuffled content signal do worse than the content broadcast.

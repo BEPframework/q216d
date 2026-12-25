@@ -1,0 +1,8 @@
+
+Q216D Learner Pilot v2 predictions (edit before running)
+H1 CLAIMS: credulous BKT certifies >= 0.30 of falsely-claimed, unmastered skills; the hybrid certifies <= 0.05 of them,
+   no more than plain BKT + forgetting.
+H2 MATCHED COVERAGE: at the hybrid's coverage, the hybrid's false-mastery rate is no higher than BKT + forgetting's.
+H3 STABILITY: the hybrid flips certification at most half as often as BKT + forgetting.
+H4 ENERGY: Energy gating lowers wrongful de-certification after low-Energy sessions (hybrid + Energy vs hybrid).
+H5 TRACKING: BKT + forgetting tracks true mastery (AUROC) at least as well as the hybrid's mastery score (expected cost of a binary layer).

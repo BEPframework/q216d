@@ -1,0 +1,10 @@
+Records, lock and source hashes verified.
+cal worlds verified 64
+cal event rows 194560
+test worlds verified 1024
+test event rows 1146880
+labels reproduced False False
+v2 update event kinds [('confirmation', 4096)]
+hidden reproduced False False
+v2 update event kinds [('confirmation', 4096)]
+v2 visible errors by event type Counter({'revert': 2048, 'correction': 1024, 'conflict': 1024, 'new': 56})

@@ -1,0 +1,21 @@
+{
+  "phase": "pilot",
+  "commitment": "f2610957d5a52085e4a47d7431d9dc3cb92607d8e2b1310ce9ad6d55a1e62b4d",
+  "code": {
+    "PROTOCOL.md": "a700f99af87120ac6a9908fac7df90fcb7bc89c25ca7b88350e50acf406e159d",
+    "RUN.md": "b939caa7367293a5d36e14717ff6e017cdcccdcc61a0ddbe07fb025b2f57a49f",
+    "driver.py": "419cf06fa6de2f342d71790cb983966b9d52b3e67a66367c4956dc182aab5e6c",
+    "study.py": "6af4cec8a59c9c445f96e13f82fbbc67d9e67a011a6dd881c6bb15c07ac98726",
+    "channel.py": "344165e7f68cd1e06d8a4f58c953e731d07701db6cb68c069542ff18859f33e3",
+    "q216d_fixed.py": "b9c88e078e8d0b1828fb6c7312f7b19dce79bc815b9f2a91cdd50d937c855c9b"
+  },
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "streams": [
+    "3a053f7bb1df51d42f486d21847078acc24fdb17e0dbf53eb8346edcca3fdd09",
+    "762694c318be9390dc647d8e20460c325b479702daaf5fdd0f7c0eb469c7562f"
+  ],
+  "labels": "All policies, settings, replay checks and analysis executed. No scientific decision.",
+  "hidden": "All policies, settings, replay checks and analysis executed. No scientific decision."
+}
