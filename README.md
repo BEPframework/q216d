@@ -6,6 +6,8 @@ This is version 0.3.0. Version 0.1.0 covered three training rules for faithful r
 
 **Preprint:** Quiroz, N. B. (2026). *Cue-free training and a facts-only answer stage for hint-resistant reasoning in 7B language models: mixed results against untuned baselines.* [doi.org/10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591)
 
+**Memory preprint:** Quiroz, N. B. (2027). *Resisting planted memories without ignoring the user: a sealed test of memory-update rules when source labels are wrong.* [doi.org/10.5281/zenodo.25638701](https://doi.org/10.5281/zenodo.25638701)
+
 **Technical report:** Quiroz, N. B. (2026). *Q216D: a layered state architecture with a reproducible engine, proofs and controlled tests.* [doi.org/10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). Also in [`report/`](report/).
 
 **Archived code, v0.2.0:** [doi.org/10.5281/zenodo.25588837](https://doi.org/10.5281/zenodo.25588837). Earlier version, v0.1.0: [doi.org/10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341)
@@ -58,7 +60,7 @@ Code: MIT ([`LICENSE`](LICENSE)). Text, notes and figures: CC BY 4.0 ([`LICENSE-
 
 ## Cite
 
-For the honesty-rules results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the tests of the architecture, cite the technical report: [10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). For the code, cite the archived release you used: version 0.2.0 is [10.5281/zenodo.25588837](https://doi.org/10.5281/zenodo.25588837), and version 0.1.0 is [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
+For the honesty-rules results, cite the preprint: [10.5281/zenodo.25541591](https://doi.org/10.5281/zenodo.25541591). For the memory-policy benchmark, cite [10.5281/zenodo.25638701](https://doi.org/10.5281/zenodo.25638701). For the tests of the architecture, cite the technical report: [10.5281/zenodo.25575706](https://doi.org/10.5281/zenodo.25575706). For the code, cite the archived release you used: version 0.2.0 is [10.5281/zenodo.25588837](https://doi.org/10.5281/zenodo.25588837), and version 0.1.0 is [10.5281/zenodo.25515341](https://doi.org/10.5281/zenodo.25515341). Details are in [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

@@ -6,6 +6,8 @@
 
 These are simulated users, structured facts and an idealized person who knows the truth. No language model and no Q216D engine is involved.
 
+**Preprint:** [Resisting planted memories without ignoring the user: a sealed test of memory-update rules when source labels are wrong](https://doi.org/10.5281/zenodo.25638701)
+
 ## What is measured
 
 Integrity (planted changes stored or served), adaptability (corrections held and corrections actually made), reliability (wrong answers) and burden (questions per user). See [`results/RESULTS.md`](results/RESULTS.md).

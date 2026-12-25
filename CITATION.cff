@@ -49,3 +49,12 @@ references:
     year: 2026
     doi: 10.5281/zenodo.25575706
     notes: "Technical report, not peer reviewed"
+  - type: article
+    title: "Resisting planted memories without ignoring the user: a sealed test of memory-update rules when source labels are wrong"
+    authors:
+      - family-names: Quiroz
+        given-names: Nicolas Brian
+        orcid: "https://orcid.org/0009-0003-8431-0048"
+    year: 2027
+    doi: 10.5281/zenodo.25638701
+    notes: "Preprint, not peer reviewed"
